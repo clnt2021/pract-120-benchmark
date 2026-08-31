@@ -3,7 +3,7 @@
 **Продуктовый рейтинг AI-чатов по комплексным требованиям**  
 **Product Reliability Assessment of Chat Tools**
 
-Public release **v1.1.0** (2026-08-27). Repository: https://github.com/clnt2021/pract-120-benchmark
+Public release **v1.1.0** (2026-08-27). Authors: [Maracuya AI](https://maracuya.ru) (Маракуйя ИИ). Repository: https://github.com/clnt2021/pract-120-benchmark
 
 ПРАКТ-120 — воспроизводимый синтетический бенчмарк готовых AI-чатов и агентных продуктов. Он проверяет не абстрактную языковую модель, а реальный пользовательский продукт: поиск, работу по закрытому корпусу, чтение входных документов, создание нативных DOCX и XLSX, соблюдение формата, доказательность и устойчивость.
 
@@ -43,8 +43,13 @@ python3 tools/pract.py prepare W001 --run-root ./my-run
 
 ## License and citation
 
-- License: [CC BY 4.0](LICENSE)
-- Citation: `CITATION.cff`
-- Metadata: `PUBLICATION_METADATA.json`
+License: [CC BY 4.0](LICENSE) (Creative Commons Attribution 4.0).
 
-Commercial reruns and derived public leaderboards are allowed under CC BY 4.0 with attribution to PRACT-120 v1.1.0.
+Anyone may copy, run, adapt, and republish PRACT-120, including commercial leaderboards. The required credit is **Maracuya AI** — https://maracuya.ru
+
+Suggested attribution:
+
+> PRACT-120, Maracuya AI, https://maracuya.ru  
+> Licensed under CC BY 4.0.
+
+Citation file: `CITATION.cff`. Metadata: `PUBLICATION_METADATA.json`.

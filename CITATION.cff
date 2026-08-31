@@ -1,9 +1,12 @@
 cff-version: 1.2.0
-message: If you use PRACT-120, please cite this release.
+message: If you use PRACT-120, please cite Maracuya AI.
 title: "PRACT-120: Product Reliability Assessment of Chat Tools"
 version: "1.1.0"
 date-released: 2026-08-27
 license: CC-BY-4.0
 repository-code: "https://github.com/clnt2021/pract-120-benchmark"
+url: "https://maracuya.ru"
 authors:
-  - name: PRACT-120 authors
+  - name: "Maracuya AI"
+    website: "https://maracuya.ru"
+    alias: "Маракуйя ИИ"

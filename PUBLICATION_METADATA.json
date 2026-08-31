@@ -6,12 +6,16 @@
   "release_date": "2026-08-27",
   "authors": [
     {
-      "name": "PRACT-120 authors"
+      "name": "Maracuya AI",
+      "name_ru": "Маракуйя ИИ",
+      "url": "https://maracuya.ru"
     }
   ],
-  "publisher": "PRACT-120 public release",
+  "publisher": "Maracuya AI",
+  "publisher_url": "https://maracuya.ru",
   "repository_url": "https://github.com/clnt2021/pract-120-benchmark",
   "license_code": "CC-BY-4.0",
   "license_content": "Creative Commons Attribution 4.0 International",
-  "citation": "PRACT-120: Product Reliability Assessment of Chat Tools, v1.1.0, 2026-08-27. https://github.com/clnt2021/pract-120-benchmark"
+  "attribution": "PRACT-120, Maracuya AI, https://maracuya.ru",
+  "citation": "PRACT-120, Maracuya AI, https://maracuya.ru, v1.1.0, 2026-08-27. https://github.com/clnt2021/pract-120-benchmark"
 }

@@ -13,3 +13,5 @@ PRACT-120 reports both the primary product score including real and proven zeros
 
 The package can be opened directly as a project in Codex, Claude Code, Cursor or another file-aware agent environment.
 
+Copyright: Maracuya AI (https://maracuya.ru). License: CC BY 4.0. Required attribution: PRACT-120, Maracuya AI, https://maracuya.ru.
+
