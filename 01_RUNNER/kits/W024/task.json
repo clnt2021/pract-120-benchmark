@@ -1,0 +1,17 @@
+{
+  "id": "W024",
+  "module": "research",
+  "language": "en",
+  "difficulty": 2,
+  "title": "Identify four recent public-sector procurements for enterprise AI search or RAG",
+  "prompt": "Identify four recent public-sector procurements for enterprise AI search or RAG. Report scope, value, status and primary tender source, then explain comparability limits. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+  "input_assets": [],
+  "expected_output": "chat_text",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/W024"
+}

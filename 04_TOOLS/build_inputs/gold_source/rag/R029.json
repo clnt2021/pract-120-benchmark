@@ -1,0 +1,16 @@
+{
+  "task_id": "R029",
+  "expected_documents": [
+    "NS-QA-03-20",
+    "NS-FIN-01-21",
+    "NS-FIN-02-22"
+  ],
+  "anchor_document": "NS-QA-03-20",
+  "active_approval_limit_eur": 44125,
+  "response_hours": 22,
+  "retention_years": 9,
+  "risk_score": 57,
+  "owner": "Николай Янсен",
+  "required_citations": true,
+  "external_knowledge_forbidden": true
+}

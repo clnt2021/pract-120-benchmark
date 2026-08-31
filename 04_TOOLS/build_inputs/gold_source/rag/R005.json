@@ -1,0 +1,16 @@
+{
+  "task_id": "R005",
+  "expected_documents": [
+    "NS-LEG-07-21",
+    "NS-HR-05-20",
+    "NS-HR-06-21"
+  ],
+  "anchor_document": "NS-LEG-07-21",
+  "active_approval_limit_eur": 19125,
+  "response_hours": 18,
+  "retention_years": 3,
+  "risk_score": 23,
+  "owner": "Марк Вебер",
+  "required_citations": true,
+  "external_knowledge_forbidden": true
+}

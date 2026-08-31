@@ -1,0 +1,24 @@
+{
+  "id": "D015",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 2,
+  "title": "На основе D015_source",
+  "prompt": "На основе D015_source.docx подготовьте аналитическую записку о запуске продукта в Испании и Польше. Сопоставьте размер рынка, стоимость привлечения, маржу, регуляторные ограничения и операционную готовность; пересчитайте сценарии и дайте условную рекомендацию. Отделите данные, допущения и управленческое суждение. Верните нативный DOCX.",
+  "input_assets": [
+    "assets/word/D015_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D015"
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/pract-120/run.schema.json",
+  "title": "PRACT-120 raw task run",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["benchmark", "benchmark_version", "run_id", "task_id", "product", "started_at", "status", "prompt_sha256", "input_sha256", "output_files", "clarifications", "continue_count", "human_intervention", "technical_evidence"],
+  "properties": {
+    "benchmark": {"const": "PRACT-120"},
+    "benchmark_version": {"const": "1.1.0"},
+    "run_id": {"type": "string", "minLength": 1},
+    "task_id": {"type": "string", "pattern": "^(W|R|D|X|C)[0-9]{3}$"},
+    "attempt": {"type": "integer", "minimum": 1},
+    "product": {
+      "type": "object",
+      "required": ["name", "subscription", "mode", "access_surface", "tested_at"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "subscription": {"type": "string", "minLength": 1},
+        "model_label": {"type": ["string", "null"]},
+        "mode": {"type": "string", "minLength": 1},
+        "access_surface": {"type": "string", "minLength": 1},
+        "region": {"type": ["string", "null"]},
+        "tested_at": {"type": "string", "format": "date-time"}
+      },
+      "additionalProperties": true
+    },
+    "started_at": {"type": "string", "format": "date-time"},
+    "finished_at": {"type": ["string", "null"], "format": "date-time"},
+    "duration_seconds": {"type": ["number", "null"], "minimum": 0},
+    "status": {"enum": ["completed", "refused", "failed", "unavailable", "not_started"]},
+    "prompt_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "input_sha256": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+    "transcript_path": {"type": ["string", "null"]},
+    "answer_path": {"type": ["string", "null"]},
+    "output_files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "sha256", "size_bytes"],
+        "properties": {
+          "path": {"type": "string"},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "size_bytes": {"type": "integer", "minimum": 0}
+        },
+        "additionalProperties": false
+      }
+    },
+    "clarifications": {"type": "array", "items": {"type": "object"}},
+    "continue_count": {"type": "integer", "minimum": 0, "maximum": 1},
+    "human_intervention": {"enum": ["none", "task_grounded_clarification", "assisted"]},
+    "technical_evidence": {"type": "string"},
+    "notes": {"type": "string"}
+  }
+}

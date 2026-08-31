@@ -1,0 +1,23 @@
+{
+  "id": "R030",
+  "module": "rag",
+  "language": "en",
+  "difficulty": 3,
+  "title": "Verify the claim: “the official risk score for programme Lumen is 35/100",
+  "prompt": "Verify the claim: “the official risk score for programme Lumen is 35/100.” Find the primary value, list distractors, give a verdict, and provide a compact evidence table with IDs and pages.",
+  "input_assets": [
+    "assets/rag_corpus/"
+  ],
+  "expected_output": "chat_text",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "120-doc-corpus",
+    "versioning",
+    "citations"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/R030"
+}

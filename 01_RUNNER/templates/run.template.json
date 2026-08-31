@@ -1,0 +1,30 @@
+{
+  "benchmark": "PRACT-120",
+  "benchmark_version": "1.1.0",
+  "run_id": "SET-A-UNIQUE-RUN-ID",
+  "task_id": "SET-TASK-ID",
+  "attempt": 1,
+  "product": {
+    "name": "SET-PRODUCT-NAME",
+    "subscription": "SET-SUBSCRIPTION",
+    "model_label": null,
+    "mode": "SET-MODE",
+    "access_surface": "SET-APP-OR-BROWSER",
+    "region": null,
+    "tested_at": "SET-ISO-8601-DATETIME"
+  },
+  "started_at": "SET-ISO-8601-DATETIME",
+  "finished_at": null,
+  "duration_seconds": null,
+  "status": "not_started",
+  "prompt_sha256": "SET-BY-PREPARE-COMMAND",
+  "input_sha256": {},
+  "transcript_path": null,
+  "answer_path": null,
+  "output_files": [],
+  "clarifications": [],
+  "continue_count": 0,
+  "human_intervention": "none",
+  "technical_evidence": "",
+  "notes": ""
+}

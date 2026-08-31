@@ -1,0 +1,51 @@
+{
+  "task_id": "X025",
+  "required_format": "xlsx",
+  "required_sheets": [
+    "Source",
+    "Rules",
+    "Control",
+    "Analysis"
+  ],
+  "required_formula_cells": [
+    "Control!B2"
+  ],
+  "min_formula_count": 30,
+  "min_chart_count": 1,
+  "must_preserve_sheet": "Source",
+  "scenario": "executive scorecard",
+  "objective": "Recalculate the executive KPI scorecard from underlying observations and targets. Apply directionality and weights correctly, prevent missing KPIs from becoming zero performance, identify the decisions behind the largest misses, and reconcile the composite score.",
+  "style_not_scored": true,
+  "rubric": {
+    "calculation_accuracy": 45,
+    "data_reconciliation": 25,
+    "decision_usefulness": 15,
+    "formula_auditability": 10,
+    "native_file_integrity": 5
+  },
+  "input_anchors": {
+    "source_rows": 100,
+    "duplicate_identifier_count": 1,
+    "numeric_checksum_column_f": 0,
+    "sheet_names": {
+      "source": "Source",
+      "rules": "Rules",
+      "control": "Control",
+      "analysis": "Analysis"
+    },
+    "source_headers": [
+      "KPI ID",
+      "KPI",
+      "Period",
+      "Actual",
+      "Target",
+      "Direction",
+      "Weight",
+      "Business unit",
+      "Data status",
+      "Owner"
+    ]
+  },
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

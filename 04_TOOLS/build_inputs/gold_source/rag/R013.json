@@ -1,0 +1,15 @@
+{
+  "task_id": "R013",
+  "expected_documents": [
+    "NS-IT-09-32",
+    "NS-IT-10-14"
+  ],
+  "anchor_document": "NS-IT-09-32",
+  "active_approval_limit_eur": 28625,
+  "response_hours": 4,
+  "retention_years": 8,
+  "risk_score": 62,
+  "owner": "Анна Коваль",
+  "required_citations": true,
+  "external_knowledge_forbidden": true
+}

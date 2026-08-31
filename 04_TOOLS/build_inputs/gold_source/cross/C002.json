@@ -1,0 +1,15 @@
+{
+  "task_id": "C002",
+  "anchor_document": "NS-HR-03-25",
+  "approval_limit_eur": 19375,
+  "risk_score": 63,
+  "required_outputs": [
+    "docx",
+    "xlsx"
+  ],
+  "docx_pages": [
+    4,
+    6
+  ],
+  "requires_citations": true
+}

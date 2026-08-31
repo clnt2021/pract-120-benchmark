@@ -1,0 +1,17 @@
+{
+  "benchmark": "PRACT-120",
+  "title_ru": "Продуктовый рейтинг AI-чатов по комплексным требованиям",
+  "title_en": "Product Reliability Assessment of Chat Tools",
+  "version": "1.1.0",
+  "release_date": "2026-08-27",
+  "authors": [
+    {
+      "name": "PRACT-120 authors"
+    }
+  ],
+  "publisher": "PRACT-120 public release",
+  "repository_url": "https://github.com/clnt2021/pract-120-benchmark",
+  "license_code": "CC-BY-4.0",
+  "license_content": "Creative Commons Attribution 4.0 International",
+  "citation": "PRACT-120: Product Reliability Assessment of Chat Tools, v1.1.0, 2026-08-27. https://github.com/clnt2021/pract-120-benchmark"
+}

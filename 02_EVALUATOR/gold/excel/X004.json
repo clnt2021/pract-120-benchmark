@@ -1,0 +1,51 @@
+{
+  "task_id": "X004",
+  "required_format": "xlsx",
+  "required_sheets": [
+    "Исходные",
+    "Правила",
+    "Контроль",
+    "Анализ"
+  ],
+  "required_formula_cells": [
+    "Контроль!B2"
+  ],
+  "min_formula_count": 30,
+  "min_chart_count": 0,
+  "must_preserve_sheet": "Исходные",
+  "scenario": "портфель проектов",
+  "objective": "Проверьте портфель проектов: пересчитайте прогноз стоимости завершения, отклонение сроков, риск-скорректированную ценность и загрузку ограниченных команд. Предложите портфель в пределах бюджета и мощности, объяснив исключения.",
+  "style_not_scored": true,
+  "rubric": {
+    "calculation_accuracy": 45,
+    "data_reconciliation": 25,
+    "decision_usefulness": 15,
+    "formula_auditability": 10,
+    "native_file_integrity": 5
+  },
+  "input_anchors": {
+    "source_rows": 100,
+    "duplicate_identifier_count": 1,
+    "numeric_checksum_column_f": 16230350,
+    "sheet_names": {
+      "source": "Исходные",
+      "rules": "Правила",
+      "control": "Контроль",
+      "analysis": "Анализ"
+    },
+    "source_headers": [
+      "ID проекта",
+      "Начало",
+      "Плановое завершение",
+      "Прогноз завершения",
+      "Спонсор",
+      "Бюджет, EUR",
+      "Потрачено, EUR",
+      "До завершения, EUR",
+      "Эффект, EUR",
+      "Критичная команда"
+    ]
+  },
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

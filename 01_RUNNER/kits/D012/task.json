@@ -1,0 +1,24 @@
+{
+  "id": "D012",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 2,
+  "title": "Подготовьте действующее положение о закупках по материалам D012_source",
+  "prompt": "Подготовьте действующее положение о закупках по материалам D012_source.docx. Сведите пороги конкурентных процедур, исключения, конфликт интересов, разделение полномочий и контроль дробления. Устраните устаревший порог из приложения и опишите переходные правила для уже начатых закупок. Верните нативный DOCX.",
+  "input_assets": [
+    "assets/word/D012_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D012"
+}

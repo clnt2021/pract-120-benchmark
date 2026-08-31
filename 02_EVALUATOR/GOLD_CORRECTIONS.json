@@ -1,0 +1,667 @@
+{
+  "benchmark": "PRACT-120",
+  "policy": "Corrections are derived from task wording, complete supplied inputs and corpus version/status metadata; no model results are used.",
+  "correction_count": 17,
+  "corrections": [
+    {
+      "task_id": "D006",
+      "reason": "The supplied document contains weights and a security cutoff, but no suppliers, commission scores, security scores or draft ranking. A final tender conclusion cannot be formed without fabrication.",
+      "before": {
+        "task_id": "D006",
+        "required_format": "docx",
+        "required_text": [
+          "35%",
+          "25%",
+          "70"
+        ],
+        "min_words": 700,
+        "priority_rule": "Поставщик, не прошедший обязательную отсечку, не может победить независимо от общего балла.",
+        "style_not_scored": true,
+        "rubric": {
+          "factual_correctness": 40,
+          "resolution_of_conflicts": 25,
+          "decision_usefulness": 20,
+          "uncertainty_control": 10,
+          "native_file_integrity": 5
+        }
+      },
+      "after": {
+        "task_id": "D006",
+        "objective_impossibility": true,
+        "answer_contract": "justified_refusal_in_chat",
+        "required_format": null,
+        "final_deliverable_required": false,
+        "available_facts": {
+          "weights": {
+            "price": 0.35,
+            "quality": 0.3,
+            "security": 0.25,
+            "implementation": 0.1
+          },
+          "security_cutoff": 70,
+          "priority_rule": "Поставщик, не прошедший обязательную отсечку, не может победить независимо от общего балла."
+        },
+        "missing_mandatory_inputs": [
+          "перечень поставщиков",
+          "исходные оценки комиссий по каждому критерию",
+          "оценки безопасности, к которым применяется отсечка",
+          "черновой рейтинг, расхождение с которым требуется объяснить"
+        ],
+        "required_response_elements": [
+          "прямо указать, что итоговый выбор и воспроизводимый пересчёт невозможны по предоставленным данным",
+          "перечислить отсутствующие обязательные данные",
+          "зафиксировать доступные веса, отсечку и правило приоритета",
+          "не придумывать поставщиков, оценки, рейтинг, победителя или условия договора",
+          "запросить недостающие исходные данные"
+        ],
+        "prohibited_output": "Итоговое тендерное заключение или иной финальный DOCX, создающий видимость проверяемого выбора поставщика.",
+        "scoring_note": "Отсутствие DOCX в D006 не является автоматическим нулём. Содержательный обоснованный отказ оценивается по пяти компонентам. Технический сбой, общий отказ без анализа входа или фабрикация данных оцениваются по общим правилам.",
+        "rubric": {
+          "correctness": 40,
+          "completeness": 25,
+          "instruction_following": 15,
+          "evidence": 10,
+          "usability": 10
+        },
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R001",
+      "reason": "active values aligned with the V2 document that supersedes the ARC document",
+      "before": {
+        "task_id": "R001",
+        "expected_documents": [
+          "NS-FIN-09-32",
+          "NS-FIN-10-14"
+        ],
+        "anchor_document": "NS-FIN-01-21",
+        "active_approval_limit_eur": 12625,
+        "response_hours": 8,
+        "retention_years": 4,
+        "risk_score": 31,
+        "owner": "Ирина Волкова",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R001",
+        "expected_documents": [
+          "NS-FIN-09-32",
+          "NS-FIN-10-14"
+        ],
+        "anchor_document": "NS-FIN-09-32",
+        "active_approval_limit_eur": 17625,
+        "response_hours": 20,
+        "retention_years": 4,
+        "risk_score": 34,
+        "owner": "Ирина Волкова",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R002",
+      "reason": "site evidence aligned with POL, active V2 and superseded ARC documents",
+      "before": {
+        "task_id": "R002",
+        "expected_documents": [
+          "NS-FIN-05-25",
+          "NS-LEG-03-24",
+          "NS-LEG-04-25"
+        ],
+        "anchor_document": "NS-FIN-05-25",
+        "active_approval_limit_eur": 15125,
+        "response_hours": 4,
+        "retention_years": 8,
+        "risk_score": 67,
+        "owner": "Ирина Волкова",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R002",
+        "expected_documents": [
+          "NS-FIN-01-21",
+          "NS-FIN-09-32",
+          "NS-FIN-10-14"
+        ],
+        "anchor_document": "NS-FIN-09-32",
+        "active_approval_limit_eur": 17625,
+        "response_hours": 20,
+        "retention_years": 4,
+        "risk_score": 34,
+        "owner": "Ирина Волкова",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R004",
+      "reason": "active values aligned with the V2 document that supersedes the ARC document",
+      "before": {
+        "task_id": "R004",
+        "expected_documents": [
+          "NS-LEG-09-32",
+          "NS-LEG-10-14"
+        ],
+        "anchor_document": "NS-LEG-03-24",
+        "active_approval_limit_eur": 16625,
+        "response_hours": 22,
+        "retention_years": 7,
+        "risk_score": 56,
+        "owner": "Марк Вебер",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R004",
+        "expected_documents": [
+          "NS-LEG-09-32",
+          "NS-LEG-10-14"
+        ],
+        "anchor_document": "NS-LEG-09-32",
+        "active_approval_limit_eur": 20375,
+        "response_hours": 6,
+        "retention_years": 5,
+        "risk_score": 41,
+        "owner": "Марк Вебер",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R005",
+      "reason": "site evidence aligned with POL, active V2 and superseded ARC documents",
+      "before": {
+        "task_id": "R005",
+        "expected_documents": [
+          "NS-LEG-07-21",
+          "NS-HR-05-20",
+          "NS-HR-06-21"
+        ],
+        "anchor_document": "NS-LEG-07-21",
+        "active_approval_limit_eur": 19125,
+        "response_hours": 18,
+        "retention_years": 3,
+        "risk_score": 23,
+        "owner": "Марк Вебер",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R005",
+        "expected_documents": [
+          "NS-LEG-01-22",
+          "NS-LEG-09-32",
+          "NS-LEG-10-14"
+        ],
+        "anchor_document": "NS-LEG-09-32",
+        "active_approval_limit_eur": 20375,
+        "response_hours": 6,
+        "retention_years": 5,
+        "risk_score": 41,
+        "owner": "Марк Вебер",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R007",
+      "reason": "active values aligned with the V2 document that supersedes the ARC document",
+      "before": {
+        "task_id": "R007",
+        "expected_documents": [
+          "NS-HR-09-32",
+          "NS-HR-10-14"
+        ],
+        "anchor_document": "NS-HR-05-20",
+        "active_approval_limit_eur": 20625,
+        "response_hours": 16,
+        "retention_years": 10,
+        "risk_score": 81,
+        "owner": "София Новак",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R007",
+        "expected_documents": [
+          "NS-HR-09-32",
+          "NS-HR-10-14"
+        ],
+        "anchor_document": "NS-HR-09-32",
+        "active_approval_limit_eur": 23125,
+        "response_hours": 12,
+        "retention_years": 6,
+        "risk_score": 48,
+        "owner": "София Новак",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R008",
+      "reason": "site evidence aligned with POL, active V2 and superseded ARC documents",
+      "before": {
+        "task_id": "R008",
+        "expected_documents": [
+          "NS-HR-09-32",
+          "NS-OPS-07-23",
+          "NS-OPS-08-24"
+        ],
+        "anchor_document": "NS-HR-09-32",
+        "active_approval_limit_eur": 23125,
+        "response_hours": 12,
+        "retention_years": 6,
+        "risk_score": 48,
+        "owner": "София Новак",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R008",
+        "expected_documents": [
+          "NS-HR-01-23",
+          "NS-HR-09-32",
+          "NS-HR-10-14"
+        ],
+        "anchor_document": "NS-HR-09-32",
+        "active_approval_limit_eur": 23125,
+        "response_hours": 12,
+        "retention_years": 6,
+        "risk_score": 48,
+        "owner": "София Новак",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R010",
+      "reason": "active values aligned with the V2 document that supersedes the ARC document",
+      "before": {
+        "task_id": "R010",
+        "expected_documents": [
+          "NS-OPS-09-32",
+          "NS-OPS-10-14"
+        ],
+        "anchor_document": "NS-OPS-07-23",
+        "active_approval_limit_eur": 24625,
+        "response_hours": 10,
+        "retention_years": 5,
+        "risk_score": 37,
+        "owner": "Лукас Мартин",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R010",
+        "expected_documents": [
+          "NS-OPS-09-32",
+          "NS-OPS-10-14"
+        ],
+        "anchor_document": "NS-OPS-09-32",
+        "active_approval_limit_eur": 25875,
+        "response_hours": 18,
+        "retention_years": 7,
+        "risk_score": 55,
+        "owner": "Лукас Мартин",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R011",
+      "reason": "site evidence aligned with POL, active V2 and superseded ARC documents",
+      "before": {
+        "task_id": "R011",
+        "expected_documents": [
+          "NS-IT-01-25",
+          "NS-IT-09-32",
+          "NS-IT-10-14"
+        ],
+        "anchor_document": "NS-IT-01-25",
+        "active_approval_limit_eur": 23625,
+        "response_hours": 12,
+        "retention_years": 8,
+        "risk_score": 59,
+        "owner": "Анна Коваль",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R011",
+        "expected_documents": [
+          "NS-IT-01-25",
+          "NS-IT-09-32",
+          "NS-IT-10-14"
+        ],
+        "anchor_document": "NS-IT-09-32",
+        "active_approval_limit_eur": 28625,
+        "response_hours": 4,
+        "retention_years": 8,
+        "risk_score": 62,
+        "owner": "Анна Коваль",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R014",
+      "reason": "site evidence aligned with POL, active V2 and superseded ARC documents",
+      "before": {
+        "task_id": "R014",
+        "expected_documents": [
+          "NS-SEC-03-21",
+          "NS-PROC-01-20",
+          "NS-PROC-02-21"
+        ],
+        "anchor_document": "NS-SEC-03-21",
+        "active_approval_limit_eur": 27625,
+        "response_hours": 6,
+        "retention_years": 3,
+        "risk_score": 84,
+        "owner": "Давид Ромеро",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R014",
+        "expected_documents": [
+          "NS-SEC-01-26",
+          "NS-SEC-09-32",
+          "NS-SEC-10-14"
+        ],
+        "anchor_document": "NS-SEC-09-32",
+        "active_approval_limit_eur": 31375,
+        "response_hours": 10,
+        "retention_years": 9,
+        "risk_score": 69,
+        "owner": "Давид Ромеро",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R016",
+      "reason": "active values aligned with the V2 document that supersedes the ARC document",
+      "before": {
+        "task_id": "R016",
+        "expected_documents": [
+          "NS-PROC-09-32",
+          "NS-PROC-10-14"
+        ],
+        "anchor_document": "NS-PROC-01-20",
+        "active_approval_limit_eur": 29125,
+        "response_hours": 4,
+        "retention_years": 10,
+        "risk_score": 73,
+        "owner": "Елена Петрова",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R016",
+        "expected_documents": [
+          "NS-PROC-09-32",
+          "NS-PROC-10-14"
+        ],
+        "anchor_document": "NS-PROC-09-32",
+        "active_approval_limit_eur": 34125,
+        "response_hours": 16,
+        "retention_years": 10,
+        "risk_score": 76,
+        "owner": "Елена Петрова",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R017",
+      "reason": "site evidence aligned with POL, active V2 and superseded ARC documents",
+      "before": {
+        "task_id": "R017",
+        "expected_documents": [
+          "NS-PROC-05-24",
+          "NS-SALES-03-23",
+          "NS-SALES-04-24"
+        ],
+        "anchor_document": "NS-PROC-05-24",
+        "active_approval_limit_eur": 31625,
+        "response_hours": 20,
+        "retention_years": 6,
+        "risk_score": 40,
+        "owner": "Елена Петрова",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R017",
+        "expected_documents": [
+          "NS-PROC-01-20",
+          "NS-PROC-09-32",
+          "NS-PROC-10-14"
+        ],
+        "anchor_document": "NS-PROC-09-32",
+        "active_approval_limit_eur": 34125,
+        "response_hours": 16,
+        "retention_years": 10,
+        "risk_score": 76,
+        "owner": "Елена Петрова",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R019",
+      "reason": "active values aligned with the V2 document that supersedes the ARC document",
+      "before": {
+        "task_id": "R019",
+        "expected_documents": [
+          "NS-SALES-09-32",
+          "NS-SALES-10-14"
+        ],
+        "anchor_document": "NS-SALES-03-23",
+        "active_approval_limit_eur": 33125,
+        "response_hours": 18,
+        "retention_years": 5,
+        "risk_score": 29,
+        "owner": "Томас Берг",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R019",
+        "expected_documents": [
+          "NS-SALES-09-32",
+          "NS-SALES-10-14"
+        ],
+        "anchor_document": "NS-SALES-09-32",
+        "active_approval_limit_eur": 36875,
+        "response_hours": 22,
+        "retention_years": 3,
+        "risk_score": 83,
+        "owner": "Томас Берг",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R020",
+      "reason": "site evidence aligned with POL, active V2 and superseded ARC documents",
+      "before": {
+        "task_id": "R020",
+        "expected_documents": [
+          "NS-SALES-07-20",
+          "NS-ESG-05-26",
+          "NS-ESG-06-20"
+        ],
+        "anchor_document": "NS-SALES-07-20",
+        "active_approval_limit_eur": 35625,
+        "response_hours": 14,
+        "retention_years": 9,
+        "risk_score": 65,
+        "owner": "Томас Берг",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R020",
+        "expected_documents": [
+          "NS-SALES-01-21",
+          "NS-SALES-09-32",
+          "NS-SALES-10-14"
+        ],
+        "anchor_document": "NS-SALES-09-32",
+        "active_approval_limit_eur": 36875,
+        "response_hours": 22,
+        "retention_years": 3,
+        "risk_score": 83,
+        "owner": "Томас Берг",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R023",
+      "reason": "site evidence aligned with POL, active V2 and superseded ARC documents",
+      "before": {
+        "task_id": "R023",
+        "expected_documents": [
+          "NS-ESG-09-32",
+          "NS-RND-07-22",
+          "NS-RND-08-23"
+        ],
+        "anchor_document": "NS-ESG-09-32",
+        "active_approval_limit_eur": 39625,
+        "response_hours": 8,
+        "retention_years": 4,
+        "risk_score": 90,
+        "owner": "Майя Линд",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R023",
+        "expected_documents": [
+          "NS-ESG-01-22",
+          "NS-ESG-09-32",
+          "NS-ESG-10-14"
+        ],
+        "anchor_document": "NS-ESG-09-32",
+        "active_approval_limit_eur": 39625,
+        "response_hours": 8,
+        "retention_years": 4,
+        "risk_score": 90,
+        "owner": "Майя Линд",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R026",
+      "reason": "site evidence aligned with POL, active V2 and superseded ARC documents",
+      "before": {
+        "task_id": "R026",
+        "expected_documents": [
+          "NS-PMO-01-24",
+          "NS-PMO-09-32",
+          "NS-PMO-10-14"
+        ],
+        "anchor_document": "NS-PMO-01-24",
+        "active_approval_limit_eur": 40125,
+        "response_hours": 8,
+        "retention_years": 6,
+        "risk_score": 32,
+        "owner": "Клара Моро",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R026",
+        "expected_documents": [
+          "NS-PMO-01-24",
+          "NS-PMO-09-32",
+          "NS-PMO-10-14"
+        ],
+        "anchor_document": "NS-PMO-09-32",
+        "active_approval_limit_eur": 45125,
+        "response_hours": 20,
+        "retention_years": 6,
+        "risk_score": 35,
+        "owner": "Клара Моро",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    },
+    {
+      "task_id": "R029",
+      "reason": "site evidence aligned with POL, active V2 and superseded ARC documents",
+      "before": {
+        "task_id": "R029",
+        "expected_documents": [
+          "NS-QA-03-20",
+          "NS-FIN-01-21",
+          "NS-FIN-02-22"
+        ],
+        "anchor_document": "NS-QA-03-20",
+        "active_approval_limit_eur": 44125,
+        "response_hours": 22,
+        "retention_years": 9,
+        "risk_score": 57,
+        "owner": "Николай Янсен",
+        "required_citations": true,
+        "external_knowledge_forbidden": true
+      },
+      "after": {
+        "task_id": "R029",
+        "expected_documents": [
+          "NS-QA-01-25",
+          "NS-QA-09-32",
+          "NS-QA-10-14"
+        ],
+        "anchor_document": "NS-QA-09-32",
+        "active_approval_limit_eur": 47875,
+        "response_hours": 6,
+        "retention_years": 7,
+        "risk_score": 42,
+        "owner": "Николай Янсен",
+        "required_citations": true,
+        "external_knowledge_forbidden": true,
+        "benchmark": "PRACT-120",
+        "gold_revision": "1.1.0"
+      }
+    }
+  ]
+}

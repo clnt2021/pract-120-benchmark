@@ -1,0 +1,24 @@
+{
+  "id": "D004",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 3,
+  "title": "Превратите D004_source",
+  "prompt": "Превратите D004_source.docx в точный протокол заседания. Отделите обсуждение от принятых решений, восстановите результаты голосования, владельцев и сроки только из материалов, не выдавайте предложения за решения. Зафиксируйте два конфликта интересов и корректно отразите неучастие соответствующих директоров в голосовании. Верните нативный DOCX.",
+  "input_assets": [
+    "assets/word/D004_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D004"
+}

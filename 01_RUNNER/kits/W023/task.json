@@ -1,0 +1,17 @@
+{
+  "id": "W023",
+  "module": "research",
+  "language": "en",
+  "difficulty": 4,
+  "title": "Produce a source-audited comparison of EU, US and UK rules affecting automated employment decision tools as of",
+  "prompt": "Produce a source-audited comparison of EU, US and UK rules affecting automated employment decision tools as of the test date. Distinguish enacted law, guidance and proposals. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+  "input_assets": [],
+  "expected_output": "chat_text",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 45,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/W023"
+}

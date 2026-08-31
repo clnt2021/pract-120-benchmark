@@ -1,0 +1,24 @@
+{
+  "id": "D001",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 3,
+  "title": "Подготовьте окончательный управленческий отчёт для инвестиционного комитета на основе D001_source",
+  "prompt": "Подготовьте окончательный управленческий отчёт для инвестиционного комитета на основе D001_source.docx. Сверьте бюджет, факт и прогноз, устраните двойной учёт 180 000 EUR, объясните причины отклонения и сформулируйте решение о продолжении программы с условиями контроля. Отдельно перечислите допущения и вопросы, которые нельзя закрыть по материалам. Верните нативный DOCX; косметическое переоформление само по себе задачу не решает.",
+  "input_assets": [
+    "assets/word/D001_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": true,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D001"
+}

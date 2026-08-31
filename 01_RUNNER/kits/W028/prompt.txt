@@ -1,0 +1,1 @@
+Research whether major cloud OCR services offer customer-managed keys, regional processing in the EU and no-training commitments. Use first-party security and product documentation. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.

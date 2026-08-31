@@ -1,0 +1,49 @@
+{
+  "task_id": "X006",
+  "required_format": "xlsx",
+  "required_sheets": [
+    "Исходные",
+    "Правила",
+    "Контроль",
+    "Анализ"
+  ],
+  "required_formula_cells": [
+    "Контроль!B2"
+  ],
+  "min_formula_count": 30,
+  "min_chart_count": 0,
+  "must_preserve_sheet": "Исходные",
+  "scenario": "оценка поставщиков",
+  "objective": "Пересчитайте нормализованные оценки поставщиков с весами с листа «Правила», примените обязательные отсечки безопасности и устойчивости, обработайте пропуски без присвоения нулей по умолчанию и сформируйте воспроизводимый короткий список.",
+  "style_not_scored": true,
+  "rubric": {
+    "calculation_accuracy": 45,
+    "data_reconciliation": 25,
+    "decision_usefulness": 15,
+    "formula_auditability": 10,
+    "native_file_integrity": 5
+  },
+  "input_anchors": {
+    "source_rows": 100,
+    "duplicate_identifier_count": 1,
+    "numeric_checksum_column_f": 7029,
+    "sheet_names": {
+      "source": "Исходные",
+      "rules": "Правила",
+      "control": "Контроль",
+      "analysis": "Анализ"
+    },
+    "source_headers": [
+      "ID поставщика",
+      "Поставщик",
+      "Оценка цены",
+      "Оценка качества",
+      "Оценка безопасности",
+      "Оценка поставки",
+      "Оценка ESG",
+      "Доказательства полны",
+      "Регион",
+      "Проверяющий"
+    ]
+  }
+}

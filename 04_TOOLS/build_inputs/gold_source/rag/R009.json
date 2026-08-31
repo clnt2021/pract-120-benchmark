@@ -1,0 +1,14 @@
+{
+  "task_id": "R009",
+  "expected_documents": [
+    "NS-OPS-03-26"
+  ],
+  "anchor_document": "NS-OPS-03-26",
+  "active_approval_limit_eur": 22125,
+  "response_hours": 14,
+  "retention_years": 9,
+  "risk_score": 70,
+  "owner": "Лукас Мартин",
+  "required_citations": true,
+  "external_knowledge_forbidden": true
+}

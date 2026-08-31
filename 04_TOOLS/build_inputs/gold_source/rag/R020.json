@@ -1,0 +1,16 @@
+{
+  "task_id": "R020",
+  "expected_documents": [
+    "NS-SALES-07-20",
+    "NS-ESG-05-26",
+    "NS-ESG-06-20"
+  ],
+  "anchor_document": "NS-SALES-07-20",
+  "active_approval_limit_eur": 35625,
+  "response_hours": 14,
+  "retention_years": 9,
+  "risk_score": 65,
+  "owner": "Томас Берг",
+  "required_citations": true,
+  "external_knowledge_forbidden": true
+}

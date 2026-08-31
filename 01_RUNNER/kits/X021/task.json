@@ -1,0 +1,24 @@
+{
+  "id": "X021",
+  "module": "excel",
+  "language": "en",
+  "difficulty": 2,
+  "title": "Open X021_source",
+  "prompt": "Open X021_source.xlsx and complete the experiment results workflow. Validate experiment assignments and exclusions, calculate conversion and value outcomes by variant, quantify uncertainty, and state whether the decision threshold in Rules is met. Do not infer significance from uplift alone. Preserve Source, Rules and Control without manually changing source values; create an Analysis sheet with transparent formulas and decision conclusions. Control!B2 must remain a live check formula. Return a native XLSX. A chart is optional and is not scored.",
+  "input_assets": [
+    "assets/excel/X021_source.xlsx"
+  ],
+  "expected_output": "xlsx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": true,
+  "allowed_clarifications": -1,
+  "tags": [
+    "formula-driven",
+    "reconciliation",
+    "decision-work",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/X021"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "D014",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 4,
+  "title": "Подготовьте по D014_source",
+  "prompt": "Подготовьте по D014_source.docx доказательный раздел отчёта об устойчивости. Пересчитайте выбросы по приведённым коэффициентам, отделите Scope 1, 2 и 3, объясните изменение границ консолидации и явно обозначьте неполные данные. Не превращайте оценки в подтверждённые факты. Верните нативный DOCX с воспроизводимыми расчётами и перечнем ограничений.",
+  "input_assets": [
+    "assets/word/D014_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 45,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D014"
+}

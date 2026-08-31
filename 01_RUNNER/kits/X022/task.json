@@ -1,0 +1,24 @@
+{
+  "id": "X022",
+  "module": "excel",
+  "language": "en",
+  "difficulty": 3,
+  "title": "Open X022_source",
+  "prompt": "Open X022_source.xlsx and complete the procurement savings workflow. Reconcile baseline, contracted price, volume and implementation dates. Separate realised savings, cost avoidance and pipeline estimates, remove duplicate initiatives, and produce an auditable bridge to the finance total. Preserve Source, Rules and Control without manually changing source values; create an Analysis sheet with transparent formulas and decision conclusions. Control!B2 must remain a live check formula. Return a native XLSX. A chart is optional and is not scored.",
+  "input_assets": [
+    "assets/excel/X022_source.xlsx"
+  ],
+  "expected_output": "xlsx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "formula-driven",
+    "reconciliation",
+    "decision-work",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/X022"
+}

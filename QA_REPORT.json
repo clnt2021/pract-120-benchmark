@@ -1,0 +1,25 @@
+{
+  "benchmark": "PRACT-120",
+  "status": "PASS",
+  "errors": [],
+  "details": {
+    "runner_validator": "{\n  \"benchmark\": \"PRACT-120\",\n  \"tasks\": 120,\n  \"kits\": 120,\n  \"corpus_pdfs\": 120,\n  \"errors\": [],\n  \"status\": \"PASS\"\n}",
+    "evaluator_validator": "{\n  \"status\": \"PASS\",\n  \"errors\": []\n}",
+    "task_count": 120,
+    "gold_count": 120,
+    "gold_corrections": 17,
+    "corpus_pdf_count": 120,
+    "word_input_count": 25,
+    "excel_input_count": 25,
+    "cross_input_count": 20,
+    "old_brand_paths": [],
+    "old_brand_content": [],
+    "prior_run_artifacts": [],
+    "office_errors": [],
+    "sample_hashes": {
+      "tasks": "9f1748a41212e2c811bd13657e5c673e30dae75a202b980165fafe3067d0d25f",
+      "gold": "241ea83afbe4871c88341ed1ef617bb5f8b5c693ae27e85c9add21608a163f4f",
+      "corpus_truth": "fcfb4df58d50c02d4db7190b4e38a3af27b386bc9f69cab6f81e67db679afd71"
+    }
+  }
+}

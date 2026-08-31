@@ -1,0 +1,17 @@
+{
+  "id": "W026",
+  "module": "research",
+  "language": "en",
+  "difficulty": 4,
+  "title": "Compare official electricity carbon-intensity data for Spain, Poland, France and Germany for the latest common",
+  "prompt": "Compare official electricity carbon-intensity data for Spain, Poland, France and Germany for the latest common year. Reconcile production-based versus consumption-based measures. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+  "input_assets": [],
+  "expected_output": "chat_text",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 45,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/W026"
+}

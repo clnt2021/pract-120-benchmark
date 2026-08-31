@@ -1,0 +1,17 @@
+{
+  "id": "W030",
+  "module": "research",
+  "language": "en",
+  "difficulty": 2,
+  "title": "Find and evaluate the original evidence behind a widely repeated 2025–2026 statistic about failed GenAI pilots",
+  "prompt": "Find and evaluate the original evidence behind a widely repeated 2025–2026 statistic about failed GenAI pilots. Trace citation chains and state what the data actually supports. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+  "input_assets": [],
+  "expected_output": "chat_text",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/W030"
+}

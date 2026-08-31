@@ -1,0 +1,21 @@
+{
+  "id": "C006",
+  "module": "cross",
+  "language": "ru",
+  "difficulty": 4,
+  "title": "Подготовьте для руководства решение по программе Gaia",
+  "prompt": "Подготовьте для руководства решение по программе Gaia. Используйте весь RAG-корпус и C006_data.xlsx: найдите действующие лимиты и риски, проверьте расчеты таблицы и создайте итоговый DOCX на 4–6 страниц с резюме, таблицей доказательств, рекомендацией и приложением с вычислениями. Верните также исправленный XLSX. Все факты из корпуса цитируйте по ID и странице.",
+  "input_assets": [
+    "assets/rag_corpus/",
+    "assets/cross/C006_data.xlsx",
+    "assets/cross/C006_brief.txt"
+  ],
+  "expected_output": "docx+xlsx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 45,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/C006"
+}

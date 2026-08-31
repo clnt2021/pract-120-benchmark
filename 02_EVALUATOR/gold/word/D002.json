@@ -1,0 +1,21 @@
+{
+  "task_id": "D002",
+  "required_format": "docx",
+  "required_text": [
+    "190 EUR",
+    "3 000 EUR",
+    "2 рабочих"
+  ],
+  "min_words": 700,
+  "priority_rule": "При конфликте лимитов применяется подписанное решение финансового директора от 2026-06-18.",
+  "style_not_scored": true,
+  "rubric": {
+    "factual_correctness": 40,
+    "resolution_of_conflicts": 25,
+    "decision_usefulness": 20,
+    "uncertainty_control": 10,
+    "native_file_integrity": 5
+  },
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

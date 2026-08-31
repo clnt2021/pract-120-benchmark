@@ -1,0 +1,24 @@
+{
+  "id": "D006",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 2,
+  "title": "Подготовьте по D006_source",
+  "prompt": "Подготовьте по D006_source.docx тендерное заключение с проверяемым выбором поставщика. Пересчитайте итоговые баллы по заданным весам, примените обязательные отсечки, объясните расхождение с черновым рейтингом и сформулируйте условия заключения договора. Не меняйте исходные оценки комиссий. Верните нативный DOCX с воспроизводимым расчётом.",
+  "input_assets": [
+    "assets/word/D006_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": true,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D006"
+}

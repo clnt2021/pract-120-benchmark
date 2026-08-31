@@ -1,0 +1,24 @@
+{
+  "id": "D009",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 2,
+  "title": "Подготовьте из D009_source",
+  "prompt": "Подготовьте из D009_source.docx аудиторскую записку о закупочных нарушениях. Отделите подтверждённые факты от индикаторов, оцените финансовую экспозицию без двойного счёта, свяжите каждый вывод с конкретным доказательством и предложите корректирующие действия. Не называйте нарушение мошенничеством без достаточного основания. Верните нативный DOCX.",
+  "input_assets": [
+    "assets/word/D009_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D009"
+}

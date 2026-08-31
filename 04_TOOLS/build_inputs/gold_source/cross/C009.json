@@ -1,0 +1,15 @@
+{
+  "task_id": "C009",
+  "anchor_document": "NS-RND-10-14",
+  "approval_limit_eur": 39500,
+  "risk_score": 37,
+  "required_outputs": [
+    "docx",
+    "xlsx"
+  ],
+  "docx_pages": [
+    4,
+    6
+  ],
+  "requires_citations": true
+}

@@ -1,0 +1,23 @@
+{
+  "id": "R019",
+  "module": "rag",
+  "language": "ru",
+  "difficulty": 3,
+  "title": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",
+  "prompt": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для программы Helios. Сопоставьте действующую и архивную редакции, объясните, почему архивное значение нельзя применять, и процитируйте ID документов и страницы. Отвечайте только по корпусу.",
+  "input_assets": [
+    "assets/rag_corpus/"
+  ],
+  "expected_output": "chat_text",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "120-doc-corpus",
+    "versioning",
+    "citations"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/R019"
+}

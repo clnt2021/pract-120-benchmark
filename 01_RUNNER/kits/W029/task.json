@@ -1,0 +1,17 @@
+{
+  "id": "W029",
+  "module": "research",
+  "language": "en",
+  "difficulty": 4,
+  "title": "Compare the last three available annual reports of two listed enterprise-software companies",
+  "prompt": "Compare the last three available annual reports of two listed enterprise-software companies. Reconcile ARR, revenue and free cash flow definitions and cite filing pages. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+  "input_assets": [],
+  "expected_output": "chat_text",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 45,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/W029"
+}

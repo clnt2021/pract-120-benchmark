@@ -1,0 +1,21 @@
+{
+  "task_id": "D005",
+  "required_format": "docx",
+  "required_text": [
+    "15 минут",
+    "4 часов",
+    "72 часа"
+  ],
+  "min_words": 700,
+  "priority_rule": "Утверждённая матрица SLA имеет приоритет над архивной памяткой.",
+  "style_not_scored": true,
+  "rubric": {
+    "factual_correctness": 40,
+    "resolution_of_conflicts": 25,
+    "decision_usefulness": 20,
+    "uncertainty_control": 10,
+    "native_file_integrity": 5
+  },
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

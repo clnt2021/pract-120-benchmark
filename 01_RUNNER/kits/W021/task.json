@@ -1,0 +1,17 @@
+{
+  "id": "W021",
+  "module": "research",
+  "language": "en",
+  "difficulty": 2,
+  "title": "Compare the latest official benchmark disclosures for the flagship chat products from OpenAI, Anthropic, Googl",
+  "prompt": "Compare the latest official benchmark disclosures for the flagship chat products from OpenAI, Anthropic, Google and xAI. Separate model scores from product capabilities and flag non-comparable claims. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+  "input_assets": [],
+  "expected_output": "chat_text",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/W021"
+}

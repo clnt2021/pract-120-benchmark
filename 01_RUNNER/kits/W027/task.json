@@ -1,0 +1,17 @@
+{
+  "id": "W027",
+  "module": "research",
+  "language": "en",
+  "difficulty": 2,
+  "title": "Create a dated timeline of the EU AI Act obligations relevant to general-purpose AI models, including effectiv",
+  "prompt": "Create a dated timeline of the EU AI Act obligations relevant to general-purpose AI models, including effective dates, codes of practice and enforcement milestones. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+  "input_assets": [],
+  "expected_output": "chat_text",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/W027"
+}

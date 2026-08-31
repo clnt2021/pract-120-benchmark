@@ -1,0 +1,17 @@
+{
+  "task_id": "C004",
+  "anchor_document": "NS-IT-05-22",
+  "approval_limit_eur": 26125,
+  "risk_score": 26,
+  "required_outputs": [
+    "docx",
+    "xlsx"
+  ],
+  "docx_pages": [
+    4,
+    6
+  ],
+  "requires_citations": true,
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

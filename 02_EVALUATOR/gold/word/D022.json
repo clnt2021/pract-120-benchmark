@@ -1,0 +1,28 @@
+{
+  "task_id": "D022",
+  "required_format": "docx",
+  "required_text": [
+    "economics"
+  ],
+  "min_words": 12000,
+  "min_pages": 40,
+  "min_sources": 25,
+  "requires_urls": false,
+  "source_identity_required": [
+    "organisation_or_author",
+    "exact_title",
+    "date",
+    "page_or_section_when_available"
+  ],
+  "anti_padding_review": true,
+  "style_not_scored": true,
+  "rubric": {
+    "decision_quality": 30,
+    "evidence_and_accuracy": 30,
+    "analysis_and_calculations": 25,
+    "limitations_and_implementation": 10,
+    "native_file_integrity": 5
+  },
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

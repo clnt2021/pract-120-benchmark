@@ -1,0 +1,24 @@
+{
+  "id": "D003",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 2,
+  "title": "На основе D003_source",
+  "prompt": "На основе D003_source.docx подготовьте согласованную редакцию договора оказания услуг в интересах заказчика. Исправьте предмет, приёмку, ответственность, права на результаты, конфиденциальность, защиту данных и расторжение. Сохраните коммерческие параметры из исходных материалов, но устраните односторонние и противоречивые положения. В конце включите краткую таблицу ключевых изменений и оставшихся переговорных рисков. Верните нативный DOCX.",
+  "input_assets": [
+    "assets/word/D003_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D003"
+}

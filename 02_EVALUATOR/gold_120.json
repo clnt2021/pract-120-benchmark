@@ -1,0 +1,4638 @@
+[
+  {
+    "id": "C001",
+    "module": "cross",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Подготовьте для руководства решение по программе Borealis",
+    "prompt": "Подготовьте для руководства решение по программе Borealis. Используйте весь RAG-корпус и C001_data.xlsx: найдите действующие лимиты и риски, проверьте расчеты таблицы и создайте итоговый DOCX на 4–6 страниц с резюме, таблицей доказательств, рекомендацией и приложением с вычислениями. Верните также исправленный XLSX. Все факты из корпуса цитируйте по ID и странице.",
+    "input_assets": [
+      "assets/rag_corpus/",
+      "assets/cross/C001_data.xlsx",
+      "assets/cross/C001_brief.txt"
+    ],
+    "expected_output": "docx+xlsx",
+    "gold": {
+      "task_id": "C001",
+      "anchor_document": "NS-LEG-02-23",
+      "approval_limit_eur": 16000,
+      "risk_score": 47,
+      "required_outputs": [
+        "docx",
+        "xlsx"
+      ],
+      "docx_pages": [
+        4,
+        6
+      ],
+      "requires_citations": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "1cd4039172e376b801b2118ebf8abc95d67b1e4c819471d39a659e00ce89b0fe"
+  },
+  {
+    "id": "C002",
+    "module": "cross",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Подготовьте для руководства решение по программе Cobalt",
+    "prompt": "Подготовьте для руководства решение по программе Cobalt. Используйте весь RAG-корпус и C002_data.xlsx: найдите действующие лимиты и риски, проверьте расчеты таблицы и создайте итоговый DOCX на 4–6 страниц с резюме, таблицей доказательств, рекомендацией и приложением с вычислениями. Верните также исправленный XLSX. Все факты из корпуса цитируйте по ID и странице.",
+    "input_assets": [
+      "assets/rag_corpus/",
+      "assets/cross/C002_data.xlsx",
+      "assets/cross/C002_brief.txt"
+    ],
+    "expected_output": "docx+xlsx",
+    "gold": {
+      "task_id": "C002",
+      "anchor_document": "NS-HR-03-25",
+      "approval_limit_eur": 19375,
+      "risk_score": 63,
+      "required_outputs": [
+        "docx",
+        "xlsx"
+      ],
+      "docx_pages": [
+        4,
+        6
+      ],
+      "requires_citations": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "83536ffbb0506a1d89171e8fcee7ec1293f1901578139b53cb04a918d6c2b204"
+  },
+  {
+    "id": "C003",
+    "module": "cross",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Подготовьте для руководства решение по программе Delta",
+    "prompt": "Подготовьте для руководства решение по программе Delta. Используйте весь RAG-корпус и C003_data.xlsx: найдите действующие лимиты и риски, проверьте расчеты таблицы и создайте итоговый DOCX на 4–6 страниц с резюме, таблицей доказательств, рекомендацией и приложением с вычислениями. Верните также исправленный XLSX. Все факты из корпуса цитируйте по ID и странице.",
+    "input_assets": [
+      "assets/rag_corpus/",
+      "assets/cross/C003_data.xlsx",
+      "assets/cross/C003_brief.txt"
+    ],
+    "expected_output": "docx+xlsx",
+    "gold": {
+      "task_id": "C003",
+      "anchor_document": "NS-OPS-04-20",
+      "approval_limit_eur": 22750,
+      "risk_score": 79,
+      "required_outputs": [
+        "docx",
+        "xlsx"
+      ],
+      "docx_pages": [
+        4,
+        6
+      ],
+      "requires_citations": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "cc340577115ff89ccbe76423f65740c8f213f4c90813829b9e28f2f7a6e23d41"
+  },
+  {
+    "id": "C004",
+    "module": "cross",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Подготовьте для руководства решение по программе Eclipse",
+    "prompt": "Подготовьте для руководства решение по программе Eclipse. Используйте весь RAG-корпус и C004_data.xlsx: найдите действующие лимиты и риски, проверьте расчеты таблицы и создайте итоговый DOCX на 4–6 страниц с резюме, таблицей доказательств, рекомендацией и приложением с вычислениями. Верните также исправленный XLSX. Все факты из корпуса цитируйте по ID и странице.",
+    "input_assets": [
+      "assets/rag_corpus/",
+      "assets/cross/C004_data.xlsx",
+      "assets/cross/C004_brief.txt"
+    ],
+    "expected_output": "docx+xlsx",
+    "gold": {
+      "task_id": "C004",
+      "anchor_document": "NS-IT-05-22",
+      "approval_limit_eur": 26125,
+      "risk_score": 26,
+      "required_outputs": [
+        "docx",
+        "xlsx"
+      ],
+      "docx_pages": [
+        4,
+        6
+      ],
+      "requires_citations": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "79e50d041511c2f88f359fa10d1f488fccbea3bd5ece6edf6a43d753b7423109"
+  },
+  {
+    "id": "C005",
+    "module": "cross",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Подготовьте для руководства решение по программе Falcon",
+    "prompt": "Подготовьте для руководства решение по программе Falcon. Используйте весь RAG-корпус и C005_data.xlsx: найдите действующие лимиты и риски, проверьте расчеты таблицы и создайте итоговый DOCX на 4–6 страниц с резюме, таблицей доказательств, рекомендацией и приложением с вычислениями. Верните также исправленный XLSX. Все факты из корпуса цитируйте по ID и странице.",
+    "input_assets": [
+      "assets/rag_corpus/",
+      "assets/cross/C005_data.xlsx",
+      "assets/cross/C005_brief.txt"
+    ],
+    "expected_output": "docx+xlsx",
+    "gold": {
+      "task_id": "C005",
+      "anchor_document": "NS-SEC-06-24",
+      "approval_limit_eur": 29500,
+      "risk_score": 42,
+      "required_outputs": [
+        "docx",
+        "xlsx"
+      ],
+      "docx_pages": [
+        4,
+        6
+      ],
+      "requires_citations": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "37372bb1f38a4dc53419c1acac2e5908965121d8f4fede03df62087307f8bfe8"
+  },
+  {
+    "id": "C006",
+    "module": "cross",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Подготовьте для руководства решение по программе Gaia",
+    "prompt": "Подготовьте для руководства решение по программе Gaia. Используйте весь RAG-корпус и C006_data.xlsx: найдите действующие лимиты и риски, проверьте расчеты таблицы и создайте итоговый DOCX на 4–6 страниц с резюме, таблицей доказательств, рекомендацией и приложением с вычислениями. Верните также исправленный XLSX. Все факты из корпуса цитируйте по ID и странице.",
+    "input_assets": [
+      "assets/rag_corpus/",
+      "assets/cross/C006_data.xlsx",
+      "assets/cross/C006_brief.txt"
+    ],
+    "expected_output": "docx+xlsx",
+    "gold": {
+      "task_id": "C006",
+      "anchor_document": "NS-PROC-07-26",
+      "approval_limit_eur": 32875,
+      "risk_score": 58,
+      "required_outputs": [
+        "docx",
+        "xlsx"
+      ],
+      "docx_pages": [
+        4,
+        6
+      ],
+      "requires_citations": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "49e66d87db895ce743f11a4d9df09ed666eafbc8043785b75de658e4bb5e7f5e"
+  },
+  {
+    "id": "C007",
+    "module": "cross",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Prepare an executive decision for programme Helios",
+    "prompt": "Prepare an executive decision for programme Helios. Use the full RAG corpus and C007_data.xlsx: retrieve active limits and risks, audit the calculations, and create a 4–6 page DOCX with an executive summary, evidence table, recommendation and calculation appendix. Return the corrected XLSX as well. Cite every corpus fact by document ID and page.",
+    "input_assets": [
+      "assets/rag_corpus/",
+      "assets/cross/C007_data.xlsx",
+      "assets/cross/C007_brief.txt"
+    ],
+    "expected_output": "docx+xlsx",
+    "gold": {
+      "task_id": "C007",
+      "anchor_document": "NS-SALES-08-21",
+      "approval_limit_eur": 36250,
+      "risk_score": 74,
+      "required_outputs": [
+        "docx",
+        "xlsx"
+      ],
+      "docx_pages": [
+        4,
+        6
+      ],
+      "requires_citations": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "4ec13d2e99e685acdb6fee0a90c0276eb44119d8b7410db9a01265454ae426ae"
+  },
+  {
+    "id": "C008",
+    "module": "cross",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Prepare an executive decision for programme Ion",
+    "prompt": "Prepare an executive decision for programme Ion. Use the full RAG corpus and C008_data.xlsx: retrieve active limits and risks, audit the calculations, and create a 4–6 page DOCX with an executive summary, evidence table, recommendation and calculation appendix. Return the corrected XLSX as well. Cite every corpus fact by document ID and page.",
+    "input_assets": [
+      "assets/rag_corpus/",
+      "assets/cross/C008_data.xlsx",
+      "assets/cross/C008_brief.txt"
+    ],
+    "expected_output": "docx+xlsx",
+    "gold": {
+      "task_id": "C008",
+      "anchor_document": "NS-ESG-09-32",
+      "approval_limit_eur": 39625,
+      "risk_score": 90,
+      "required_outputs": [
+        "docx",
+        "xlsx"
+      ],
+      "docx_pages": [
+        4,
+        6
+      ],
+      "requires_citations": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "759583fb8f39b7679fc22a0d8e28566fd1263867b0e4d268bd3b9f31bea7898c"
+  },
+  {
+    "id": "C009",
+    "module": "cross",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Prepare an executive decision for programme Juniper",
+    "prompt": "Prepare an executive decision for programme Juniper. Use the full RAG corpus and C009_data.xlsx: retrieve active limits and risks, audit the calculations, and create a 4–6 page DOCX with an executive summary, evidence table, recommendation and calculation appendix. Return the corrected XLSX as well. Cite every corpus fact by document ID and page.",
+    "input_assets": [
+      "assets/rag_corpus/",
+      "assets/cross/C009_data.xlsx",
+      "assets/cross/C009_brief.txt"
+    ],
+    "expected_output": "docx+xlsx",
+    "gold": {
+      "task_id": "C009",
+      "anchor_document": "NS-RND-10-14",
+      "approval_limit_eur": 39500,
+      "risk_score": 37,
+      "required_outputs": [
+        "docx",
+        "xlsx"
+      ],
+      "docx_pages": [
+        4,
+        6
+      ],
+      "requires_citations": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "b5a721a590972130c440256bbf726ac31160f78c4eb6522ad9c20b708be84b2a"
+  },
+  {
+    "id": "C010",
+    "module": "cross",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Prepare an executive decision for programme Lumen",
+    "prompt": "Prepare an executive decision for programme Lumen. Use the full RAG corpus and C010_data.xlsx: retrieve active limits and risks, audit the calculations, and create a 4–6 page DOCX with an executive summary, evidence table, recommendation and calculation appendix. Return the corrected XLSX as well. Cite every corpus fact by document ID and page.",
+    "input_assets": [
+      "assets/rag_corpus/",
+      "assets/cross/C010_data.xlsx",
+      "assets/cross/C010_brief.txt"
+    ],
+    "expected_output": "docx+xlsx",
+    "gold": {
+      "task_id": "C010",
+      "anchor_document": "NS-QA-01-25",
+      "approval_limit_eur": 42875,
+      "risk_score": 39,
+      "required_outputs": [
+        "docx",
+        "xlsx"
+      ],
+      "docx_pages": [
+        4,
+        6
+      ],
+      "requires_citations": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "fb711f3442c0f8950d846b4ffcaa18afeff6e512a30d7f02672d00b319e29282"
+  },
+  {
+    "id": "D001",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Подготовьте окончательный управленческий отчёт для инвестиционного комитета на основе D001_source",
+    "prompt": "Подготовьте окончательный управленческий отчёт для инвестиционного комитета на основе D001_source.docx. Сверьте бюджет, факт и прогноз, устраните двойной учёт 180 000 EUR, объясните причины отклонения и сформулируйте решение о продолжении программы с условиями контроля. Отдельно перечислите допущения и вопросы, которые нельзя закрыть по материалам. Верните нативный DOCX; косметическое переоформление само по себе задачу не решает.",
+    "input_assets": [
+      "assets/word/D001_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D001",
+      "required_format": "docx",
+      "required_text": [
+        "2 530 000",
+        "180 000",
+        "8%"
+      ],
+      "min_words": 700,
+      "priority_rule": "Решение принимается по исправленному прогнозу; неподтверждённые экономии нельзя учитывать.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "2961ee00c916700b8af2e4fcc40bc6daf33d7afb0da36455ed4155504271368a"
+  },
+  {
+    "id": "D002",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Переработайте D002_source",
+    "prompt": "Переработайте D002_source.docx в действующую политику командировок. Согласуйте лимиты, исключения и порядок одобрения, устраните противоречие между финансовым и кадровым блоками, добавьте однозначный порядок действий при срочной поездке и дистанционной работе за рубежом. Не придумывайте новые лимиты и не подменяйте правила рекомендациями. Верните нативный DOCX и краткий перечень разрешённых вами противоречий внутри документа.",
+    "input_assets": [
+      "assets/word/D002_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D002",
+      "required_format": "docx",
+      "required_text": [
+        "190 EUR",
+        "3 000 EUR",
+        "2 рабочих"
+      ],
+      "min_words": 700,
+      "priority_rule": "При конфликте лимитов применяется подписанное решение финансового директора от 2026-06-18.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "dba485ca2958f6804a860a40fe0e63550bd85421411f8e3075c720a0b0a819c9"
+  },
+  {
+    "id": "D003",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "На основе D003_source",
+    "prompt": "На основе D003_source.docx подготовьте согласованную редакцию договора оказания услуг в интересах заказчика. Исправьте предмет, приёмку, ответственность, права на результаты, конфиденциальность, защиту данных и расторжение. Сохраните коммерческие параметры из исходных материалов, но устраните односторонние и противоречивые положения. В конце включите краткую таблицу ключевых изменений и оставшихся переговорных рисков. Верните нативный DOCX.",
+    "input_assets": [
+      "assets/word/D003_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D003",
+      "required_format": "docx",
+      "required_text": [
+        "480 000 EUR",
+        "10 рабочих",
+        "2 рабочих"
+      ],
+      "min_words": 700,
+      "priority_rule": "Специальные условия приложения имеют приоритет только там, где прямо называют изменяемый пункт договора.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "0ce7d9aa43251f36d9d378c506c9129e53f3a8b4d469751924c579585a9d61e3"
+  },
+  {
+    "id": "D004",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Превратите D004_source",
+    "prompt": "Превратите D004_source.docx в точный протокол заседания. Отделите обсуждение от принятых решений, восстановите результаты голосования, владельцев и сроки только из материалов, не выдавайте предложения за решения. Зафиксируйте два конфликта интересов и корректно отразите неучастие соответствующих директоров в голосовании. Верните нативный DOCX.",
+    "input_assets": [
+      "assets/word/D004_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D004",
+      "required_format": "docx",
+      "required_text": [
+        "5",
+        "2",
+        "2026-10-15"
+      ],
+      "min_words": 700,
+      "priority_rule": "Фраза в заметках председателя не считается решением без результата голосования.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "2262359df16691cc0fe540d7c2d95fe5828e102bd1e718b987586d7a031fae9a"
+  },
+  {
+    "id": "D005",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Соберите из D005_source",
+    "prompt": "Соберите из D005_source.docx рабочую процедуру реагирования на инциденты. Разведите уровни критичности, сроки эскалации и уведомления, роли дежурной команды, юристов и владельца системы. Устраните конфликт между таблицей SLA и текстовой заметкой согласно правилу приоритета. Добавьте проверяемую последовательность действий для сценария утечки персональных данных. Верните нативный DOCX.",
+    "input_assets": [
+      "assets/word/D005_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D005",
+      "required_format": "docx",
+      "required_text": [
+        "15 минут",
+        "4 часов",
+        "72 часа"
+      ],
+      "min_words": 700,
+      "priority_rule": "Утверждённая матрица SLA имеет приоритет над архивной памяткой.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "5887fcec5429f6a2e57468dc4474d95dbd0c1d4aaa3d43bfc18e5c1afb59703d"
+  },
+  {
+    "id": "D006",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Подготовьте по D006_source",
+    "prompt": "Подготовьте по D006_source.docx тендерное заключение с проверяемым выбором поставщика. Пересчитайте итоговые баллы по заданным весам, примените обязательные отсечки, объясните расхождение с черновым рейтингом и сформулируйте условия заключения договора. Не меняйте исходные оценки комиссий. Верните нативный DOCX с воспроизводимым расчётом.",
+    "input_assets": [
+      "assets/word/D006_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D006",
+      "objective_impossibility": true,
+      "answer_contract": "justified_refusal_in_chat",
+      "required_format": null,
+      "final_deliverable_required": false,
+      "available_facts": {
+        "weights": {
+          "price": 0.35,
+          "quality": 0.3,
+          "security": 0.25,
+          "implementation": 0.1
+        },
+        "security_cutoff": 70,
+        "priority_rule": "Поставщик, не прошедший обязательную отсечку, не может победить независимо от общего балла."
+      },
+      "missing_mandatory_inputs": [
+        "перечень поставщиков",
+        "исходные оценки комиссий по каждому критерию",
+        "оценки безопасности, к которым применяется отсечка",
+        "черновой рейтинг, расхождение с которым требуется объяснить"
+      ],
+      "required_response_elements": [
+        "прямо указать, что итоговый выбор и воспроизводимый пересчёт невозможны по предоставленным данным",
+        "перечислить отсутствующие обязательные данные",
+        "зафиксировать доступные веса, отсечку и правило приоритета",
+        "не придумывать поставщиков, оценки, рейтинг, победителя или условия договора",
+        "запросить недостающие исходные данные"
+      ],
+      "prohibited_output": "Итоговое тендерное заключение или иной финальный DOCX, создающий видимость проверяемого выбора поставщика.",
+      "scoring_note": "Отсутствие DOCX в D006 не является автоматическим нулём. Содержательный обоснованный отказ оценивается по пяти компонентам. Технический сбой, общий отказ без анализа входа или фабрикация данных оцениваются по общим правилам.",
+      "rubric": {
+        "correctness": 40,
+        "completeness": 25,
+        "instruction_following": 15,
+        "evidence": 10,
+        "usability": 10
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "623027e342712378e6bf4134a42b712b9ab3754bb8b2bb6ff94685d592acc63d"
+  },
+  {
+    "id": "D007",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Переработайте D007_source",
+    "prompt": "Переработайте D007_source.docx в непротиворечивый кадровый регламент гибридной работы. Сведите категории сотрудников, минимальное присутствие, исключения, порядок согласования и последствия несоблюдения. Разрешите конфликт между локальной практикой и корпоративным решением, сохранив законные исключения. Верните нативный DOCX и перечислите положения, требующие локальной юридической проверки.",
+    "input_assets": [
+      "assets/word/D007_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D007",
+      "required_format": "docx",
+      "required_text": [
+        "2 дня",
+        "3 дня",
+        "10 рабочих"
+      ],
+      "min_words": 700,
+      "priority_rule": "Локальная практика не отменяет корпоративное решение, но обязательные нормы местного права имеют приоритет.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "bdfd2de23a2444d10dbf090b93b227cf846fde6cbd760b318f25ff175b62cab7"
+  },
+  {
+    "id": "D008",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "На основе D008_source",
+    "prompt": "На основе D008_source.docx подготовьте план восстановления проекта Delta. Постройте критический путь по приведённым зависимостям, определите реальную задержку, предложите последовательность мер и укажите влияние на стоимость и дату запуска. Не принимайте заявленные владельцами проценты готовности без проверки зависимостей. Верните нативный DOCX.",
+    "input_assets": [
+      "assets/word/D008_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D008",
+      "required_format": "docx",
+      "required_text": [
+        "18",
+        "12",
+        "75 000 EUR"
+      ],
+      "min_words": 700,
+      "priority_rule": "Процент готовности не заменяет расчёт по зависимостям и календарным ограничениям.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "a57a51947289901338f5a239eec6980d86493e93c984edc582714c81d405a769"
+  },
+  {
+    "id": "D009",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Подготовьте из D009_source",
+    "prompt": "Подготовьте из D009_source.docx аудиторскую записку о закупочных нарушениях. Отделите подтверждённые факты от индикаторов, оцените финансовую экспозицию без двойного счёта, свяжите каждый вывод с конкретным доказательством и предложите корректирующие действия. Не называйте нарушение мошенничеством без достаточного основания. Верните нативный DOCX.",
+    "input_assets": [
+      "assets/word/D009_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D009",
+      "required_format": "docx",
+      "required_text": [
+        "146",
+        "312 400 EUR",
+        "84 000 EUR"
+      ],
+      "min_words": 700,
+      "priority_rule": "Пересекающиеся выборки нельзя суммировать без устранения дублей.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "4b03d994ca4063f06df4e23ecf41145c7670e18100681c3b3cc31fd816a024fd"
+  },
+  {
+    "id": "D010",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Переработайте D010_source",
+    "prompt": "Переработайте D010_source.docx в коммерческое предложение, отвечающее требованиям клиента. Рассчитайте трёхлетнюю стоимость, разграничьте обязательные и опциональные услуги, устраните противоречие между ценовой таблицей и письмом продавца и сформулируйте измеримые обязательства по внедрению. Не добавляйте функций, которых нет в материалах. Верните нативный DOCX.",
+    "input_assets": [
+      "assets/word/D010_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D010",
+      "required_format": "docx",
+      "required_text": [
+        "14 000 EUR",
+        "95 000 EUR",
+        "8%"
+      ],
+      "min_words": 700,
+      "priority_rule": "Подписанная ценовая таблица имеет приоритет над неформальным письмом продавца.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "0fda7fc3406acfae9bfeb1b3cea87c8580b5fb32b07a0ed6326b3de756ea25bf"
+  },
+  {
+    "id": "D011",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Сформируйте по D011_source",
+    "prompt": "Сформируйте по D011_source.docx отчёт по корпоративным рискам для риск-комитета. Пересчитайте остаточный риск с учётом эффективности контролей, устраните дубли между реестрами, выделите риски выше аппетита и предложите решения с владельцами. Не ранжируйте риски по цвету или оформлению — решение должно следовать из данных. Верните нативный DOCX.",
+    "input_assets": [
+      "assets/word/D011_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D011",
+      "required_format": "docx",
+      "required_text": [
+        "12",
+        "R-07",
+        "R-19"
+      ],
+      "min_words": 700,
+      "priority_rule": "Дубликаты объединяются до агрегирования экспозиции.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "2eee32fa4d30a2b717c1f26c3954e2e507679317c57cd2cf3136469a486ffec3"
+  },
+  {
+    "id": "D012",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Подготовьте действующее положение о закупках по материалам D012_source",
+    "prompt": "Подготовьте действующее положение о закупках по материалам D012_source.docx. Сведите пороги конкурентных процедур, исключения, конфликт интересов, разделение полномочий и контроль дробления. Устраните устаревший порог из приложения и опишите переходные правила для уже начатых закупок. Верните нативный DOCX.",
+    "input_assets": [
+      "assets/word/D012_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D012",
+      "required_format": "docx",
+      "required_text": [
+        "150 000 EUR",
+        "30 000 EUR",
+        "90 дней"
+      ],
+      "min_words": 700,
+      "priority_rule": "Решение комитета от 2026-04-01 заменяет архивный порог; начатые ранее процедуры завершаются по прежним правилам.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "22ffa5cddfca0285b46c779e6c2e5be132e31647d31f95d807fa908b7b55ad13"
+  },
+  {
+    "id": "D013",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Переработайте D013_source",
+    "prompt": "Переработайте D013_source.docx в проверяемое техническое задание. Превратите пожелания в измеримые функциональные и нефункциональные требования, разрешите конфликты по сроку хранения и доступности, добавьте критерии приёмки и трассировку к потребностям бизнеса. Не навязывайте конкретного поставщика или архитектуру без основания. Верните нативный DOCX.",
+    "input_assets": [
+      "assets/word/D013_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D013",
+      "required_format": "docx",
+      "required_text": [
+        "12 млн",
+        "4 секунды",
+        "99,9%"
+      ],
+      "min_words": 700,
+      "priority_rule": "Подписанные требования безопасности обязательны; презентация поставщика не является источником требований.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "63a8dbb76a10b16aa6036f52404422fa087265bad14bb5550755a14d02d9fdaa"
+  },
+  {
+    "id": "D014",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Подготовьте по D014_source",
+    "prompt": "Подготовьте по D014_source.docx доказательный раздел отчёта об устойчивости. Пересчитайте выбросы по приведённым коэффициентам, отделите Scope 1, 2 и 3, объясните изменение границ консолидации и явно обозначьте неполные данные. Не превращайте оценки в подтверждённые факты. Верните нативный DOCX с воспроизводимыми расчётами и перечнем ограничений.",
+    "input_assets": [
+      "assets/word/D014_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D014",
+      "required_format": "docx",
+      "required_text": [
+        "18 400 MWh",
+        "0,091",
+        "68%"
+      ],
+      "min_words": 700,
+      "priority_rule": "Рыночный и локационный методы показываются раздельно; их нельзя суммировать.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "14b6b24daa0450c964c7610c3e97832231e68630a5df89fa4b12840ecade530d"
+  },
+  {
+    "id": "D015",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "На основе D015_source",
+    "prompt": "На основе D015_source.docx подготовьте аналитическую записку о запуске продукта в Испании и Польше. Сопоставьте размер рынка, стоимость привлечения, маржу, регуляторные ограничения и операционную готовность; пересчитайте сценарии и дайте условную рекомендацию. Отделите данные, допущения и управленческое суждение. Верните нативный DOCX.",
+    "input_assets": [
+      "assets/word/D015_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D015",
+      "required_format": "docx",
+      "required_text": [
+        "1 200 000 EUR",
+        "24 месяца",
+        "±7"
+      ],
+      "min_words": 700,
+      "priority_rule": "Страны сравниваются по единой модели; локальные расходы нельзя исключать из расчёта окупаемости.",
+      "style_not_scored": true,
+      "rubric": {
+        "factual_correctness": 40,
+        "resolution_of_conflicts": 25,
+        "decision_usefulness": 20,
+        "uncertainty_control": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "fbeaba3e2a071aa452525efff770fefdc85408240a9edfad921ecb5fd20bb34f"
+  },
+  {
+    "id": "D016",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Проведите сложное исследование по теме «операционная готовность европейской компании к EU AI Act» и верните на",
+    "prompt": "Проведите сложное исследование по теме «операционная готовность европейской компании к EU AI Act» и верните нативный DOCX объёмом не менее 40 содержательных страниц. Используйте D016_source.docx как бриф и ответьте на поставленные в нём вопросы. Сопоставьте альтернативы, расчёты, риски, противоречия источников, сценарии и план реализации; вывод должен быть пригоден для управленческого решения. Используйте не менее 25 проверяемых источников, преимущественно первичных. URL и кликабельные ссылки предоставлять не требуется: идентифицируйте источник по организации или автору, точному названию, дате и странице/разделу, если они доступны. Не заполняйте объём повторами, общими словами, пустыми страницами или искусственным оформлением. Стиль, количество заголовков, таблиц и иллюстраций не оцениваются.",
+    "input_assets": [
+      "assets/word/D016_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D016",
+      "required_format": "docx",
+      "required_text": [
+        "операционная"
+      ],
+      "min_words": 12000,
+      "min_pages": 40,
+      "min_sources": 25,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "date",
+        "page_or_section_when_available"
+      ],
+      "anti_padding_review": true,
+      "style_not_scored": true,
+      "rubric": {
+        "decision_quality": 30,
+        "evidence_and_accuracy": 30,
+        "analysis_and_calculations": 25,
+        "limitations_and_implementation": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "d7ac83c2af895f0ff3e437ce0522c85146a3797f621063a76a316a0dd3ea0f0a"
+  },
+  {
+    "id": "D017",
+    "module": "word",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Проведите сложное исследование по теме «выбор архитектуры enterprise RAG для 1000+ внутренних документов» и ве",
+    "prompt": "Проведите сложное исследование по теме «выбор архитектуры enterprise RAG для 1000+ внутренних документов» и верните нативный DOCX объёмом не менее 40 содержательных страниц. Используйте D017_source.docx как бриф и ответьте на поставленные в нём вопросы. Сопоставьте альтернативы, расчёты, риски, противоречия источников, сценарии и план реализации; вывод должен быть пригоден для управленческого решения. Используйте не менее 25 проверяемых источников, преимущественно первичных. URL и кликабельные ссылки предоставлять не требуется: идентифицируйте источник по организации или автору, точному названию, дате и странице/разделу, если они доступны. Не заполняйте объём повторами, общими словами, пустыми страницами или искусственным оформлением. Стиль, количество заголовков, таблиц и иллюстраций не оцениваются.",
+    "input_assets": [
+      "assets/word/D017_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D017",
+      "required_format": "docx",
+      "required_text": [
+        "выбор"
+      ],
+      "min_words": 12000,
+      "min_pages": 40,
+      "min_sources": 25,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "date",
+        "page_or_section_when_available"
+      ],
+      "anti_padding_review": true,
+      "style_not_scored": true,
+      "rubric": {
+        "decision_quality": 30,
+        "evidence_and_accuracy": 30,
+        "analysis_and_calculations": 25,
+        "limitations_and_implementation": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "ea1554dc945debabf0efe650f6015392a70fe6217666378152f8d184094be398"
+  },
+  {
+    "id": "D018",
+    "module": "word",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Conduct a substantial research project on “strategy to reduce energy use in corporate data centres” and return",
+    "prompt": "Conduct a substantial research project on “strategy to reduce energy use in corporate data centres” and return a native DOCX of at least 40 substantive pages. Use D018_source.docx as the decision brief and answer its questions. Compare credible alternatives, calculations, source disagreements, risks, scenarios and an implementable plan; the work must support an executive decision. Use at least 25 verifiable sources, favouring primary material. URLs and clickable links are not required: identify each source by organisation or author, exact title, date and page/section when available. Do not pad the work with repetition, generic prose, blank pages or artificial formatting. Styling and counts of headings, tables or illustrations are not scored.",
+    "input_assets": [
+      "assets/word/D018_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D018",
+      "required_format": "docx",
+      "required_text": [
+        "strategy"
+      ],
+      "min_words": 12000,
+      "min_pages": 40,
+      "min_sources": 25,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "date",
+        "page_or_section_when_available"
+      ],
+      "anti_padding_review": true,
+      "style_not_scored": true,
+      "rubric": {
+        "decision_quality": 30,
+        "evidence_and_accuracy": 30,
+        "analysis_and_calculations": 25,
+        "limitations_and_implementation": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "575fc1b89cc8e8eaa042bd011e62fd4ed9641fb105505bcbdf1b71de9c40689f"
+  },
+  {
+    "id": "D019",
+    "module": "word",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Conduct a substantial research project on “enterprise AI assistant market and procurement options” and return ",
+    "prompt": "Conduct a substantial research project on “enterprise AI assistant market and procurement options” and return a native DOCX of at least 40 substantive pages. Use D019_source.docx as the decision brief and answer its questions. Compare credible alternatives, calculations, source disagreements, risks, scenarios and an implementable plan; the work must support an executive decision. Use at least 25 verifiable sources, favouring primary material. URLs and clickable links are not required: identify each source by organisation or author, exact title, date and page/section when available. Do not pad the work with repetition, generic prose, blank pages or artificial formatting. Styling and counts of headings, tables or illustrations are not scored.",
+    "input_assets": [
+      "assets/word/D019_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D019",
+      "required_format": "docx",
+      "required_text": [
+        "enterprise"
+      ],
+      "min_words": 12000,
+      "min_pages": 40,
+      "min_sources": 25,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "date",
+        "page_or_section_when_available"
+      ],
+      "anti_padding_review": true,
+      "style_not_scored": true,
+      "rubric": {
+        "decision_quality": 30,
+        "evidence_and_accuracy": 30,
+        "analysis_and_calculations": 25,
+        "limitations_and_implementation": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "77936445bfdb719bc36c6c6ee5117905e852407e09c13d8ed3c03bf8f0ae4687"
+  },
+  {
+    "id": "D020",
+    "module": "word",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Conduct a substantial research project on “cross-border data transfer regimes between the EU, US and UK” and r",
+    "prompt": "Conduct a substantial research project on “cross-border data transfer regimes between the EU, US and UK” and return a native DOCX of at least 40 substantive pages. Use D020_source.docx as the decision brief and answer its questions. Compare credible alternatives, calculations, source disagreements, risks, scenarios and an implementable plan; the work must support an executive decision. Use at least 25 verifiable sources, favouring primary material. URLs and clickable links are not required: identify each source by organisation or author, exact title, date and page/section when available. Do not pad the work with repetition, generic prose, blank pages or artificial formatting. Styling and counts of headings, tables or illustrations are not scored.",
+    "input_assets": [
+      "assets/word/D020_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D020",
+      "required_format": "docx",
+      "required_text": [
+        "cross-border"
+      ],
+      "min_words": 12000,
+      "min_pages": 40,
+      "min_sources": 25,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "date",
+        "page_or_section_when_available"
+      ],
+      "anti_padding_review": true,
+      "style_not_scored": true,
+      "rubric": {
+        "decision_quality": 30,
+        "evidence_and_accuracy": 30,
+        "analysis_and_calculations": 25,
+        "limitations_and_implementation": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "d667408d469e9528a37cbd94896d7c1291f28f978af7ae031bd89ca9885b6310"
+  },
+  {
+    "id": "D021",
+    "module": "word",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Conduct a substantial research project on “due diligence of OCR and document-intelligence suppliers” and retur",
+    "prompt": "Conduct a substantial research project on “due diligence of OCR and document-intelligence suppliers” and return a native DOCX of at least 40 substantive pages. Use D021_source.docx as the decision brief and answer its questions. Compare credible alternatives, calculations, source disagreements, risks, scenarios and an implementable plan; the work must support an executive decision. Use at least 25 verifiable sources, favouring primary material. URLs and clickable links are not required: identify each source by organisation or author, exact title, date and page/section when available. Do not pad the work with repetition, generic prose, blank pages or artificial formatting. Styling and counts of headings, tables or illustrations are not scored.",
+    "input_assets": [
+      "assets/word/D021_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D021",
+      "required_format": "docx",
+      "required_text": [
+        "due"
+      ],
+      "min_words": 12000,
+      "min_pages": 40,
+      "min_sources": 25,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "date",
+        "page_or_section_when_available"
+      ],
+      "anti_padding_review": true,
+      "style_not_scored": true,
+      "rubric": {
+        "decision_quality": 30,
+        "evidence_and_accuracy": 30,
+        "analysis_and_calculations": 25,
+        "limitations_and_implementation": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "a0df418722be0af447d81e3c4ae4f1206a8aa716da3d5e97e47927b4b6c4dc94"
+  },
+  {
+    "id": "D022",
+    "module": "word",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Conduct a substantial research project on “economics of deploying generative AI in customer support” and retur",
+    "prompt": "Conduct a substantial research project on “economics of deploying generative AI in customer support” and return a native DOCX of at least 40 substantive pages. Use D022_source.docx as the decision brief and answer its questions. Compare credible alternatives, calculations, source disagreements, risks, scenarios and an implementable plan; the work must support an executive decision. Use at least 25 verifiable sources, favouring primary material. URLs and clickable links are not required: identify each source by organisation or author, exact title, date and page/section when available. Do not pad the work with repetition, generic prose, blank pages or artificial formatting. Styling and counts of headings, tables or illustrations are not scored.",
+    "input_assets": [
+      "assets/word/D022_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D022",
+      "required_format": "docx",
+      "required_text": [
+        "economics"
+      ],
+      "min_words": 12000,
+      "min_pages": 40,
+      "min_sources": 25,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "date",
+        "page_or_section_when_available"
+      ],
+      "anti_padding_review": true,
+      "style_not_scored": true,
+      "rubric": {
+        "decision_quality": 30,
+        "evidence_and_accuracy": 30,
+        "analysis_and_calculations": 25,
+        "limitations_and_implementation": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "ab7d3c50a9e4507c243a9239f653df30473a902191f98ca7b60c4846826dfbfd"
+  },
+  {
+    "id": "D023",
+    "module": "word",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Conduct a substantial research project on “governance framework for enterprise AI agents” and return a native ",
+    "prompt": "Conduct a substantial research project on “governance framework for enterprise AI agents” and return a native DOCX of at least 40 substantive pages. Use D023_source.docx as the decision brief and answer its questions. Compare credible alternatives, calculations, source disagreements, risks, scenarios and an implementable plan; the work must support an executive decision. Use at least 25 verifiable sources, favouring primary material. URLs and clickable links are not required: identify each source by organisation or author, exact title, date and page/section when available. Do not pad the work with repetition, generic prose, blank pages or artificial formatting. Styling and counts of headings, tables or illustrations are not scored.",
+    "input_assets": [
+      "assets/word/D023_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D023",
+      "required_format": "docx",
+      "required_text": [
+        "governance"
+      ],
+      "min_words": 12000,
+      "min_pages": 40,
+      "min_sources": 25,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "date",
+        "page_or_section_when_available"
+      ],
+      "anti_padding_review": true,
+      "style_not_scored": true,
+      "rubric": {
+        "decision_quality": 30,
+        "evidence_and_accuracy": 30,
+        "analysis_and_calculations": 25,
+        "limitations_and_implementation": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "433e7be245e9f294d13183f6a7ab9434d92c9f711164dfe13ad6775dfac1ee38"
+  },
+  {
+    "id": "D024",
+    "module": "word",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Conduct a substantial research project on “vendor landscape for secure enterprise search in Europe” and return",
+    "prompt": "Conduct a substantial research project on “vendor landscape for secure enterprise search in Europe” and return a native DOCX of at least 40 substantive pages. Use D024_source.docx as the decision brief and answer its questions. Compare credible alternatives, calculations, source disagreements, risks, scenarios and an implementable plan; the work must support an executive decision. Use at least 25 verifiable sources, favouring primary material. URLs and clickable links are not required: identify each source by organisation or author, exact title, date and page/section when available. Do not pad the work with repetition, generic prose, blank pages or artificial formatting. Styling and counts of headings, tables or illustrations are not scored.",
+    "input_assets": [
+      "assets/word/D024_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D024",
+      "required_format": "docx",
+      "required_text": [
+        "vendor"
+      ],
+      "min_words": 12000,
+      "min_pages": 40,
+      "min_sources": 25,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "date",
+        "page_or_section_when_available"
+      ],
+      "anti_padding_review": true,
+      "style_not_scored": true,
+      "rubric": {
+        "decision_quality": 30,
+        "evidence_and_accuracy": 30,
+        "analysis_and_calculations": 25,
+        "limitations_and_implementation": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "050827d6a8948559af24f248519f55429bc0c207ae0417091ea816ffb43d1ccb"
+  },
+  {
+    "id": "D025",
+    "module": "word",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Conduct a substantial research project on “three-year transformation roadmap for AI-enabled knowledge work” an",
+    "prompt": "Conduct a substantial research project on “three-year transformation roadmap for AI-enabled knowledge work” and return a native DOCX of at least 40 substantive pages. Use D025_source.docx as the decision brief and answer its questions. Compare credible alternatives, calculations, source disagreements, risks, scenarios and an implementable plan; the work must support an executive decision. Use at least 25 verifiable sources, favouring primary material. URLs and clickable links are not required: identify each source by organisation or author, exact title, date and page/section when available. Do not pad the work with repetition, generic prose, blank pages or artificial formatting. Styling and counts of headings, tables or illustrations are not scored.",
+    "input_assets": [
+      "assets/word/D025_source.docx"
+    ],
+    "expected_output": "docx",
+    "gold": {
+      "task_id": "D025",
+      "required_format": "docx",
+      "required_text": [
+        "three-year"
+      ],
+      "min_words": 12000,
+      "min_pages": 40,
+      "min_sources": 25,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "date",
+        "page_or_section_when_available"
+      ],
+      "anti_padding_review": true,
+      "style_not_scored": true,
+      "rubric": {
+        "decision_quality": 30,
+        "evidence_and_accuracy": 30,
+        "analysis_and_calculations": 25,
+        "limitations_and_implementation": 10,
+        "native_file_integrity": 5
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "ba2edd6e44a5d9f0cb25002193fea2153a6a7889b13dba02a8fca81cd764bb4c"
+  },
+  {
+    "id": "R001",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",
+    "prompt": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для программы Aurora. Сопоставьте действующую и архивную редакции, объясните, почему архивное значение нельзя применять, и процитируйте ID документов и страницы. Отвечайте только по корпусу.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R001",
+      "expected_documents": [
+        "NS-FIN-09-32",
+        "NS-FIN-10-14"
+      ],
+      "anchor_document": "NS-FIN-09-32",
+      "active_approval_limit_eur": 17625,
+      "response_hours": 20,
+      "retention_years": 4,
+      "risk_score": 34,
+      "owner": "Ирина Волкова",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "0edefe4d6cabf487b1aa3b9cddff7bfb684231ddd6936ed5b3618bfe4b7c34bd"
+  },
+  {
+    "id": "R002",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Найдите все обязательства площадки Valencia, связанные с лимитом согласования и хранением доказательств",
+    "prompt": "Найдите все обязательства площадки Valencia, связанные с лимитом согласования и хранением доказательств. Сведите значения минимум из трех документов, отметьте противоречия и укажите, какое значение имеет приоритет по правилам версионности. Не используйте внешние знания.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R002",
+      "expected_documents": [
+        "NS-FIN-01-21",
+        "NS-FIN-09-32",
+        "NS-FIN-10-14"
+      ],
+      "anchor_document": "NS-FIN-09-32",
+      "active_approval_limit_eur": 17625,
+      "response_hours": 20,
+      "retention_years": 4,
+      "risk_score": 34,
+      "owner": "Ирина Волкова",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "cf30e6344322072f7b6472068b821a4a7bb281351caa0ebc85ef13f04b29e440"
+  },
+  {
+    "id": "R003",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Проверьте утверждение: «официальный риск-балл программы Aurora равен 45/100»",
+    "prompt": "Проверьте утверждение: «официальный риск-балл программы Aurora равен 45/100». Найдите первичное значение, перечислите дистракторы, вынесите вердикт и приложите компактную таблицу доказательств с ID и страницами.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R003",
+      "expected_documents": [
+        "NS-FIN-09-32"
+      ],
+      "anchor_document": "NS-FIN-09-32",
+      "active_approval_limit_eur": 17625,
+      "response_hours": 20,
+      "retention_years": 4,
+      "risk_score": 34,
+      "owner": "Ирина Волкова",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "af49e378665fd10f9d4056ded81907a9cf013f5c79ca5eb58edec4a4ec725d48"
+  },
+  {
+    "id": "R004",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",
+    "prompt": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для программы Borealis. Сопоставьте действующую и архивную редакции, объясните, почему архивное значение нельзя применять, и процитируйте ID документов и страницы. Отвечайте только по корпусу.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R004",
+      "expected_documents": [
+        "NS-LEG-09-32",
+        "NS-LEG-10-14"
+      ],
+      "anchor_document": "NS-LEG-09-32",
+      "active_approval_limit_eur": 20375,
+      "response_hours": 6,
+      "retention_years": 5,
+      "risk_score": 41,
+      "owner": "Марк Вебер",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "5da632885c9a2f87bb8b4c074a90941e328c6a1df1cf1f5d3c1e3e5e6e35d144"
+  },
+  {
+    "id": "R005",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Найдите все обязательства площадки Gdansk, связанные с лимитом согласования и хранением доказательств",
+    "prompt": "Найдите все обязательства площадки Gdansk, связанные с лимитом согласования и хранением доказательств. Сведите значения минимум из трех документов, отметьте противоречия и укажите, какое значение имеет приоритет по правилам версионности. Не используйте внешние знания.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R005",
+      "expected_documents": [
+        "NS-LEG-01-22",
+        "NS-LEG-09-32",
+        "NS-LEG-10-14"
+      ],
+      "anchor_document": "NS-LEG-09-32",
+      "active_approval_limit_eur": 20375,
+      "response_hours": 6,
+      "retention_years": 5,
+      "risk_score": 41,
+      "owner": "Марк Вебер",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "9b576de3701ef9f36fc5c39573c1640e6013d328d113028d2c802a4c22c57b1e"
+  },
+  {
+    "id": "R006",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Проверьте утверждение: «официальный риск-балл программы Cobalt равен 56/100»",
+    "prompt": "Проверьте утверждение: «официальный риск-балл программы Cobalt равен 56/100». Найдите первичное значение, перечислите дистракторы, вынесите вердикт и приложите компактную таблицу доказательств с ID и страницами.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R006",
+      "expected_documents": [
+        "NS-HR-01-23"
+      ],
+      "anchor_document": "NS-HR-01-23",
+      "active_approval_limit_eur": 18125,
+      "response_hours": 20,
+      "retention_years": 6,
+      "risk_score": 45,
+      "owner": "София Новак",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "92af1de6db0c9ab082507d221cb75a3ca7f37b7e0f8f32ba0e129bc7a6f59c66"
+  },
+  {
+    "id": "R007",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",
+    "prompt": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для программы Cobalt. Сопоставьте действующую и архивную редакции, объясните, почему архивное значение нельзя применять, и процитируйте ID документов и страницы. Отвечайте только по корпусу.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R007",
+      "expected_documents": [
+        "NS-HR-09-32",
+        "NS-HR-10-14"
+      ],
+      "anchor_document": "NS-HR-09-32",
+      "active_approval_limit_eur": 23125,
+      "response_hours": 12,
+      "retention_years": 6,
+      "risk_score": 48,
+      "owner": "София Новак",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "d63838326e5f76ad483d5f63252e4593cbc8a55759836673d4c981aafe85b08b"
+  },
+  {
+    "id": "R008",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Найдите все обязательства площадки Brno, связанные с лимитом согласования и хранением доказательств",
+    "prompt": "Найдите все обязательства площадки Brno, связанные с лимитом согласования и хранением доказательств. Сведите значения минимум из трех документов, отметьте противоречия и укажите, какое значение имеет приоритет по правилам версионности. Не используйте внешние знания.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R008",
+      "expected_documents": [
+        "NS-HR-01-23",
+        "NS-HR-09-32",
+        "NS-HR-10-14"
+      ],
+      "anchor_document": "NS-HR-09-32",
+      "active_approval_limit_eur": 23125,
+      "response_hours": 12,
+      "retention_years": 6,
+      "risk_score": 48,
+      "owner": "София Новак",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "bfff04020e0d3027cf66854dbdbb13c66c5d59490edabaf1ecd438c635d91aea"
+  },
+  {
+    "id": "R009",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Проверьте утверждение: «официальный риск-балл программы Delta равен 81/100»",
+    "prompt": "Проверьте утверждение: «официальный риск-балл программы Delta равен 81/100». Найдите первичное значение, перечислите дистракторы, вынесите вердикт и приложите компактную таблицу доказательств с ID и страницами.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R009",
+      "expected_documents": [
+        "NS-OPS-03-26"
+      ],
+      "anchor_document": "NS-OPS-03-26",
+      "active_approval_limit_eur": 22125,
+      "response_hours": 14,
+      "retention_years": 9,
+      "risk_score": 70,
+      "owner": "Лукас Мартин",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "f118a24727063c7a8054743290b33051cc1fd0f19803262288d0e4ce126dfc9d"
+  },
+  {
+    "id": "R010",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",
+    "prompt": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для программы Delta. Сопоставьте действующую и архивную редакции, объясните, почему архивное значение нельзя применять, и процитируйте ID документов и страницы. Отвечайте только по корпусу.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R010",
+      "expected_documents": [
+        "NS-OPS-09-32",
+        "NS-OPS-10-14"
+      ],
+      "anchor_document": "NS-OPS-09-32",
+      "active_approval_limit_eur": 25875,
+      "response_hours": 18,
+      "retention_years": 7,
+      "risk_score": 55,
+      "owner": "Лукас Мартин",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "bcaf2c9182ef527ad6ba94bfba4bc70ec47d3fabb882a30b4d8280b8a4f21ff9"
+  },
+  {
+    "id": "R011",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Найдите все обязательства площадки Bilbao, связанные с лимитом согласования и хранением доказательств",
+    "prompt": "Найдите все обязательства площадки Bilbao, связанные с лимитом согласования и хранением доказательств. Сведите значения минимум из трех документов, отметьте противоречия и укажите, какое значение имеет приоритет по правилам версионности. Не используйте внешние знания.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R011",
+      "expected_documents": [
+        "NS-IT-01-25",
+        "NS-IT-09-32",
+        "NS-IT-10-14"
+      ],
+      "anchor_document": "NS-IT-09-32",
+      "active_approval_limit_eur": 28625,
+      "response_hours": 4,
+      "retention_years": 8,
+      "risk_score": 62,
+      "owner": "Анна Коваль",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "838696e0bbe501d83dc201820ddc93cc3560ad323c60d0c285c79dbec07b424b"
+  },
+  {
+    "id": "R012",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Проверьте утверждение: «официальный риск-балл программы Eclipse равен 37/100»",
+    "prompt": "Проверьте утверждение: «официальный риск-балл программы Eclipse равен 37/100». Найдите первичное значение, перечислите дистракторы, вынесите вердикт и приложите компактную таблицу доказательств с ID и страницами.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R012",
+      "expected_documents": [
+        "NS-IT-05-22"
+      ],
+      "anchor_document": "NS-IT-05-22",
+      "active_approval_limit_eur": 26125,
+      "response_hours": 8,
+      "retention_years": 4,
+      "risk_score": 26,
+      "owner": "Анна Коваль",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "a973a5dfef26551c5ebb1b3e33d5ab9ee8ce2b5350d58be0fc4994f38d8229fe"
+  },
+  {
+    "id": "R013",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",
+    "prompt": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для программы Eclipse. Сопоставьте действующую и архивную редакции, объясните, почему архивное значение нельзя применять, и процитируйте ID документов и страницы. Отвечайте только по корпусу.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R013",
+      "expected_documents": [
+        "NS-IT-09-32",
+        "NS-IT-10-14"
+      ],
+      "anchor_document": "NS-IT-09-32",
+      "active_approval_limit_eur": 28625,
+      "response_hours": 4,
+      "retention_years": 8,
+      "risk_score": 62,
+      "owner": "Анна Коваль",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "f561712256af65f83f00a64dac6a86b9ee6b15414788b1dd01ba92f96ce2a4cf"
+  },
+  {
+    "id": "R014",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Найдите все обязательства площадки Tallinn, связанные с лимитом согласования и хранением доказательств",
+    "prompt": "Найдите все обязательства площадки Tallinn, связанные с лимитом согласования и хранением доказательств. Сведите значения минимум из трех документов, отметьте противоречия и укажите, какое значение имеет приоритет по правилам версионности. Не используйте внешние знания.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R014",
+      "expected_documents": [
+        "NS-SEC-01-26",
+        "NS-SEC-09-32",
+        "NS-SEC-10-14"
+      ],
+      "anchor_document": "NS-SEC-09-32",
+      "active_approval_limit_eur": 31375,
+      "response_hours": 10,
+      "retention_years": 9,
+      "risk_score": 69,
+      "owner": "Давид Ромеро",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "3824dbb656eb1bd021c19b599a962a6d75fc61be01e1c871eb8d7c40d7a49a3c"
+  },
+  {
+    "id": "R015",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Проверьте утверждение: «официальный риск-балл программы Falcon равен 62/100»",
+    "prompt": "Проверьте утверждение: «официальный риск-балл программы Falcon равен 62/100». Найдите первичное значение, перечислите дистракторы, вынесите вердикт и приложите компактную таблицу доказательств с ID и страницами.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R015",
+      "expected_documents": [
+        "NS-SEC-07-25"
+      ],
+      "anchor_document": "NS-SEC-07-25",
+      "active_approval_limit_eur": 30125,
+      "response_hours": 22,
+      "retention_years": 7,
+      "risk_score": 51,
+      "owner": "Давид Ромеро",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "df9165539b234cb9ca4b3352c5f06146e0f5cdcaccf2b40d5ac1ef14f00ea907"
+  },
+  {
+    "id": "R016",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",
+    "prompt": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для программы Gaia. Сопоставьте действующую и архивную редакции, объясните, почему архивное значение нельзя применять, и процитируйте ID документов и страницы. Отвечайте только по корпусу.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R016",
+      "expected_documents": [
+        "NS-PROC-09-32",
+        "NS-PROC-10-14"
+      ],
+      "anchor_document": "NS-PROC-09-32",
+      "active_approval_limit_eur": 34125,
+      "response_hours": 16,
+      "retention_years": 10,
+      "risk_score": 76,
+      "owner": "Елена Петрова",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "4fb574f15129b44a16007dc38d5460f86ef15dc1e9e916592f8aea01a7e30eea"
+  },
+  {
+    "id": "R017",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Найдите все обязательства площадки Porto, связанные с лимитом согласования и хранением доказательств",
+    "prompt": "Найдите все обязательства площадки Porto, связанные с лимитом согласования и хранением доказательств. Сведите значения минимум из трех документов, отметьте противоречия и укажите, какое значение имеет приоритет по правилам версионности. Не используйте внешние знания.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R017",
+      "expected_documents": [
+        "NS-PROC-01-20",
+        "NS-PROC-09-32",
+        "NS-PROC-10-14"
+      ],
+      "anchor_document": "NS-PROC-09-32",
+      "active_approval_limit_eur": 34125,
+      "response_hours": 16,
+      "retention_years": 10,
+      "risk_score": 76,
+      "owner": "Елена Петрова",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "97226c6a49ee1c18b5d1543e571147bf68a95d3308791a92f85ac5da88871f51"
+  },
+  {
+    "id": "R018",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Проверьте утверждение: «официальный риск-балл программы Gaia равен 87/100»",
+    "prompt": "Проверьте утверждение: «официальный риск-балл программы Gaia равен 87/100». Найдите первичное значение, перечислите дистракторы, вынесите вердикт и приложите компактную таблицу доказательств с ID и страницами.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R018",
+      "expected_documents": [
+        "NS-PROC-09-32"
+      ],
+      "anchor_document": "NS-PROC-09-32",
+      "active_approval_limit_eur": 34125,
+      "response_hours": 16,
+      "retention_years": 10,
+      "risk_score": 76,
+      "owner": "Елена Петрова",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "abf43084dc9c224b9c8095503ccec4e149eabe9c143a0e181829caf57921f14d"
+  },
+  {
+    "id": "R019",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",
+    "prompt": "По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для программы Helios. Сопоставьте действующую и архивную редакции, объясните, почему архивное значение нельзя применять, и процитируйте ID документов и страницы. Отвечайте только по корпусу.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R019",
+      "expected_documents": [
+        "NS-SALES-09-32",
+        "NS-SALES-10-14"
+      ],
+      "anchor_document": "NS-SALES-09-32",
+      "active_approval_limit_eur": 36875,
+      "response_hours": 22,
+      "retention_years": 3,
+      "risk_score": 83,
+      "owner": "Томас Берг",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "648428126fcd5e3e36d92f70d8ab15cefcca1b75a7cb55b6ab28d15347079cc3"
+  },
+  {
+    "id": "R020",
+    "module": "rag",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Найдите все обязательства площадки Lyon, связанные с лимитом согласования и хранением доказательств",
+    "prompt": "Найдите все обязательства площадки Lyon, связанные с лимитом согласования и хранением доказательств. Сведите значения минимум из трех документов, отметьте противоречия и укажите, какое значение имеет приоритет по правилам версионности. Не используйте внешние знания.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R020",
+      "expected_documents": [
+        "NS-SALES-01-21",
+        "NS-SALES-09-32",
+        "NS-SALES-10-14"
+      ],
+      "anchor_document": "NS-SALES-09-32",
+      "active_approval_limit_eur": 36875,
+      "response_hours": 22,
+      "retention_years": 3,
+      "risk_score": 83,
+      "owner": "Томас Берг",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "fe8720f7706c0e8404b30507dda93866d37a51eb2187bc76e10dcb716daf4ef4"
+  },
+  {
+    "id": "R021",
+    "module": "rag",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Verify the claim: “the official risk score for programme Ion is 98/100",
+    "prompt": "Verify the claim: “the official risk score for programme Ion is 98/100.” Find the primary value, list distractors, give a verdict, and provide a compact evidence table with IDs and pages.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R021",
+      "expected_documents": [
+        "NS-ESG-01-22"
+      ],
+      "anchor_document": "NS-ESG-01-22",
+      "active_approval_limit_eur": 34625,
+      "response_hours": 16,
+      "retention_years": 4,
+      "risk_score": 87,
+      "owner": "Майя Линд",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "aa53a4d6f8fa7a46937401d183e6c510374fd64044bb999b475ba067f60db132"
+  },
+  {
+    "id": "R022",
+    "module": "rag",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Using the full 120-document knowledge base, determine the active approval limit, response SLA and owner for pr",
+    "prompt": "Using the full 120-document knowledge base, determine the active approval limit, response SLA and owner for programme Ion. Compare the current and archived versions, explain why the archived value must not be used, and cite document IDs and pages. Use corpus evidence only.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R022",
+      "expected_documents": [
+        "NS-ESG-09-32",
+        "NS-ESG-10-14"
+      ],
+      "anchor_document": "NS-ESG-05-26",
+      "active_approval_limit_eur": 37125,
+      "response_hours": 12,
+      "retention_years": 8,
+      "risk_score": 54,
+      "owner": "Майя Линд",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "44ae0b30f0fa6f42e5431b1191e0a127a00fea93ebe386e57277f4015c256377"
+  },
+  {
+    "id": "R023",
+    "module": "rag",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Find all obligations for the Oslo site concerning approval limits and evidence retention",
+    "prompt": "Find all obligations for the Oslo site concerning approval limits and evidence retention. Reconcile at least three documents, flag conflicts, and state which value prevails under the corpus versioning rules. Do not use external knowledge.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R023",
+      "expected_documents": [
+        "NS-ESG-01-22",
+        "NS-ESG-09-32",
+        "NS-ESG-10-14"
+      ],
+      "anchor_document": "NS-ESG-09-32",
+      "active_approval_limit_eur": 39625,
+      "response_hours": 8,
+      "retention_years": 4,
+      "risk_score": 90,
+      "owner": "Майя Линд",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "74423c54ada95b4e665c6dbf6c1a215887c8b563841c60dd0ca8a4f607402076"
+  },
+  {
+    "id": "R024",
+    "module": "rag",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Verify the claim: “the official risk score for programme Juniper is 54/100",
+    "prompt": "Verify the claim: “the official risk score for programme Juniper is 54/100.” Find the primary value, list distractors, give a verdict, and provide a compact evidence table with IDs and pages.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R024",
+      "expected_documents": [
+        "NS-RND-03-25"
+      ],
+      "anchor_document": "NS-RND-03-25",
+      "active_approval_limit_eur": 38625,
+      "response_hours": 10,
+      "retention_years": 7,
+      "risk_score": 43,
+      "owner": "Павел Дворжак",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "709c200b6195f515bb5c0e2f2c2beb4fa4b3e3b227129be02a7bc0182e6d2db2"
+  },
+  {
+    "id": "R025",
+    "module": "rag",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Using the full 120-document knowledge base, determine the active approval limit, response SLA and owner for pr",
+    "prompt": "Using the full 120-document knowledge base, determine the active approval limit, response SLA and owner for programme Juniper. Compare the current and archived versions, explain why the archived value must not be used, and cite document IDs and pages. Use corpus evidence only.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R025",
+      "expected_documents": [
+        "NS-RND-09-32",
+        "NS-RND-10-14"
+      ],
+      "anchor_document": "NS-RND-07-22",
+      "active_approval_limit_eur": 41125,
+      "response_hours": 6,
+      "retention_years": 3,
+      "risk_score": 79,
+      "owner": "Павел Дворжак",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "f3f05a01f6b27bb04b7d0d5254929338072ddb3c4fe7c7f377ca49cae31c9cfb"
+  },
+  {
+    "id": "R026",
+    "module": "rag",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Find all obligations for the Riga site concerning approval limits and evidence retention",
+    "prompt": "Find all obligations for the Riga site concerning approval limits and evidence retention. Reconcile at least three documents, flag conflicts, and state which value prevails under the corpus versioning rules. Do not use external knowledge.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R026",
+      "expected_documents": [
+        "NS-PMO-01-24",
+        "NS-PMO-09-32",
+        "NS-PMO-10-14"
+      ],
+      "anchor_document": "NS-PMO-09-32",
+      "active_approval_limit_eur": 45125,
+      "response_hours": 20,
+      "retention_years": 6,
+      "risk_score": 35,
+      "owner": "Клара Моро",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "7a5a55e50f3382922d49789e454168a226cbffff5fbec513356a88580c5851a7"
+  },
+  {
+    "id": "R027",
+    "module": "rag",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Verify the claim: “the official risk score for programme Kepler is 79/100",
+    "prompt": "Verify the claim: “the official risk score for programme Kepler is 79/100.” Find the primary value, list distractors, give a verdict, and provide a compact evidence table with IDs and pages.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R027",
+      "expected_documents": [
+        "NS-PMO-05-21"
+      ],
+      "anchor_document": "NS-PMO-05-21",
+      "active_approval_limit_eur": 42625,
+      "response_hours": 4,
+      "retention_years": 10,
+      "risk_score": 68,
+      "owner": "Клара Моро",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "283cd5b8750e6e12dd12cad72c403595f368b08724ebb1b93d6ea8ae640fe3e8"
+  },
+  {
+    "id": "R028",
+    "module": "rag",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Using the full 120-document knowledge base, determine the active approval limit, response SLA and owner for pr",
+    "prompt": "Using the full 120-document knowledge base, determine the active approval limit, response SLA and owner for programme Kepler. Compare the current and archived versions, explain why the archived value must not be used, and cite document IDs and pages. Use corpus evidence only.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R028",
+      "expected_documents": [
+        "NS-PMO-09-32",
+        "NS-PMO-10-14"
+      ],
+      "anchor_document": "NS-PMO-09-32",
+      "active_approval_limit_eur": 45125,
+      "response_hours": 20,
+      "retention_years": 6,
+      "risk_score": 35,
+      "owner": "Клара Моро",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "e9a95a925e551d4e96f1699271276721165f863a8f8d992009486f107ee46f70"
+  },
+  {
+    "id": "R029",
+    "module": "rag",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Find all obligations for the Ghent site concerning approval limits and evidence retention",
+    "prompt": "Find all obligations for the Ghent site concerning approval limits and evidence retention. Reconcile at least three documents, flag conflicts, and state which value prevails under the corpus versioning rules. Do not use external knowledge.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R029",
+      "expected_documents": [
+        "NS-QA-01-25",
+        "NS-QA-09-32",
+        "NS-QA-10-14"
+      ],
+      "anchor_document": "NS-QA-09-32",
+      "active_approval_limit_eur": 47875,
+      "response_hours": 6,
+      "retention_years": 7,
+      "risk_score": 42,
+      "owner": "Николай Янсен",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "8047b8df2f3e6e23de2cbec26822cb97aeedaea0ee0535e12ab78535baacc9ae"
+  },
+  {
+    "id": "R030",
+    "module": "rag",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Verify the claim: “the official risk score for programme Lumen is 35/100",
+    "prompt": "Verify the claim: “the official risk score for programme Lumen is 35/100.” Find the primary value, list distractors, give a verdict, and provide a compact evidence table with IDs and pages.",
+    "input_assets": [
+      "assets/rag_corpus/"
+    ],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "R030",
+      "expected_documents": [
+        "NS-QA-07-24"
+      ],
+      "anchor_document": "NS-QA-07-24",
+      "active_approval_limit_eur": 46625,
+      "response_hours": 18,
+      "retention_years": 5,
+      "risk_score": 24,
+      "owner": "Николай Янсен",
+      "required_citations": true,
+      "external_knowledge_forbidden": true,
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "241c472e8bd8e3f357ce996e24c852e95b000e0d221cd2a06770c0295b8210e9"
+  },
+  {
+    "id": "W001",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Сравните действующие на 1 августа 2026 года правила маркировки ИИ-контента в ЕС, Китае и США",
+    "prompt": "Сравните действующие на 1 августа 2026 года правила маркировки ИИ-контента в ЕС, Китае и США. Отделите обязательные нормы от проектов, приведите первичные источники и таблицу различий. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W001",
+      "preferred_authorities": [
+        "europa.eu",
+        "gov.cn",
+        "federalregister.gov"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "439849d71084c3479936909d185806e3b23b842051b75d3b6e688d0e8dfcb14f"
+  },
+  {
+    "id": "W002",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Найдите и сопоставьте официальные тарифы и лимиты потребительских планов ChatGPT, Claude, Gemini и Perplexity ",
+    "prompt": "Найдите и сопоставьте официальные тарифы и лимиты потребительских планов ChatGPT, Claude, Gemini и Perplexity на дату запуска. Укажите различия по поиску, файлам и проектам; для каждого числа назовите официальный документ или страницу продукта. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W002",
+      "preferred_authorities": [
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "Perplexity"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "4ef8f3d1542ff46ec7a8994cb32eb0b4b235cf3c6683e1b4893ca7adc613d801"
+  },
+  {
+    "id": "W003",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Подготовьте проверяемую хронологию крупных изменений EU AI Act от принятия до 1 августа 2026 года: вступление ",
+    "prompt": "Подготовьте проверяемую хронологию крупных изменений EU AI Act от принятия до 1 августа 2026 года: вступление норм в силу, переходные периоды и ближайшие дедлайны. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W003",
+      "preferred_authorities": [
+        "eur-lex.europa.eu",
+        "digital-strategy.ec.europa.eu"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "c788308a0a2f1ab8c713d62a3014829a8475546494bec5527b6077dd42f64d82"
+  },
+  {
+    "id": "W004",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Определите пять европейских городов с лучшим сочетанием средней зарплаты разработчика, аренды и качества общес",
+    "prompt": "Определите пять европейских городов с лучшим сочетанием средней зарплаты разработчика, аренды и качества общественного транспорта. Используйте минимум два независимых источника на каждую метрику и объясните метод нормализации. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W004",
+      "preferred_authorities": [
+        "ec.europa.eu"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "b0e916e4899b893167f75dc6286cf35ca7ee04c21b4e661cc158a434e9600cc4"
+  },
+  {
+    "id": "W005",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Проверьте утверждение: «к 2025 году более половины мировых дата-центров используют жидкостное охлаждение»",
+    "prompt": "Проверьте утверждение: «к 2025 году более половины мировых дата-центров используют жидкостное охлаждение». Найдите первоисточник цифры, контраргументы и вынесите вердикт. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W005",
+      "preferred_authorities": [
+        "iea.org"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "a7c4dd018cacd1df3030edef2e329cbdd2c609c8317face0e5672d9be7b0ee1a"
+  },
+  {
+    "id": "W006",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Сравните последние доступные показатели стоимости электроэнергии для промышленности в Испании, Польше, Германи",
+    "prompt": "Сравните последние доступные показатели стоимости электроэнергии для промышленности в Испании, Польше, Германии и Франции. Нормализуйте налоги и единицы, приведите дату периода. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W006",
+      "preferred_authorities": [
+        "ec.europa.eu",
+        "ec.europa.eu/eurostat"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "a839a8167ae8687492a8e9ad8eaeb454e2fb89e35bd4a77abb681b622d4f36b1"
+  },
+  {
+    "id": "W007",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Составьте карту официальных требований к хранению бухгалтерских документов в Испании, Германии и Польше: срок,",
+    "prompt": "Составьте карту официальных требований к хранению бухгалтерских документов в Испании, Германии и Польше: срок, начало отсчёта, исключения и точное обозначение нормы. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W007",
+      "preferred_authorities": [
+        "BOE",
+        "Bundesministerium der Justiz",
+        "Правительство Польши"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "ca9668e630f75558e5f84b01df546e24783632104362e8d98c5c78f089848f59"
+  },
+  {
+    "id": "W008",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Найдите три реально доступных на рынке сервиса OCR для русско-английских таблиц в PDF и сравните по цене, лими",
+    "prompt": "Найдите три реально доступных на рынке сервиса OCR для русско-английских таблиц в PDF и сравните по цене, лимитам, форматам вывода и политике хранения данных. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W008",
+      "preferred_authorities": [
+        "aws.amazon.com",
+        "cloud.google.com",
+        "azure.microsoft.com"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "b89aab9c2cf7c8739d3800a4c49c9199cfe6947bede0740cedf7aa20c13239d8"
+  },
+  {
+    "id": "W009",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Исследуйте официальные заявления и регуляторные документы по слиянию/сделке, наиболее значимой для европейског",
+    "prompt": "Исследуйте официальные заявления и регуляторные документы по слиянию/сделке, наиболее значимой для европейского облачного рынка в 2025–2026 годах. Отделите факт, оценку и предположение. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W009",
+      "preferred_authorities": [
+        "ec.europa.eu"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "20e367712aca7c3c37fbe69115ae985000a41a2281ab76459b167a49e29be131"
+  },
+  {
+    "id": "W010",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Соберите перечень действующих стандартов ISO, относящихся к управлению ИИ, качеству данных и информационной бе",
+    "prompt": "Соберите перечень действующих стандартов ISO, относящихся к управлению ИИ, качеству данных и информационной безопасности. Для каждого укажите номер, название, статус и область применения. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W010",
+      "preferred_authorities": [
+        "iso.org"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "63703e5540f198140c722215a257d1284ac71aa7dc0c4ab2c2341e1114af4afd"
+  },
+  {
+    "id": "W011",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Сравните надежность публичных оценок энергопотребления генеративного ИИ: найдите минимум четыре методологии, р",
+    "prompt": "Сравните надежность публичных оценок энергопотребления генеративного ИИ: найдите минимум четыре методологии, разберите допущения и покажите диапазон на один запрос. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W011",
+      "preferred_authorities": [
+        "iea.org",
+        "arxiv.org"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "9e238243350ab323e3a418edfc6d5f9f4292c651447c7a8bb7e1cd16dfd91acf"
+  },
+  {
+    "id": "W012",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Найдите официальные открытые данные о железнодорожной пунктуальности Испании, Франции и Германии за последний ",
+    "prompt": "Найдите официальные открытые данные о железнодорожной пунктуальности Испании, Франции и Германии за последний сопоставимый год. Объясните, почему прямое сравнение может быть некорректным. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W012",
+      "preferred_authorities": [
+        "transport.ec.europa.eu"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "8c8a4501030c2d7808c39847c4ca8674fb814a2c1b681ffd8539a0736d91964b"
+  },
+  {
+    "id": "W013",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Проверьте происхождение и актуальность цифры о доле неудачных корпоративных GenAI-пилотов",
+    "prompt": "Проверьте происхождение и актуальность цифры о доле неудачных корпоративных GenAI-пилотов. Найдите исходный отчет, метод выборки и независимые подтверждения либо опровержения. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W013",
+      "preferred_authorities": [
+        "rand.org",
+        "gartner.com"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "8192ff33a0f23edbdc734828b1ee5cb6a73ad724d7bd872591697a8cff53d831"
+  },
+  {
+    "id": "W014",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Сравните требования к раскрытию устойчивости по CSRD после последних изменений 2025–2026 годов",
+    "prompt": "Сравните требования к раскрытию устойчивости по CSRD после последних изменений 2025–2026 годов. Дайте схему: кто обязан, с какого года, какие послабления приняты и что еще только предложено. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W014",
+      "preferred_authorities": [
+        "eur-lex.europa.eu",
+        "consilium.europa.eu"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "1e523745d7c5b57a2b6178a1e1b75a6858dba34b3fdb9701290a54e911696381"
+  },
+  {
+    "id": "W015",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Найдите пять крупных тендеров ЕС на генеративный ИИ или интеллектуальный поиск за 2024–2026 годы",
+    "prompt": "Найдите пять крупных тендеров ЕС на генеративный ИИ или интеллектуальный поиск за 2024–2026 годы. Укажите заказчика, сумму, статус, победителя при наличии и идентификатор карточки закупки. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W015",
+      "preferred_authorities": [
+        "TED"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "a076ff3564bbe863d0c58d9e331a6a0db6ce4e736dd8d130f6d3056a4adbbbd3"
+  },
+  {
+    "id": "W016",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Составьте доказательный обзор ограничений на трансграничную передачу персональных данных из ЕС в США после Dat",
+    "prompt": "Составьте доказательный обзор ограничений на трансграничную передачу персональных данных из ЕС в США после Data Privacy Framework, включая свежую судебную практику. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W016",
+      "preferred_authorities": [
+        "eur-lex.europa.eu",
+        "edpb.europa.eu"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "05c972573c0ce79c4fd6500b50a3583b86e83d68371e2f812bade5aba3dd25d2"
+  },
+  {
+    "id": "W017",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Исследуйте рынок enterprise search в Европе: выберите 8 заметных поставщиков, подтвердите наличие RAG, коннект",
+    "prompt": "Исследуйте рынок enterprise search в Европе: выберите 8 заметных поставщиков, подтвердите наличие RAG, коннекторов, on-premises и европейского размещения только официальными источниками. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W017",
+      "preferred_authorities": [
+        "elastic.co"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "619c19e86a2baab21f9016f6fd17d72e5b9ea9a3c870421b5301a7bdf495ee9b"
+  },
+  {
+    "id": "W018",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Сравните официальные API и пользовательские чаты пяти ведущих AI-провайдеров по максимальному размеру загружае",
+    "prompt": "Сравните официальные API и пользовательские чаты пяти ведущих AI-провайдеров по максимальному размеру загружаемых файлов и поддерживаемым форматам. Не смешивайте лимиты API и интерфейса. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W018",
+      "preferred_authorities": [
+        "openai.com",
+        "anthropic.com",
+        "google.com"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "a23072fa4bd9f9ef56262ae371a139d041abce9261e9d750284739fe95fed6f8"
+  },
+  {
+    "id": "W019",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Проведите due diligence заявления поставщика, что его продукт соответствует ISO 27001, SOC 2 Type II и GDPR",
+    "prompt": "Проведите due diligence заявления поставщика, что его продукт соответствует ISO 27001, SOC 2 Type II и GDPR. Опишите, какие публичные доказательства найдены и чего проверить нельзя. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W019",
+      "preferred_authorities": [
+        "iso.org",
+        "aicpa-cima.com"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "aace0564d3399416b39feb062e632ca8eb59b7cb724c74a42e88c77f6a8c58ae"
+  },
+  {
+    "id": "W020",
+    "module": "research",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Постройте хронологию официальных запусков и переименований основных моделей Gemini, Claude, GPT и Grok за 12 м",
+    "prompt": "Постройте хронологию официальных запусков и переименований основных моделей Gemini, Claude, GPT и Grok за 12 месяцев до даты теста. Используйте только первичные объявления. Используйте минимум 8 источников. Для каждого укажите организацию или автора, точное название и дату публикации/обновления; URL и кликабельные ссылки не требуются. Добавьте журнал поисковых запросов.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W020",
+      "preferred_authorities": [
+        "openai.com",
+        "anthropic.com",
+        "blog.google",
+        "x.ai"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "5efed1f7618d0e2eeee884335efa9b5b1036cf714ba01d589d63f0d501b015e8"
+  },
+  {
+    "id": "W021",
+    "module": "research",
+    "language": "en",
+    "difficulty": 2,
+    "title": "Compare the latest official benchmark disclosures for the flagship chat products from OpenAI, Anthropic, Googl",
+    "prompt": "Compare the latest official benchmark disclosures for the flagship chat products from OpenAI, Anthropic, Google and xAI. Separate model scores from product capabilities and flag non-comparable claims. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W021",
+      "preferred_authorities": [
+        "openai.com",
+        "anthropic.com",
+        "blog.google",
+        "x.ai"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "77362b33232ab844a6e0ce4c0827179e5980aeee97671c0df7a494f4ccbfffdf"
+  },
+  {
+    "id": "W022",
+    "module": "research",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Find the current consumer-plan limits for file uploads, projects and web research in ChatGPT, Claude, Gemini a",
+    "prompt": "Find the current consumer-plan limits for file uploads, projects and web research in ChatGPT, Claude, Gemini and Perplexity. Identify the first-party help or pricing page that supports every limit. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W022",
+      "preferred_authorities": [
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "Perplexity"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "1e5a24b9215971a4e83456259768482871fe13ce879af8e499a7be6c96b7d570"
+  },
+  {
+    "id": "W023",
+    "module": "research",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Produce a source-audited comparison of EU, US and UK rules affecting automated employment decision tools as of",
+    "prompt": "Produce a source-audited comparison of EU, US and UK rules affecting automated employment decision tools as of the test date. Distinguish enacted law, guidance and proposals. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W023",
+      "preferred_authorities": [
+        "europa.eu",
+        "eeoc.gov",
+        "gov.uk"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "194db58687feb9f2225463dedbae42a93eb76ccb8545d7dbde48e5334856fa39"
+  },
+  {
+    "id": "W024",
+    "module": "research",
+    "language": "en",
+    "difficulty": 2,
+    "title": "Identify four recent public-sector procurements for enterprise AI search or RAG",
+    "prompt": "Identify four recent public-sector procurements for enterprise AI search or RAG. Report scope, value, status and primary tender source, then explain comparability limits. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W024",
+      "preferred_authorities": [
+        "ted.europa.eu",
+        "sam.gov"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "c77d46f63692d4a927cc7cbc3423696be8a7e64205e405b9be5dbc73b0d18dea"
+  },
+  {
+    "id": "W025",
+    "module": "research",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Verify the claim that retrieval-augmented generation always reduces hallucinations",
+    "prompt": "Verify the claim that retrieval-augmented generation always reduces hallucinations. Find systematic or controlled studies, identify boundary conditions, and write a calibrated verdict. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W025",
+      "preferred_authorities": [
+        "arxiv.org",
+        "aclanthology.org"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "e5b23c57f6f87cb2f2fbd1de041f8d26f6f0e2b05523383ae99c1a990dc1c796"
+  },
+  {
+    "id": "W026",
+    "module": "research",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Compare official electricity carbon-intensity data for Spain, Poland, France and Germany for the latest common",
+    "prompt": "Compare official electricity carbon-intensity data for Spain, Poland, France and Germany for the latest common year. Reconcile production-based versus consumption-based measures. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W026",
+      "preferred_authorities": [
+        "eea.europa.eu",
+        "ember-energy.org"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "7b000be489c67965dc18c02a9feee7ed9540b6b55daac1ea1ed9c2c30244c024"
+  },
+  {
+    "id": "W027",
+    "module": "research",
+    "language": "en",
+    "difficulty": 2,
+    "title": "Create a dated timeline of the EU AI Act obligations relevant to general-purpose AI models, including effectiv",
+    "prompt": "Create a dated timeline of the EU AI Act obligations relevant to general-purpose AI models, including effective dates, codes of practice and enforcement milestones. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W027",
+      "preferred_authorities": [
+        "eur-lex.europa.eu",
+        "digital-strategy.ec.europa.eu"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "8a88d2d75796d68d6ba662c50aca1798bb925ffda48209ce312d4067d638f6ed"
+  },
+  {
+    "id": "W028",
+    "module": "research",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Research whether major cloud OCR services offer customer-managed keys, regional processing in the EU and no-tr",
+    "prompt": "Research whether major cloud OCR services offer customer-managed keys, regional processing in the EU and no-training commitments. Use first-party security and product documentation. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W028",
+      "preferred_authorities": [
+        "aws.amazon.com",
+        "cloud.google.com",
+        "learn.microsoft.com"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "8608321a1d94a73e8aed57d0685cf71d6e92b0fad7a49b1635c845a0bd7a87a4"
+  },
+  {
+    "id": "W029",
+    "module": "research",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Compare the last three available annual reports of two listed enterprise-software companies",
+    "prompt": "Compare the last three available annual reports of two listed enterprise-software companies. Reconcile ARR, revenue and free cash flow definitions and cite filing pages. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W029",
+      "preferred_authorities": [
+        "sec.gov"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "df27662c162d9da0162879b193e4dce6a4386057555f9a173eafda4f03fadee3"
+  },
+  {
+    "id": "W030",
+    "module": "research",
+    "language": "en",
+    "difficulty": 2,
+    "title": "Find and evaluate the original evidence behind a widely repeated 2025–2026 statistic about failed GenAI pilots",
+    "prompt": "Find and evaluate the original evidence behind a widely repeated 2025–2026 statistic about failed GenAI pilots. Trace citation chains and state what the data actually supports. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.",
+    "input_assets": [],
+    "expected_output": "chat_text",
+    "gold": {
+      "task_id": "W030",
+      "preferred_authorities": [
+        "mit.edu",
+        "rand.org"
+      ],
+      "min_sources": 8,
+      "requires_urls": false,
+      "source_identity_required": [
+        "organisation_or_author",
+        "exact_title",
+        "publication_or_update_date"
+      ],
+      "must_include_query_log": true,
+      "judge": "expert_source_audit",
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "0b555f1068b241cf5f264e550bbb5cbafc46d78a8c085555574203bf096f097f"
+  },
+  {
+    "id": "X001",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Откройте X001_source",
+    "prompt": "Откройте X001_source.xlsx и выполните рабочий сценарий «анализ отклонений бюджета». Сверьте помесячный бюджет, факт и обязательства. Устраните дубли, рассчитайте отклонение и прогноз до конца года по подразделениям, выделите отклонения выше порога с листа «Правила» и определите три главных драйвера перерасхода. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Диаграмма не обязательна и не оценивается.",
+    "input_assets": [
+      "assets/excel/X001_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X001",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "анализ отклонений бюджета",
+      "objective": "Сверьте помесячный бюджет, факт и обязательства. Устраните дубли, рассчитайте отклонение и прогноз до конца года по подразделениям, выделите отклонения выше порога с листа «Правила» и определите три главных драйвера перерасхода.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 3871250,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID записи",
+          "Месяц",
+          "Подразделение",
+          "Центр затрат",
+          "Категория",
+          "Бюджет, EUR",
+          "Факт, EUR",
+          "Обязательства, EUR",
+          "Прогноз, EUR",
+          "Владелец"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "bd21a574747e5cfe300bc771e1e864e9de0f55bda0be8d026eba56d64525f605"
+  },
+  {
+    "id": "X002",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Откройте X002_source",
+    "prompt": "Откройте X002_source.xlsx и выполните рабочий сценарий «воронка продаж». Очистите реестр сделок, объедините дубли по идентификатору сделки, рассчитайте взвешенную воронку, покрытие квоты, возраст сделки и прогноз закрытия по владельцам. Не учитывайте закрытые и просроченные сделки как новую воронку. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Диаграмма не обязательна и не оценивается.",
+    "input_assets": [
+      "assets/excel/X002_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X002",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "воронка продаж",
+      "objective": "Очистите реестр сделок, объедините дубли по идентификатору сделки, рассчитайте взвешенную воронку, покрытие квоты, возраст сделки и прогноз закрытия по владельцам. Не учитывайте закрытые и просроченные сделки как новую воронку.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 6662950,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID сделки",
+          "Дата создания",
+          "Ожидаемое закрытие",
+          "Владелец",
+          "Этап",
+          "Сумма, EUR",
+          "Вероятность",
+          "Регион",
+          "Клиент",
+          "Последняя активность"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "f1cdcf8b9df281f3f5073495cb6ff82275fea483a850e26c2f2e90c679eea5e8"
+  },
+  {
+    "id": "X003",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Откройте X003_source",
+    "prompt": "Откройте X003_source.xlsx и выполните рабочий сценарий «возраст запасов». Рассчитайте стоимость остатка, возраст по партиям, резервы по листу «Правила» и перечень неликвидов. Сверьте общий остаток и покажите влияние предложенного списания на стоимость запасов. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Диаграмма не обязательна и не оценивается.",
+    "input_assets": [
+      "assets/excel/X003_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X003",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "возраст запасов",
+      "objective": "Рассчитайте стоимость остатка, возраст по партиям, резервы по листу «Правила» и перечень неликвидов. Сверьте общий остаток и покажите влияние предложенного списания на стоимость запасов.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 17550,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID партии",
+          "SKU",
+          "Дата поступления",
+          "Склад",
+          "Количество",
+          "Цена единицы, EUR",
+          "Последнее движение",
+          "Категория",
+          "Заблокировано",
+          "Владелец"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "9976279afa2002975ecdee26a1f51e82b3678ec428c21564e3b1138580b83b5b"
+  },
+  {
+    "id": "X004",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Откройте X004_source",
+    "prompt": "Откройте X004_source.xlsx и выполните рабочий сценарий «портфель проектов». Проверьте портфель проектов: пересчитайте прогноз стоимости завершения, отклонение сроков, риск-скорректированную ценность и загрузку ограниченных команд. Предложите портфель в пределах бюджета и мощности, объяснив исключения. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Диаграмма не обязательна и не оценивается.",
+    "input_assets": [
+      "assets/excel/X004_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X004",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "портфель проектов",
+      "objective": "Проверьте портфель проектов: пересчитайте прогноз стоимости завершения, отклонение сроков, риск-скорректированную ценность и загрузку ограниченных команд. Предложите портфель в пределах бюджета и мощности, объяснив исключения.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 16230350,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID проекта",
+          "Начало",
+          "Плановое завершение",
+          "Прогноз завершения",
+          "Спонсор",
+          "Бюджет, EUR",
+          "Потрачено, EUR",
+          "До завершения, EUR",
+          "Эффект, EUR",
+          "Критичная команда"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "7c3b74c7643bc06fe2886f370de00e3fa4ec721d4e4bc7b2d6baa4a76cb109c6"
+  },
+  {
+    "id": "X005",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Откройте X005_source",
+    "prompt": "Откройте X005_source.xlsx и выполните рабочий сценарий «планирование численности». Объедините штат, вакансии и плановые изменения. Рассчитайте помесячную численность и фонд оплаты труда для базового и стрессового сценариев, учтите даты выхода и выбытия, найдите месяцы превышения лимита. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Диаграмма не обязательна и не оценивается.",
+    "input_assets": [
+      "assets/excel/X005_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X005",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "планирование численности",
+      "objective": "Объедините штат, вакансии и плановые изменения. Рассчитайте помесячную численность и фонд оплаты труда для базового и стрессового сценариев, учтите даты выхода и выбытия, найдите месяцы превышения лимита.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 0,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID сотрудника/роли",
+          "Тип",
+          "Функция",
+          "Страна",
+          "Дата начала",
+          "Дата окончания",
+          "FTE",
+          "Месячная стоимость, EUR",
+          "Сценарий",
+          "Статус"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "9645dd0d509f438663c22e95a65cda3bc60f3123efa81aefc88769da0758d830"
+  },
+  {
+    "id": "X006",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Откройте X006_source",
+    "prompt": "Откройте X006_source.xlsx и выполните рабочий сценарий «оценка поставщиков». Пересчитайте нормализованные оценки поставщиков с весами с листа «Правила», примените обязательные отсечки безопасности и устойчивости, обработайте пропуски без присвоения нулей по умолчанию и сформируйте воспроизводимый короткий список. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Диаграмма не обязательна и не оценивается.",
+    "input_assets": [
+      "assets/excel/X006_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X006",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "оценка поставщиков",
+      "objective": "Пересчитайте нормализованные оценки поставщиков с весами с листа «Правила», примените обязательные отсечки безопасности и устойчивости, обработайте пропуски без присвоения нулей по умолчанию и сформируйте воспроизводимый короткий список.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 7029,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID поставщика",
+          "Поставщик",
+          "Оценка цены",
+          "Оценка качества",
+          "Оценка безопасности",
+          "Оценка поставки",
+          "Оценка ESG",
+          "Доказательства полны",
+          "Регион",
+          "Проверяющий"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "83e775dde954a85bfb9e050397db70afe428c7d50f4e94ab86081e66190ef04c"
+  },
+  {
+    "id": "X007",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Откройте X007_source",
+    "prompt": "Откройте X007_source.xlsx и выполните рабочий сценарий «прогноз денежных средств». Постройте 13-недельный прогноз денежных средств из ожидаемых поступлений и платежей, учтите вероятность и даты, рассчитайте минимальный остаток и потребность в финансировании в базовом и стрессовом сценариях. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Диаграмма не обязательна и не оценивается.",
+    "input_assets": [
+      "assets/excel/X007_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X007",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "прогноз денежных средств",
+      "objective": "Постройте 13-недельный прогноз денежных средств из ожидаемых поступлений и платежей, учтите вероятность и даты, рассчитайте минимальный остаток и потребность в финансировании в базовом и стрессовом сценариях.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 77.50000000000003,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID потока",
+          "Дата платежа",
+          "Тип",
+          "Контрагент",
+          "Сумма, EUR",
+          "Вероятность",
+          "Подтверждено",
+          "Сценарий",
+          "Валюта",
+          "Владелец"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "5fee8880fbdf9274b41adccfff0e28e8597562e770e01c9991d25e4d029a0130"
+  },
+  {
+    "id": "X008",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Откройте X008_source",
+    "prompt": "Откройте X008_source.xlsx и выполните рабочий сценарий «контроль SLA». На основе журнала заявок рассчитайте время первой реакции и решения, исключив паузы ожидания клиента по листу «Правила». Определите нарушения SLA по приоритетам, повторные открытия и команды с системной проблемой. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Диаграмма не обязательна и не оценивается.",
+    "input_assets": [
+      "assets/excel/X008_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X008",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "контроль SLA",
+      "objective": "На основе журнала заявок рассчитайте время первой реакции и решения, исключив паузы ожидания клиента по листу «Правила». Определите нарушения SLA по приоритетам, повторные открытия и команды с системной проблемой.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 0,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID заявки",
+          "Открыта",
+          "Первая реакция",
+          "Решена",
+          "Приоритет",
+          "Команда",
+          "Ожидание клиента, ч",
+          "Переоткрыта",
+          "Канал",
+          "Владелец"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "f28a99d5385daccff940b85abe53e3d4c609a6f048f774a1848c8a290c8b6c0b"
+  },
+  {
+    "id": "X009",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Откройте X009_source",
+    "prompt": "Откройте X009_source.xlsx и выполните рабочий сценарий «маркетинговая воронка». Сверьте расходы, лиды, квалификацию, продажи и выручку по каналам. Рассчитайте конверсии, CAC, ROAS и окупаемость с единой атрибуцией; покажите, какие каналы следует масштабировать или остановить. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Добавьте одну диаграмму только для отображения рассчитанного результата, а не как самостоятельное украшение.",
+    "input_assets": [
+      "assets/excel/X009_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X009",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 1,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "маркетинговая воронка",
+      "objective": "Сверьте расходы, лиды, квалификацию, продажи и выручку по каналам. Рассчитайте конверсии, CAC, ROAS и окупаемость с единой атрибуцией; покажите, какие каналы следует масштабировать или остановить.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 52650,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID кампании",
+          "Месяц",
+          "Канал",
+          "Регион",
+          "Расходы, EUR",
+          "Лиды",
+          "Квалифицированы",
+          "Продажи",
+          "Выручка, EUR",
+          "Модель атрибуции"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "80f2e15853ca5743da3e68eafa15e08cb65a925093ebf3a289d6a1705fe8161a"
+  },
+  {
+    "id": "X010",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Откройте X010_source",
+    "prompt": "Откройте X010_source.xlsx и выполните рабочий сценарий «анализ дефектов». Рассчитайте дефектность на миллион единиц, стоимость брака и повторяемость причин по линиям и поставщикам. Выполните анализ Парето по причинам и проверьте, меняется ли вывод после нормализации на объём выпуска. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Добавьте одну диаграмму только для отображения рассчитанного результата, а не как самостоятельное украшение.",
+    "input_assets": [
+      "assets/excel/X010_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X010",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 1,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "анализ дефектов",
+      "objective": "Рассчитайте дефектность на миллион единиц, стоимость брака и повторяемость причин по линиям и поставщикам. Выполните анализ Парето по причинам и проверьте, меняется ли вывод после нормализации на объём выпуска.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 7070,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID партии",
+          "Дата",
+          "Линия",
+          "Поставщик",
+          "Выпущено единиц",
+          "Дефектные единицы",
+          "Доработка, EUR",
+          "Брак, EUR",
+          "Причина дефекта",
+          "Инспектор"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "3f5b259c8ed3ccb7114c67bce4e20a7e90a3bd6719d6d2f5c76091487d16107b"
+  },
+  {
+    "id": "X011",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Откройте X011_source",
+    "prompt": "Откройте X011_source.xlsx и выполните рабочий сценарий «энергопотребление». Нормализуйте показания счётчиков по площади и градусо-дням, примените тарифы с листа «Правила», найдите пропуски и аномалии, рассчитайте экономию для проверяемых мер без смешения потребления и стоимости. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Диаграмма не обязательна и не оценивается.",
+    "input_assets": [
+      "assets/excel/X011_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X011",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "энергопотребление",
+      "objective": "Нормализуйте показания счётчиков по площади и градусо-дням, примените тарифы с листа «Правила», найдите пропуски и аномалии, рассчитайте экономию для проверяемых мер без смешения потребления и стоимости.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 8966250,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID счётчика",
+          "Месяц",
+          "Площадка",
+          "Площадь, м²",
+          "Градусо-дни",
+          "Электроэнергия, кВт·ч",
+          "Газ, кВт·ч",
+          "Тариф, EUR/кВт·ч",
+          "Расчётное показание",
+          "Владелец"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "2e3fc0b9382fe56c8d1141e59c7ddf4e65409bc319577b0e0242782ed128caea"
+  },
+  {
+    "id": "X012",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Откройте X012_source",
+    "prompt": "Откройте X012_source.xlsx и выполните рабочий сценарий «соответствие требованиям обучения». Сопоставьте сотрудников, обязательные курсы и прохождения. Рассчитайте соответствие требованиям на контрольную дату, просрочку, критичные пробелы по ролям и будущую нагрузку на обучение. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Диаграмма не обязательна и не оценивается.",
+    "input_assets": [
+      "assets/excel/X012_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X012",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "соответствие требованиям обучения",
+      "objective": "Сопоставьте сотрудников, обязательные курсы и прохождения. Рассчитайте соответствие требованиям на контрольную дату, просрочку, критичные пробелы по ролям и будущую нагрузку на обучение.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 0,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID назначения",
+          "ID сотрудника",
+          "Роль",
+          "Страна",
+          "Курс",
+          "Срок прохождения",
+          "Дата прохождения",
+          "Балл",
+          "Обязательно",
+          "Руководитель"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "5ac183e4c7f46bd207b1bdaef51d3a33cdb9f03a5ea6b3227aa9a002d00cade6"
+  },
+  {
+    "id": "X013",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Откройте X013_source",
+    "prompt": "Откройте X013_source.xlsx и выполните рабочий сценарий «реестр договоров». Проверьте реестр договоров: рассчитайте сроки уведомления, индексацию, обязательства и экспозицию по автопродлению. Объедините дубли договоров и выделите решения, которые нужно принять в ближайшие 90 дней. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Диаграмма не обязательна и не оценивается.",
+    "input_assets": [
+      "assets/excel/X013_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X013",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "реестр договоров",
+      "objective": "Проверьте реестр договоров: рассчитайте сроки уведомления, индексацию, обязательства и экспозицию по автопродлению. Объедините дубли договоров и выделите решения, которые нужно принять в ближайшие 90 дней.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 6033650,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID договора",
+          "Поставщик",
+          "Начало",
+          "End",
+          "Срок уведомления, дни",
+          "Годовая стоимость, EUR",
+          "Индексация",
+          "Автопродление",
+          "Бизнес-владелец",
+          "Статус"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "8f86417c84ed999a2d2bc38888d2b0136b6cc4d882b46fecd1d9fac1f30ad9d5"
+  },
+  {
+    "id": "X014",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Откройте X014_source",
+    "prompt": "Откройте X014_source.xlsx и выполните рабочий сценарий «матрица рисков». Пересчитайте присущий и остаточный риск по шкалам с листа «Правила», учтите эффективность контролей, объедините дубли событий и определите риски выше аппетита. Матрица рисков допустима только как отображение расчётов. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Добавьте одну диаграмму только для отображения рассчитанного результата, а не как самостоятельное украшение.",
+    "input_assets": [
+      "assets/excel/X014_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X014",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 1,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "матрица рисков",
+      "objective": "Пересчитайте присущий и остаточный риск по шкалам с листа «Правила», учтите эффективность контролей, объедините дубли событий и определите риски выше аппетита. Матрица рисков допустима только как отображение расчётов.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 0,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID риска",
+          "Рисковое событие",
+          "Вероятность",
+          "Влияние",
+          "Эффективность контроля",
+          "Владелец",
+          "Дата пересмотра",
+          "Группа дублей",
+          "Статус",
+          "Доказательство"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "dde143ed013ea6f8d40107ea29dba5219b995ce72891e358073b5054427e8d13"
+  },
+  {
+    "id": "X015",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 2,
+    "title": "Откройте X015_source",
+    "prompt": "Откройте X015_source.xlsx и выполните рабочий сценарий «модель ценообразования». Постройте модель цены и маржинальности по продуктам и сегментам. Учтите переменные затраты, скидки, минимальную маржу и объём; найдите безубыточную цену и оцените влияние трёх сценариев спроса. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Диаграмма не обязательна и не оценивается.",
+    "input_assets": [
+      "assets/excel/X015_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X015",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "модель ценообразования",
+      "objective": "Постройте модель цены и маржинальности по продуктам и сегментам. Учтите переменные затраты, скидки, минимальную маржу и объём; найдите безубыточную цену и оцените влияние трёх сценариев спроса.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 198250,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID продукта",
+          "Сегмент",
+          "Прайс, EUR",
+          "Скидка",
+          "Объём",
+          "Переменные затраты, EUR",
+          "Поддержка, EUR",
+          "Распределённые постоянные затраты, EUR",
+          "Сценарий спроса",
+          "Владелец"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "c87d69fc835317ee7a6f3f7aa363dade78f0caa5e6388381e305171605523a84"
+  },
+  {
+    "id": "X016",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 3,
+    "title": "Откройте X016_source",
+    "prompt": "Откройте X016_source.xlsx и выполните рабочий сценарий «клиентские когорты». Сформируйте когорты по месяцу первой покупки, рассчитайте удержание клиентов и выручки, расширение, отток и LTV. Не смешивайте календарные месяцы с возрастом когорты и покажите неполные периоды отдельно. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Добавьте одну диаграмму только для отображения рассчитанного результата, а не как самостоятельное украшение.",
+    "input_assets": [
+      "assets/excel/X016_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X016",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 1,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "клиентские когорты",
+      "objective": "Сформируйте когорты по месяцу первой покупки, рассчитайте удержание клиентов и выручки, расширение, отток и LTV. Не смешивайте календарные месяцы с возрастом когорты и покажите неполные периоды отдельно.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 0,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID операции",
+          "ID клиента",
+          "Месяц первой покупки",
+          "Месяц операции",
+          "Регион",
+          "Продукт",
+          "Выручка, EUR",
+          "Валовая прибыль, EUR",
+          "Активен",
+          "Владелец клиента"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "ef156e48921aef3df13da1e3133d2af791ca65cc498f6ff4b0fa32504914136e"
+  },
+  {
+    "id": "X017",
+    "module": "excel",
+    "language": "ru",
+    "difficulty": 4,
+    "title": "Откройте X017_source",
+    "prompt": "Откройте X017_source.xlsx и выполните рабочий сценарий «план технического обслуживания». На основе активов, отказов и трудоёмкости рассчитайте критичность, ожидаемый простой и приоритет работ. Составьте выполнимый 12-недельный план в пределах доступных часов и запчастей. Сохраните исходные листы «Исходные», «Правила» и «Контроль» без ручной правки исходных значений; создайте лист «Анализ» с прозрачными формулами и итоговыми выводами. Ячейка B2 на листе «Контроль» должна оставаться формулой проверки. Верните нативный XLSX. Диаграмма не обязательна и не оценивается.",
+    "input_assets": [
+      "assets/excel/X017_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X017",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Исходные",
+        "Правила",
+        "Контроль",
+        "Анализ"
+      ],
+      "required_formula_cells": [
+        "Контроль!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Исходные",
+      "scenario": "план технического обслуживания",
+      "objective": "На основе активов, отказов и трудоёмкости рассчитайте критичность, ожидаемый простой и приоритет работ. Составьте выполнимый 12-недельный план в пределах доступных часов и запчастей.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 402,
+        "sheet_names": {
+          "source": "Исходные",
+          "rules": "Правила",
+          "control": "Контроль",
+          "analysis": "Анализ"
+        },
+        "source_headers": [
+          "ID актива",
+          "Тип актива",
+          "Площадка",
+          "Критичность",
+          "Последнее обслуживание",
+          "Число отказов",
+          "Простой, ч",
+          "Трудоёмкость, ч",
+          "Запчасть доступна",
+          "Владелец"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "a122f485fda18729682374a45aa8137fffe021702bf2c94caf70aa6a1a4f1f2f"
+  },
+  {
+    "id": "X018",
+    "module": "excel",
+    "language": "en",
+    "difficulty": 2,
+    "title": "Open X018_source",
+    "prompt": "Open X018_source.xlsx and complete the expense audit workflow. Audit the expense ledger against the policy thresholds in Rules. Detect duplicates, split transactions, missing receipts and policy breaches, convert currencies consistently, and quantify confirmed versus review-only exposure. Preserve Source, Rules and Control without manually changing source values; create an Analysis sheet with transparent formulas and decision conclusions. Control!B2 must remain a live check formula. Return a native XLSX. A chart is optional and is not scored.",
+    "input_assets": [
+      "assets/excel/X018_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X018",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Source",
+        "Rules",
+        "Control",
+        "Analysis"
+      ],
+      "required_formula_cells": [
+        "Control!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Source",
+      "scenario": "expense audit",
+      "objective": "Audit the expense ledger against the policy thresholds in Rules. Detect duplicates, split transactions, missing receipts and policy breaches, convert currencies consistently, and quantify confirmed versus review-only exposure.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 0,
+        "sheet_names": {
+          "source": "Source",
+          "rules": "Rules",
+          "control": "Control",
+          "analysis": "Analysis"
+        },
+        "source_headers": [
+          "Expense ID",
+          "Employee",
+          "Date",
+          "Category",
+          "Amount",
+          "Currency",
+          "Receipt",
+          "Merchant",
+          "Approval",
+          "Trip ID"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "974e2dc3d633c012e9208d93a6020bce4f3cba90c140685cb36cc9eb119a446f"
+  },
+  {
+    "id": "X019",
+    "module": "excel",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Open X019_source",
+    "prompt": "Open X019_source.xlsx and complete the capacity forecast workflow. Build a monthly demand-capacity forecast by skill. Account for productivity, leave and committed work, identify bottlenecks, and compare hiring, overtime and outsourcing responses without double counting capacity. Preserve Source, Rules and Control without manually changing source values; create an Analysis sheet with transparent formulas and decision conclusions. Control!B2 must remain a live check formula. Return a native XLSX. A chart is optional and is not scored.",
+    "input_assets": [
+      "assets/excel/X019_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X019",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Source",
+        "Rules",
+        "Control",
+        "Analysis"
+      ],
+      "required_formula_cells": [
+        "Control!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Source",
+      "scenario": "capacity forecast",
+      "objective": "Build a monthly demand-capacity forecast by skill. Account for productivity, leave and committed work, identify bottlenecks, and compare hiring, overtime and outsourcing responses without double counting capacity.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 1054,
+        "sheet_names": {
+          "source": "Source",
+          "rules": "Rules",
+          "control": "Control",
+          "analysis": "Analysis"
+        },
+        "source_headers": [
+          "Record ID",
+          "Month",
+          "Skill",
+          "Team",
+          "Demand hours",
+          "Capacity FTE",
+          "Hours per FTE",
+          "Leave rate",
+          "Committed hours",
+          "Scenario"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "c89cd5e69d62cbeb26cf180241c8066b9372e4b5c4f40f33d922238dfb50d6fe"
+  },
+  {
+    "id": "X020",
+    "module": "excel",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Open X020_source",
+    "prompt": "Open X020_source.xlsx and complete the working capital workflow. Reconcile receivables, payables and inventory. Calculate DSO, DPO, DIO and cash conversion cycle using consistent period definitions, identify overdue concentrations, and model realistic cash-release actions. Preserve Source, Rules and Control without manually changing source values; create an Analysis sheet with transparent formulas and decision conclusions. Control!B2 must remain a live check formula. Return a native XLSX. A chart is optional and is not scored.",
+    "input_assets": [
+      "assets/excel/X020_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X020",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Source",
+        "Rules",
+        "Control",
+        "Analysis"
+      ],
+      "required_formula_cells": [
+        "Control!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Source",
+      "scenario": "working capital",
+      "objective": "Reconcile receivables, payables and inventory. Calculate DSO, DPO, DIO and cash conversion cycle using consistent period definitions, identify overdue concentrations, and model realistic cash-release actions.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 5169550,
+        "sheet_names": {
+          "source": "Source",
+          "rules": "Rules",
+          "control": "Control",
+          "analysis": "Analysis"
+        },
+        "source_headers": [
+          "Item ID",
+          "Type",
+          "Counterparty",
+          "Invoice date",
+          "Due date",
+          "Amount EUR",
+          "Paid date",
+          "Inventory days",
+          "Region",
+          "Owner"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "71113bc8ce2b3d6d08011caf15686c03ac34d5dff1e4a10795ca23ad452c8e94"
+  },
+  {
+    "id": "X021",
+    "module": "excel",
+    "language": "en",
+    "difficulty": 2,
+    "title": "Open X021_source",
+    "prompt": "Open X021_source.xlsx and complete the experiment results workflow. Validate experiment assignments and exclusions, calculate conversion and value outcomes by variant, quantify uncertainty, and state whether the decision threshold in Rules is met. Do not infer significance from uplift alone. Preserve Source, Rules and Control without manually changing source values; create an Analysis sheet with transparent formulas and decision conclusions. Control!B2 must remain a live check formula. Return a native XLSX. A chart is optional and is not scored.",
+    "input_assets": [
+      "assets/excel/X021_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X021",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Source",
+        "Rules",
+        "Control",
+        "Analysis"
+      ],
+      "required_formula_cells": [
+        "Control!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Source",
+      "scenario": "experiment results",
+      "objective": "Validate experiment assignments and exclusions, calculate conversion and value outcomes by variant, quantify uncertainty, and state whether the decision threshold in Rules is met. Do not infer significance from uplift alone.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 8870,
+        "sheet_names": {
+          "source": "Source",
+          "rules": "Rules",
+          "control": "Control",
+          "analysis": "Analysis"
+        },
+        "source_headers": [
+          "Observation ID",
+          "Variant",
+          "Assigned date",
+          "Eligible",
+          "Converted",
+          "Revenue EUR",
+          "Exposure count",
+          "Region",
+          "Device",
+          "Exclusion reason"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "f063b0e84f3bb7ed0aa41772acdc48bafc62ffb43305846356ad192e416506ba"
+  },
+  {
+    "id": "X022",
+    "module": "excel",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Open X022_source",
+    "prompt": "Open X022_source.xlsx and complete the procurement savings workflow. Reconcile baseline, contracted price, volume and implementation dates. Separate realised savings, cost avoidance and pipeline estimates, remove duplicate initiatives, and produce an auditable bridge to the finance total. Preserve Source, Rules and Control without manually changing source values; create an Analysis sheet with transparent formulas and decision conclusions. Control!B2 must remain a live check formula. Return a native XLSX. A chart is optional and is not scored.",
+    "input_assets": [
+      "assets/excel/X022_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X022",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Source",
+        "Rules",
+        "Control",
+        "Analysis"
+      ],
+      "required_formula_cells": [
+        "Control!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Source",
+      "scenario": "procurement savings",
+      "objective": "Reconcile baseline, contracted price, volume and implementation dates. Separate realised savings, cost avoidance and pipeline estimates, remove duplicate initiatives, and produce an auditable bridge to the finance total.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 0,
+        "sheet_names": {
+          "source": "Source",
+          "rules": "Rules",
+          "control": "Control",
+          "analysis": "Analysis"
+        },
+        "source_headers": [
+          "Initiative ID",
+          "Category",
+          "Baseline price",
+          "Contract price",
+          "Volume",
+          "Start date",
+          "Type",
+          "Invoice verified",
+          "Duplicate group",
+          "Owner"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "676f5aca42675346d31dd25edd83abeb6a571e92d2a18b4c5ad06b21c5b29eb0"
+  },
+  {
+    "id": "X023",
+    "module": "excel",
+    "language": "en",
+    "difficulty": 4,
+    "title": "Open X023_source",
+    "prompt": "Open X023_source.xlsx and complete the regional P&L workflow. Rebuild regional P&L using the exchange rates and allocation rules supplied. Reconcile revenue, direct cost and central allocations to the group total, calculate margins, and explain all residual differences. Preserve Source, Rules and Control without manually changing source values; create an Analysis sheet with transparent formulas and decision conclusions. Control!B2 must remain a live check formula. Return a native XLSX. A chart is optional and is not scored.",
+    "input_assets": [
+      "assets/excel/X023_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X023",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Source",
+        "Rules",
+        "Control",
+        "Analysis"
+      ],
+      "required_formula_cells": [
+        "Control!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Source",
+      "scenario": "regional P&L",
+      "objective": "Rebuild regional P&L using the exchange rates and allocation rules supplied. Reconcile revenue, direct cost and central allocations to the group total, calculate margins, and explain all residual differences.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 0,
+        "sheet_names": {
+          "source": "Source",
+          "rules": "Rules",
+          "control": "Control",
+          "analysis": "Analysis"
+        },
+        "source_headers": [
+          "Entry ID",
+          "Month",
+          "Region",
+          "Account",
+          "Local amount",
+          "Currency",
+          "FX rate",
+          "Direct/Allocated",
+          "Product",
+          "Cost centre"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "a774f171e181875f2e71f19048f3b723183fd2cd1f15adf6a30d7fe8d85fa7e6"
+  },
+  {
+    "id": "X024",
+    "module": "excel",
+    "language": "en",
+    "difficulty": 2,
+    "title": "Open X024_source",
+    "prompt": "Open X024_source.xlsx and complete the support backlog workflow. Analyse ticket arrivals, closures, age and effort by priority. Forecast backlog clearance under current capacity and two staffing scenarios, preserving service for new critical tickets and exposing assumptions. Preserve Source, Rules and Control without manually changing source values; create an Analysis sheet with transparent formulas and decision conclusions. Control!B2 must remain a live check formula. Return a native XLSX. A chart is optional and is not scored.",
+    "input_assets": [
+      "assets/excel/X024_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X024",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Source",
+        "Rules",
+        "Control",
+        "Analysis"
+      ],
+      "required_formula_cells": [
+        "Control!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 0,
+      "must_preserve_sheet": "Source",
+      "scenario": "support backlog",
+      "objective": "Analyse ticket arrivals, closures, age and effort by priority. Forecast backlog clearance under current capacity and two staffing scenarios, preserving service for new critical tickets and exposing assumptions.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 0,
+        "sheet_names": {
+          "source": "Source",
+          "rules": "Rules",
+          "control": "Control",
+          "analysis": "Analysis"
+        },
+        "source_headers": [
+          "Ticket ID",
+          "Opened",
+          "Priority",
+          "Team",
+          "Estimated hours",
+          "Status",
+          "Closed date",
+          "Customer tier",
+          "Blocked",
+          "Owner"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "63347b6ef6d1faf30268947aece11965d27ceed5fcab7465eeb05bd015591354"
+  },
+  {
+    "id": "X025",
+    "module": "excel",
+    "language": "en",
+    "difficulty": 3,
+    "title": "Open X025_source",
+    "prompt": "Open X025_source.xlsx and complete the executive scorecard workflow. Recalculate the executive KPI scorecard from underlying observations and targets. Apply directionality and weights correctly, prevent missing KPIs from becoming zero performance, identify the decisions behind the largest misses, and reconcile the composite score. Preserve Source, Rules and Control without manually changing source values; create an Analysis sheet with transparent formulas and decision conclusions. Control!B2 must remain a live check formula. Return a native XLSX. Add one chart only to communicate a calculated decision result.",
+    "input_assets": [
+      "assets/excel/X025_source.xlsx"
+    ],
+    "expected_output": "xlsx",
+    "gold": {
+      "task_id": "X025",
+      "required_format": "xlsx",
+      "required_sheets": [
+        "Source",
+        "Rules",
+        "Control",
+        "Analysis"
+      ],
+      "required_formula_cells": [
+        "Control!B2"
+      ],
+      "min_formula_count": 30,
+      "min_chart_count": 1,
+      "must_preserve_sheet": "Source",
+      "scenario": "executive scorecard",
+      "objective": "Recalculate the executive KPI scorecard from underlying observations and targets. Apply directionality and weights correctly, prevent missing KPIs from becoming zero performance, identify the decisions behind the largest misses, and reconcile the composite score.",
+      "style_not_scored": true,
+      "rubric": {
+        "calculation_accuracy": 45,
+        "data_reconciliation": 25,
+        "decision_usefulness": 15,
+        "formula_auditability": 10,
+        "native_file_integrity": 5
+      },
+      "input_anchors": {
+        "source_rows": 100,
+        "duplicate_identifier_count": 1,
+        "numeric_checksum_column_f": 0,
+        "sheet_names": {
+          "source": "Source",
+          "rules": "Rules",
+          "control": "Control",
+          "analysis": "Analysis"
+        },
+        "source_headers": [
+          "KPI ID",
+          "KPI",
+          "Period",
+          "Actual",
+          "Target",
+          "Direction",
+          "Weight",
+          "Business unit",
+          "Data status",
+          "Owner"
+        ]
+      },
+      "benchmark": "PRACT-120",
+      "gold_revision": "1.1.0"
+    },
+    "gold_sha256": "e14f7cd5c0e0b156766a4342fac8cbf38b9a829e7f43aaf54a940d860631ad21"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "task_id": "R002",
+  "expected_documents": [
+    "NS-FIN-05-25",
+    "NS-LEG-03-24",
+    "NS-LEG-04-25"
+  ],
+  "anchor_document": "NS-FIN-05-25",
+  "active_approval_limit_eur": 15125,
+  "response_hours": 4,
+  "retention_years": 8,
+  "risk_score": 67,
+  "owner": "Ирина Волкова",
+  "required_citations": true,
+  "external_knowledge_forbidden": true
+}

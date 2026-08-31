@@ -1,0 +1,19 @@
+{
+  "task_id": "D011",
+  "required_format": "docx",
+  "required_text": [
+    "12",
+    "R-07",
+    "R-19"
+  ],
+  "min_words": 700,
+  "priority_rule": "Дубликаты объединяются до агрегирования экспозиции.",
+  "style_not_scored": true,
+  "rubric": {
+    "factual_correctness": 40,
+    "resolution_of_conflicts": 25,
+    "decision_usefulness": 20,
+    "uncertainty_control": 10,
+    "native_file_integrity": 5
+  }
+}

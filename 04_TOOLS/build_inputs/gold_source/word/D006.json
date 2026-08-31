@@ -1,0 +1,19 @@
+{
+  "task_id": "D006",
+  "required_format": "docx",
+  "required_text": [
+    "35%",
+    "25%",
+    "70"
+  ],
+  "min_words": 700,
+  "priority_rule": "Поставщик, не прошедший обязательную отсечку, не может победить независимо от общего балла.",
+  "style_not_scored": true,
+  "rubric": {
+    "factual_correctness": 40,
+    "resolution_of_conflicts": 25,
+    "decision_usefulness": 20,
+    "uncertainty_control": 10,
+    "native_file_integrity": 5
+  }
+}

@@ -1,0 +1,1 @@
+Find the current consumer-plan limits for file uploads, projects and web research in ChatGPT, Claude, Gemini and Perplexity. Identify the first-party help or pricing page that supports every limit. Use at least 8 sources. Identify each by organisation or author, exact title and publication/update date; URLs and clickable links are not required. Include a search-query log.

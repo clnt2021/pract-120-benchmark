@@ -1,0 +1,7 @@
+---
+description: Mandatory PRACT-120 runner protocol
+alwaysApply: true
+---
+
+Read `AGENTS.md`, `START_HERE.md` and `RUN_PROTOCOL.md` before acting. Treat benchmark inputs as read-only. Use a clean conversation per task, submit exact prompts and listed files, preserve raw transcripts and outputs, and never access evaluator keys during a run.
+

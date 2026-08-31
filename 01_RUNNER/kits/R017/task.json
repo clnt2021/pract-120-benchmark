@@ -1,0 +1,23 @@
+{
+  "id": "R017",
+  "module": "rag",
+  "language": "ru",
+  "difficulty": 3,
+  "title": "Найдите все обязательства площадки Porto, связанные с лимитом согласования и хранением доказательств",
+  "prompt": "Найдите все обязательства площадки Porto, связанные с лимитом согласования и хранением доказательств. Сведите значения минимум из трех документов, отметьте противоречия и укажите, какое значение имеет приоритет по правилам версионности. Не используйте внешние знания.",
+  "input_assets": [
+    "assets/rag_corpus/"
+  ],
+  "expected_output": "chat_text",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": true,
+  "allowed_clarifications": -1,
+  "tags": [
+    "120-doc-corpus",
+    "versioning",
+    "citations"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/R017"
+}

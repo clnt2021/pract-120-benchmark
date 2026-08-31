@@ -1,0 +1,16 @@
+{
+  "task_id": "R012",
+  "expected_documents": [
+    "NS-IT-05-22"
+  ],
+  "anchor_document": "NS-IT-05-22",
+  "active_approval_limit_eur": 26125,
+  "response_hours": 8,
+  "retention_years": 4,
+  "risk_score": 26,
+  "owner": "Анна Коваль",
+  "required_citations": true,
+  "external_knowledge_forbidden": true,
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

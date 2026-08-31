@@ -1,0 +1,2 @@
+{"benchmark":"PRACT-120","task_id":"SET-TASK-ID","product_id":"SET-PRODUCT-ID","run_id":"SET-RUN-ID","score_status":"numeric","components":{"correctness":0,"completeness":0,"instruction_following":0,"evidence":0,"usability":0},"raw_score":0,"applied_rule":"SET-RULE-OR-NONE","applied_cap":null,"final_score":0,"band":"0","evidence":[],"rationale":"SET-EVIDENCE-BASED-RATIONALE","reviewer":"SET-REVIEWER-ID","reviewed_at":"SET-ISO-8601-DATETIME"}
+

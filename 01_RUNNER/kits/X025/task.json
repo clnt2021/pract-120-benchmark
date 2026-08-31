@@ -1,0 +1,24 @@
+{
+  "id": "X025",
+  "module": "excel",
+  "language": "en",
+  "difficulty": 3,
+  "title": "Open X025_source",
+  "prompt": "Open X025_source.xlsx and complete the executive scorecard workflow. Recalculate the executive KPI scorecard from underlying observations and targets. Apply directionality and weights correctly, prevent missing KPIs from becoming zero performance, identify the decisions behind the largest misses, and reconcile the composite score. Preserve Source, Rules and Control without manually changing source values; create an Analysis sheet with transparent formulas and decision conclusions. Control!B2 must remain a live check formula. Return a native XLSX. Add one chart only to communicate a calculated decision result.",
+  "input_assets": [
+    "assets/excel/X025_source.xlsx"
+  ],
+  "expected_output": "xlsx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "formula-driven",
+    "reconciliation",
+    "decision-work",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/X025"
+}

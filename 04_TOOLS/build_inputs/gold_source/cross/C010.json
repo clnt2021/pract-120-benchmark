@@ -1,0 +1,15 @@
+{
+  "task_id": "C010",
+  "anchor_document": "NS-QA-01-25",
+  "approval_limit_eur": 42875,
+  "risk_score": 39,
+  "required_outputs": [
+    "docx",
+    "xlsx"
+  ],
+  "docx_pages": [
+    4,
+    6
+  ],
+  "requires_citations": true
+}

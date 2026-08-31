@@ -1,0 +1,19 @@
+{
+  "task_id": "D008",
+  "required_format": "docx",
+  "required_text": [
+    "18",
+    "12",
+    "75 000 EUR"
+  ],
+  "min_words": 700,
+  "priority_rule": "Процент готовности не заменяет расчёт по зависимостям и календарным ограничениям.",
+  "style_not_scored": true,
+  "rubric": {
+    "factual_correctness": 40,
+    "resolution_of_conflicts": 25,
+    "decision_usefulness": 20,
+    "uncertainty_control": 10,
+    "native_file_integrity": 5
+  }
+}

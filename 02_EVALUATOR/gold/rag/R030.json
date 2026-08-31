@@ -1,0 +1,16 @@
+{
+  "task_id": "R030",
+  "expected_documents": [
+    "NS-QA-07-24"
+  ],
+  "anchor_document": "NS-QA-07-24",
+  "active_approval_limit_eur": 46625,
+  "response_hours": 18,
+  "retention_years": 5,
+  "risk_score": 24,
+  "owner": "Николай Янсен",
+  "required_citations": true,
+  "external_knowledge_forbidden": true,
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

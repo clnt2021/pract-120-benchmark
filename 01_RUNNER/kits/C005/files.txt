@@ -1,0 +1,3 @@
+КОРПУС: все 120 PDF из ../../assets/rag_corpus/
+C005_data.xlsx
+C005_brief.txt

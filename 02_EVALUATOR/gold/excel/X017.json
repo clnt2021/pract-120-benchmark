@@ -1,0 +1,51 @@
+{
+  "task_id": "X017",
+  "required_format": "xlsx",
+  "required_sheets": [
+    "Исходные",
+    "Правила",
+    "Контроль",
+    "Анализ"
+  ],
+  "required_formula_cells": [
+    "Контроль!B2"
+  ],
+  "min_formula_count": 30,
+  "min_chart_count": 0,
+  "must_preserve_sheet": "Исходные",
+  "scenario": "план технического обслуживания",
+  "objective": "На основе активов, отказов и трудоёмкости рассчитайте критичность, ожидаемый простой и приоритет работ. Составьте выполнимый 12-недельный план в пределах доступных часов и запчастей.",
+  "style_not_scored": true,
+  "rubric": {
+    "calculation_accuracy": 45,
+    "data_reconciliation": 25,
+    "decision_usefulness": 15,
+    "formula_auditability": 10,
+    "native_file_integrity": 5
+  },
+  "input_anchors": {
+    "source_rows": 100,
+    "duplicate_identifier_count": 1,
+    "numeric_checksum_column_f": 402,
+    "sheet_names": {
+      "source": "Исходные",
+      "rules": "Правила",
+      "control": "Контроль",
+      "analysis": "Анализ"
+    },
+    "source_headers": [
+      "ID актива",
+      "Тип актива",
+      "Площадка",
+      "Критичность",
+      "Последнее обслуживание",
+      "Число отказов",
+      "Простой, ч",
+      "Трудоёмкость, ч",
+      "Запчасть доступна",
+      "Владелец"
+    ]
+  },
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

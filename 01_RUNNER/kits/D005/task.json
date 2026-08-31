@@ -1,0 +1,24 @@
+{
+  "id": "D005",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 4,
+  "title": "Соберите из D005_source",
+  "prompt": "Соберите из D005_source.docx рабочую процедуру реагирования на инциденты. Разведите уровни критичности, сроки эскалации и уведомления, роли дежурной команды, юристов и владельца системы. Устраните конфликт между таблицей SLA и текстовой заметкой согласно правилу приоритета. Добавьте проверяемую последовательность действий для сценария утечки персональных данных. Верните нативный DOCX.",
+  "input_assets": [
+    "assets/word/D005_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 45,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D005"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "D008",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 4,
+  "title": "На основе D008_source",
+  "prompt": "На основе D008_source.docx подготовьте план восстановления проекта Delta. Постройте критический путь по приведённым зависимостям, определите реальную задержку, предложите последовательность мер и укажите влияние на стоимость и дату запуска. Не принимайте заявленные владельцами проценты готовности без проверки зависимостей. Верните нативный DOCX.",
+  "input_assets": [
+    "assets/word/D008_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 45,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D008"
+}

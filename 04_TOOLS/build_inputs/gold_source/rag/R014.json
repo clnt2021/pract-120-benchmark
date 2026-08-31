@@ -1,0 +1,16 @@
+{
+  "task_id": "R014",
+  "expected_documents": [
+    "NS-SEC-03-21",
+    "NS-PROC-01-20",
+    "NS-PROC-02-21"
+  ],
+  "anchor_document": "NS-SEC-03-21",
+  "active_approval_limit_eur": 27625,
+  "response_hours": 6,
+  "retention_years": 3,
+  "risk_score": 84,
+  "owner": "Давид Ромеро",
+  "required_citations": true,
+  "external_knowledge_forbidden": true
+}

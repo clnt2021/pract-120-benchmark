@@ -1,0 +1,1 @@
+Verify the claim: “the official risk score for programme Juniper is 54/100.” Find the primary value, list distractors, give a verdict, and provide a compact evidence table with IDs and pages.

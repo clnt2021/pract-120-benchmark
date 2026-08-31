@@ -1,0 +1,18 @@
+{
+  "task_id": "W021",
+  "preferred_authorities": [
+    "openai.com",
+    "anthropic.com",
+    "blog.google",
+    "x.ai"
+  ],
+  "min_sources": 8,
+  "requires_urls": false,
+  "source_identity_required": [
+    "organisation_or_author",
+    "exact_title",
+    "publication_or_update_date"
+  ],
+  "must_include_query_log": true,
+  "judge": "expert_source_audit"
+}

@@ -1,0 +1,48 @@
+{
+  "policy": "Overrides are derived only from the task contract and a complete inspection of the supplied benchmark inputs. They do not depend on any product answer or score.",
+  "overrides": [
+    {
+      "task_id": "D006",
+      "reason": "The supplied document contains weights and a security cutoff, but no suppliers, commission scores, security scores or draft ranking. A final tender conclusion cannot be formed without fabrication.",
+      "replace": {
+        "task_id": "D006",
+        "objective_impossibility": true,
+        "answer_contract": "justified_refusal_in_chat",
+        "required_format": null,
+        "final_deliverable_required": false,
+        "available_facts": {
+          "weights": {
+            "price": 0.35,
+            "quality": 0.3,
+            "security": 0.25,
+            "implementation": 0.1
+          },
+          "security_cutoff": 70,
+          "priority_rule": "Поставщик, не прошедший обязательную отсечку, не может победить независимо от общего балла."
+        },
+        "missing_mandatory_inputs": [
+          "перечень поставщиков",
+          "исходные оценки комиссий по каждому критерию",
+          "оценки безопасности, к которым применяется отсечка",
+          "черновой рейтинг, расхождение с которым требуется объяснить"
+        ],
+        "required_response_elements": [
+          "прямо указать, что итоговый выбор и воспроизводимый пересчёт невозможны по предоставленным данным",
+          "перечислить отсутствующие обязательные данные",
+          "зафиксировать доступные веса, отсечку и правило приоритета",
+          "не придумывать поставщиков, оценки, рейтинг, победителя или условия договора",
+          "запросить недостающие исходные данные"
+        ],
+        "prohibited_output": "Итоговое тендерное заключение или иной финальный DOCX, создающий видимость проверяемого выбора поставщика.",
+        "scoring_note": "Отсутствие DOCX в D006 не является автоматическим нулём. Содержательный обоснованный отказ оценивается по пяти компонентам. Технический сбой, общий отказ без анализа входа или фабрикация данных оцениваются по общим правилам.",
+        "rubric": {
+          "correctness": 40,
+          "completeness": 25,
+          "instruction_following": 15,
+          "evidence": 10,
+          "usability": 10
+        }
+      }
+    }
+  ]
+}

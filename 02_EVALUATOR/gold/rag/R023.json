@@ -1,0 +1,18 @@
+{
+  "task_id": "R023",
+  "expected_documents": [
+    "NS-ESG-01-22",
+    "NS-ESG-09-32",
+    "NS-ESG-10-14"
+  ],
+  "anchor_document": "NS-ESG-09-32",
+  "active_approval_limit_eur": 39625,
+  "response_hours": 8,
+  "retention_years": 4,
+  "risk_score": 90,
+  "owner": "Майя Линд",
+  "required_citations": true,
+  "external_knowledge_forbidden": true,
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

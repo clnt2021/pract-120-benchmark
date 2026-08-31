@@ -1,0 +1,15 @@
+{
+  "task_id": "C001",
+  "anchor_document": "NS-LEG-02-23",
+  "approval_limit_eur": 16000,
+  "risk_score": 47,
+  "required_outputs": [
+    "docx",
+    "xlsx"
+  ],
+  "docx_pages": [
+    4,
+    6
+  ],
+  "requires_citations": true
+}

@@ -1,0 +1,24 @@
+{
+  "id": "D002",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 4,
+  "title": "Переработайте D002_source",
+  "prompt": "Переработайте D002_source.docx в действующую политику командировок. Согласуйте лимиты, исключения и порядок одобрения, устраните противоречие между финансовым и кадровым блоками, добавьте однозначный порядок действий при срочной поездке и дистанционной работе за рубежом. Не придумывайте новые лимиты и не подменяйте правила рекомендациями. Верните нативный DOCX и краткий перечень разрешённых вами противоречий внутри документа.",
+  "input_assets": [
+    "assets/word/D002_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 45,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D002"
+}

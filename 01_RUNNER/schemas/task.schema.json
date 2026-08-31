@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/pract-120/task.schema.json",
+  "title": "PRACT-120 task",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["id", "module", "language", "difficulty", "title", "prompt", "input_assets", "expected_output", "time_limit_minutes", "repeat_core"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^(W|R|D|X|C)[0-9]{3}$"},
+    "module": {"enum": ["research", "rag", "word", "excel", "cross"]},
+    "language": {"enum": ["ru", "en"]},
+    "difficulty": {"type": "integer", "minimum": 1, "maximum": 4},
+    "title": {"type": "string", "minLength": 1},
+    "prompt": {"type": "string", "minLength": 1},
+    "input_assets": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "expected_output": {"enum": ["chat_text", "docx", "xlsx", "docx+xlsx", "markdown_file"]},
+    "time_limit_minutes": {"type": "integer", "minimum": 1},
+    "repeat_core": {"type": "boolean"},
+    "allowed_clarifications": {"type": "integer", "minimum": -1},
+    "benchmark": {"const": "PRACT-120"},
+    "kit_path": {"type": "string"}
+  }
+}
+

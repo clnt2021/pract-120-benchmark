@@ -1,0 +1,15 @@
+{
+  "task_id": "R019",
+  "expected_documents": [
+    "NS-SALES-09-32",
+    "NS-SALES-10-14"
+  ],
+  "anchor_document": "NS-SALES-03-23",
+  "active_approval_limit_eur": 33125,
+  "response_hours": 18,
+  "retention_years": 5,
+  "risk_score": 29,
+  "owner": "Томас Берг",
+  "required_citations": true,
+  "external_knowledge_forbidden": true
+}

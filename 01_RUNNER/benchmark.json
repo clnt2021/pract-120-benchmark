@@ -1,0 +1,28 @@
+{
+  "id": "PRACT-120",
+  "name_ru": "Продуктовый рейтинг AI-чатов по комплексным требованиям",
+  "name_en": "Product Reliability Assessment of Chat Tools",
+  "version": "1.1.0",
+  "task_count": 120,
+  "language_counts": {
+    "ru": 80,
+    "en": 40
+  },
+  "module_counts": {
+    "research": 30,
+    "rag": 30,
+    "word": 25,
+    "excel": 25,
+    "cross": 10
+  },
+  "corpus": {
+    "path": "assets/rag_corpus",
+    "documents": 120,
+    "pages": 5592,
+    "synthetic": true
+  },
+  "tasks_path": "tasks/tasks.json",
+  "kits_path": "kits",
+  "gold_included": false,
+  "prior_run_results_included": false
+}

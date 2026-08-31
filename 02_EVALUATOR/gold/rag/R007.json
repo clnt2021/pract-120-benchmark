@@ -1,0 +1,17 @@
+{
+  "task_id": "R007",
+  "expected_documents": [
+    "NS-HR-09-32",
+    "NS-HR-10-14"
+  ],
+  "anchor_document": "NS-HR-09-32",
+  "active_approval_limit_eur": 23125,
+  "response_hours": 12,
+  "retention_years": 6,
+  "risk_score": 48,
+  "owner": "София Новак",
+  "required_citations": true,
+  "external_knowledge_forbidden": true,
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

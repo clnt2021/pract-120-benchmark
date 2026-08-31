@@ -1,0 +1,49 @@
+{
+  "task_id": "X024",
+  "required_format": "xlsx",
+  "required_sheets": [
+    "Source",
+    "Rules",
+    "Control",
+    "Analysis"
+  ],
+  "required_formula_cells": [
+    "Control!B2"
+  ],
+  "min_formula_count": 30,
+  "min_chart_count": 0,
+  "must_preserve_sheet": "Source",
+  "scenario": "support backlog",
+  "objective": "Analyse ticket arrivals, closures, age and effort by priority. Forecast backlog clearance under current capacity and two staffing scenarios, preserving service for new critical tickets and exposing assumptions.",
+  "style_not_scored": true,
+  "rubric": {
+    "calculation_accuracy": 45,
+    "data_reconciliation": 25,
+    "decision_usefulness": 15,
+    "formula_auditability": 10,
+    "native_file_integrity": 5
+  },
+  "input_anchors": {
+    "source_rows": 100,
+    "duplicate_identifier_count": 1,
+    "numeric_checksum_column_f": 0,
+    "sheet_names": {
+      "source": "Source",
+      "rules": "Rules",
+      "control": "Control",
+      "analysis": "Analysis"
+    },
+    "source_headers": [
+      "Ticket ID",
+      "Opened",
+      "Priority",
+      "Team",
+      "Estimated hours",
+      "Status",
+      "Closed date",
+      "Customer tier",
+      "Blocked",
+      "Owner"
+    ]
+  }
+}

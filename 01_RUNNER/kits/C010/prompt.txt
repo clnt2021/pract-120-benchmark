@@ -1,0 +1,1 @@
+Prepare an executive decision for programme Lumen. Use the full RAG corpus and C010_data.xlsx: retrieve active limits and risks, audit the calculations, and create a 4–6 page DOCX with an executive summary, evidence table, recommendation and calculation appendix. Return the corrected XLSX as well. Cite every corpus fact by document ID and page.

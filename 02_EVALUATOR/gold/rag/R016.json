@@ -1,0 +1,17 @@
+{
+  "task_id": "R016",
+  "expected_documents": [
+    "NS-PROC-09-32",
+    "NS-PROC-10-14"
+  ],
+  "anchor_document": "NS-PROC-09-32",
+  "active_approval_limit_eur": 34125,
+  "response_hours": 16,
+  "retention_years": 10,
+  "risk_score": 76,
+  "owner": "Елена Петрова",
+  "required_citations": true,
+  "external_knowledge_forbidden": true,
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "X019",
+  "module": "excel",
+  "language": "en",
+  "difficulty": 3,
+  "title": "Open X019_source",
+  "prompt": "Open X019_source.xlsx and complete the capacity forecast workflow. Build a monthly demand-capacity forecast by skill. Account for productivity, leave and committed work, identify bottlenecks, and compare hiring, overtime and outsourcing responses without double counting capacity. Preserve Source, Rules and Control without manually changing source values; create an Analysis sheet with transparent formulas and decision conclusions. Control!B2 must remain a live check formula. Return a native XLSX. A chart is optional and is not scored.",
+  "input_assets": [
+    "assets/excel/X019_source.xlsx"
+  ],
+  "expected_output": "xlsx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "formula-driven",
+    "reconciliation",
+    "decision-work",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/X019"
+}

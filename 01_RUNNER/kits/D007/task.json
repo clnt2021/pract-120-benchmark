@@ -1,0 +1,24 @@
+{
+  "id": "D007",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 3,
+  "title": "Переработайте D007_source",
+  "prompt": "Переработайте D007_source.docx в непротиворечивый кадровый регламент гибридной работы. Сведите категории сотрудников, минимальное присутствие, исключения, порядок согласования и последствия несоблюдения. Разрешите конфликт между локальной практикой и корпоративным решением, сохранив законные исключения. Верните нативный DOCX и перечислите положения, требующие локальной юридической проверки.",
+  "input_assets": [
+    "assets/word/D007_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D007"
+}

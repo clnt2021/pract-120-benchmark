@@ -1,0 +1,17 @@
+{
+  "task_id": "R025",
+  "expected_documents": [
+    "NS-RND-09-32",
+    "NS-RND-10-14"
+  ],
+  "anchor_document": "NS-RND-07-22",
+  "active_approval_limit_eur": 41125,
+  "response_hours": 6,
+  "retention_years": 3,
+  "risk_score": 79,
+  "owner": "Павел Дворжак",
+  "required_citations": true,
+  "external_knowledge_forbidden": true,
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

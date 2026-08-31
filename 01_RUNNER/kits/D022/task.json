@@ -1,0 +1,25 @@
+{
+  "id": "D022",
+  "module": "word",
+  "language": "en",
+  "difficulty": 4,
+  "title": "Conduct a substantial research project on “economics of deploying generative AI in customer support” and retur",
+  "prompt": "Conduct a substantial research project on “economics of deploying generative AI in customer support” and return a native DOCX of at least 40 substantive pages. Use D022_source.docx as the decision brief and answer its questions. Compare credible alternatives, calculations, source disagreements, risks, scenarios and an implementable plan; the work must support an executive decision. Use at least 25 verifiable sources, favouring primary material. URLs and clickable links are not required: identify each source by organisation or author, exact title, date and page/section when available. Do not pad the work with repetition, generic prose, blank pages or artificial formatting. Styling and counts of headings, tables or illustrations are not scored.",
+  "input_assets": [
+    "assets/word/D022_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 45,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "long-form",
+    "40-plus-pages",
+    "research",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D022"
+}

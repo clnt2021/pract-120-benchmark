@@ -1,0 +1,49 @@
+{
+  "task_id": "X012",
+  "required_format": "xlsx",
+  "required_sheets": [
+    "Исходные",
+    "Правила",
+    "Контроль",
+    "Анализ"
+  ],
+  "required_formula_cells": [
+    "Контроль!B2"
+  ],
+  "min_formula_count": 30,
+  "min_chart_count": 0,
+  "must_preserve_sheet": "Исходные",
+  "scenario": "соответствие требованиям обучения",
+  "objective": "Сопоставьте сотрудников, обязательные курсы и прохождения. Рассчитайте соответствие требованиям на контрольную дату, просрочку, критичные пробелы по ролям и будущую нагрузку на обучение.",
+  "style_not_scored": true,
+  "rubric": {
+    "calculation_accuracy": 45,
+    "data_reconciliation": 25,
+    "decision_usefulness": 15,
+    "formula_auditability": 10,
+    "native_file_integrity": 5
+  },
+  "input_anchors": {
+    "source_rows": 100,
+    "duplicate_identifier_count": 1,
+    "numeric_checksum_column_f": 0,
+    "sheet_names": {
+      "source": "Исходные",
+      "rules": "Правила",
+      "control": "Контроль",
+      "analysis": "Анализ"
+    },
+    "source_headers": [
+      "ID назначения",
+      "ID сотрудника",
+      "Роль",
+      "Страна",
+      "Курс",
+      "Срок прохождения",
+      "Дата прохождения",
+      "Балл",
+      "Обязательно",
+      "Руководитель"
+    ]
+  }
+}

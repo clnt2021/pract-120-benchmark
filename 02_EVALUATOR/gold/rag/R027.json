@@ -1,0 +1,16 @@
+{
+  "task_id": "R027",
+  "expected_documents": [
+    "NS-PMO-05-21"
+  ],
+  "anchor_document": "NS-PMO-05-21",
+  "active_approval_limit_eur": 42625,
+  "response_hours": 4,
+  "retention_years": 10,
+  "risk_score": 68,
+  "owner": "Клара Моро",
+  "required_citations": true,
+  "external_knowledge_forbidden": true,
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

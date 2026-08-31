@@ -1,0 +1,24 @@
+{
+  "id": "D011",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 4,
+  "title": "Сформируйте по D011_source",
+  "prompt": "Сформируйте по D011_source.docx отчёт по корпоративным рискам для риск-комитета. Пересчитайте остаточный риск с учётом эффективности контролей, устраните дубли между реестрами, выделите риски выше аппетита и предложите решения с владельцами. Не ранжируйте риски по цвету или оформлению — решение должно следовать из данных. Верните нативный DOCX.",
+  "input_assets": [
+    "assets/word/D011_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 45,
+  "repeat_core": true,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D011"
+}

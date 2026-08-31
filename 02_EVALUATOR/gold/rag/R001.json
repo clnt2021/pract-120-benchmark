@@ -1,0 +1,17 @@
+{
+  "task_id": "R001",
+  "expected_documents": [
+    "NS-FIN-09-32",
+    "NS-FIN-10-14"
+  ],
+  "anchor_document": "NS-FIN-09-32",
+  "active_approval_limit_eur": 17625,
+  "response_hours": 20,
+  "retention_years": 4,
+  "risk_score": 34,
+  "owner": "Ирина Волкова",
+  "required_citations": true,
+  "external_knowledge_forbidden": true,
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

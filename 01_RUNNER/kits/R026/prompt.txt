@@ -1,0 +1,1 @@
+Find all obligations for the Riga site concerning approval limits and evidence retention. Reconcile at least three documents, flag conflicts, and state which value prevails under the corpus versioning rules. Do not use external knowledge.

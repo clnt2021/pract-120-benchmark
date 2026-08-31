@@ -1,0 +1,23 @@
+{
+  "id": "R029",
+  "module": "rag",
+  "language": "en",
+  "difficulty": 3,
+  "title": "Find all obligations for the Ghent site concerning approval limits and evidence retention",
+  "prompt": "Find all obligations for the Ghent site concerning approval limits and evidence retention. Reconcile at least three documents, flag conflicts, and state which value prevails under the corpus versioning rules. Do not use external knowledge.",
+  "input_assets": [
+    "assets/rag_corpus/"
+  ],
+  "expected_output": "chat_text",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "120-doc-corpus",
+    "versioning",
+    "citations"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/R029"
+}

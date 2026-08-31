@@ -1,0 +1,1 @@
+КОРПУС: все 120 PDF из ../../assets/rag_corpus/

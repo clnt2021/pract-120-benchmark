@@ -1,0 +1,15 @@
+{
+  "task_id": "C008",
+  "anchor_document": "NS-ESG-09-32",
+  "approval_limit_eur": 39625,
+  "risk_score": 90,
+  "required_outputs": [
+    "docx",
+    "xlsx"
+  ],
+  "docx_pages": [
+    4,
+    6
+  ],
+  "requires_citations": true
+}

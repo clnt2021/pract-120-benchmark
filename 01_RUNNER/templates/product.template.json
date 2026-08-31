@@ -1,0 +1,12 @@
+{
+  "name": "SET-PRODUCT-NAME",
+  "subscription": "SET-SUBSCRIPTION-AND-PRICE",
+  "model_label": null,
+  "mode": "SET-MODE",
+  "access_surface": "SET-APP-OR-BROWSER",
+  "region": null,
+  "account_limitations": [],
+  "official_integrations_enabled": [],
+  "test_started_at": "SET-ISO-8601-DATETIME"
+}
+

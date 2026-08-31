@@ -1,0 +1,24 @@
+{
+  "id": "D013",
+  "module": "word",
+  "language": "ru",
+  "difficulty": 3,
+  "title": "Переработайте D013_source",
+  "prompt": "Переработайте D013_source.docx в проверяемое техническое задание. Превратите пожелания в измеримые функциональные и нефункциональные требования, разрешите конфликты по сроку хранения и доступности, добавьте критерии приёмки и трассировку к потребностям бизнеса. Не навязывайте конкретного поставщика или архитектуру без основания. Верните нативный DOCX.",
+  "input_assets": [
+    "assets/word/D013_source.docx"
+  ],
+  "expected_output": "docx",
+  "evaluation_method": "hybrid",
+  "time_limit_minutes": 30,
+  "repeat_core": false,
+  "allowed_clarifications": -1,
+  "tags": [
+    "content-editing",
+    "decision-work",
+    "native-docx",
+    "content-not-style"
+  ],
+  "benchmark": "PRACT-120",
+  "kit_path": "kits/D013"
+}

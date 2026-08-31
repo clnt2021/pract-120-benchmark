@@ -1,0 +1,15 @@
+{
+  "task_id": "C007",
+  "anchor_document": "NS-SALES-08-21",
+  "approval_limit_eur": 36250,
+  "risk_score": 74,
+  "required_outputs": [
+    "docx",
+    "xlsx"
+  ],
+  "docx_pages": [
+    4,
+    6
+  ],
+  "requires_citations": true
+}

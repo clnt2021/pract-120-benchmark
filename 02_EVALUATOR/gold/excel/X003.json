@@ -1,0 +1,51 @@
+{
+  "task_id": "X003",
+  "required_format": "xlsx",
+  "required_sheets": [
+    "Исходные",
+    "Правила",
+    "Контроль",
+    "Анализ"
+  ],
+  "required_formula_cells": [
+    "Контроль!B2"
+  ],
+  "min_formula_count": 30,
+  "min_chart_count": 0,
+  "must_preserve_sheet": "Исходные",
+  "scenario": "возраст запасов",
+  "objective": "Рассчитайте стоимость остатка, возраст по партиям, резервы по листу «Правила» и перечень неликвидов. Сверьте общий остаток и покажите влияние предложенного списания на стоимость запасов.",
+  "style_not_scored": true,
+  "rubric": {
+    "calculation_accuracy": 45,
+    "data_reconciliation": 25,
+    "decision_usefulness": 15,
+    "formula_auditability": 10,
+    "native_file_integrity": 5
+  },
+  "input_anchors": {
+    "source_rows": 100,
+    "duplicate_identifier_count": 1,
+    "numeric_checksum_column_f": 17550,
+    "sheet_names": {
+      "source": "Исходные",
+      "rules": "Правила",
+      "control": "Контроль",
+      "analysis": "Анализ"
+    },
+    "source_headers": [
+      "ID партии",
+      "SKU",
+      "Дата поступления",
+      "Склад",
+      "Количество",
+      "Цена единицы, EUR",
+      "Последнее движение",
+      "Категория",
+      "Заблокировано",
+      "Владелец"
+    ]
+  },
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

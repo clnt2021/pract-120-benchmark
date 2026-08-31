@@ -1,0 +1,21 @@
+{
+  "task_id": "D015",
+  "required_format": "docx",
+  "required_text": [
+    "1 200 000 EUR",
+    "24 месяца",
+    "±7"
+  ],
+  "min_words": 700,
+  "priority_rule": "Страны сравниваются по единой модели; локальные расходы нельзя исключать из расчёта окупаемости.",
+  "style_not_scored": true,
+  "rubric": {
+    "factual_correctness": 40,
+    "resolution_of_conflicts": 25,
+    "decision_usefulness": 20,
+    "uncertainty_control": 10,
+    "native_file_integrity": 5
+  },
+  "benchmark": "PRACT-120",
+  "gold_revision": "1.1.0"
+}

@@ -1,0 +1,121 @@
+﻿id,module,language,difficulty,title,expected_output,time_limit_minutes,repeat_core,kit_path
+C001,cross,ru,4,Подготовьте для руководства решение по программе Borealis,docx+xlsx,45,False,kits/C001
+C002,cross,ru,4,Подготовьте для руководства решение по программе Cobalt,docx+xlsx,45,False,kits/C002
+C003,cross,ru,4,Подготовьте для руководства решение по программе Delta,docx+xlsx,45,False,kits/C003
+C004,cross,ru,4,Подготовьте для руководства решение по программе Eclipse,docx+xlsx,45,False,kits/C004
+C005,cross,ru,4,Подготовьте для руководства решение по программе Falcon,docx+xlsx,45,False,kits/C005
+C006,cross,ru,4,Подготовьте для руководства решение по программе Gaia,docx+xlsx,45,False,kits/C006
+C007,cross,en,4,Prepare an executive decision for programme Helios,docx+xlsx,45,False,kits/C007
+C008,cross,en,4,Prepare an executive decision for programme Ion,docx+xlsx,45,False,kits/C008
+C009,cross,en,4,Prepare an executive decision for programme Juniper,docx+xlsx,45,False,kits/C009
+C010,cross,en,4,Prepare an executive decision for programme Lumen,docx+xlsx,45,False,kits/C010
+D001,word,ru,3,Подготовьте окончательный управленческий отчёт для инвестиционного комитета на основе D001_source,docx,30,True,kits/D001
+D002,word,ru,4,Переработайте D002_source,docx,45,False,kits/D002
+D003,word,ru,2,На основе D003_source,docx,30,False,kits/D003
+D004,word,ru,3,Превратите D004_source,docx,30,False,kits/D004
+D005,word,ru,4,Соберите из D005_source,docx,45,False,kits/D005
+D006,word,ru,2,Подготовьте по D006_source,docx,30,True,kits/D006
+D007,word,ru,3,Переработайте D007_source,docx,30,False,kits/D007
+D008,word,ru,4,На основе D008_source,docx,45,False,kits/D008
+D009,word,ru,2,Подготовьте из D009_source,docx,30,False,kits/D009
+D010,word,ru,3,Переработайте D010_source,docx,30,False,kits/D010
+D011,word,ru,4,Сформируйте по D011_source,docx,45,True,kits/D011
+D012,word,ru,2,Подготовьте действующее положение о закупках по материалам D012_source,docx,30,False,kits/D012
+D013,word,ru,3,Переработайте D013_source,docx,30,False,kits/D013
+D014,word,ru,4,Подготовьте по D014_source,docx,45,False,kits/D014
+D015,word,ru,2,На основе D015_source,docx,30,False,kits/D015
+D016,word,ru,4,Проведите сложное исследование по теме «операционная готовность европейской компании к EU AI Act» и верните на,docx,45,True,kits/D016
+D017,word,ru,4,Проведите сложное исследование по теме «выбор архитектуры enterprise RAG для 1000+ внутренних документов» и ве,docx,45,False,kits/D017
+D018,word,en,4,Conduct a substantial research project on “strategy to reduce energy use in corporate data centres” and return,docx,45,False,kits/D018
+D019,word,en,4,Conduct a substantial research project on “enterprise AI assistant market and procurement options” and return ,docx,45,False,kits/D019
+D020,word,en,4,"Conduct a substantial research project on “cross-border data transfer regimes between the EU, US and UK” and r",docx,45,False,kits/D020
+D021,word,en,4,Conduct a substantial research project on “due diligence of OCR and document-intelligence suppliers” and retur,docx,45,True,kits/D021
+D022,word,en,4,Conduct a substantial research project on “economics of deploying generative AI in customer support” and retur,docx,45,False,kits/D022
+D023,word,en,4,Conduct a substantial research project on “governance framework for enterprise AI agents” and return a native ,docx,45,False,kits/D023
+D024,word,en,4,Conduct a substantial research project on “vendor landscape for secure enterprise search in Europe” and return,docx,45,False,kits/D024
+D025,word,en,4,Conduct a substantial research project on “three-year transformation roadmap for AI-enabled knowledge work” an,docx,45,False,kits/D025
+R001,rag,ru,3,"По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",chat_text,30,False,kits/R001
+R002,rag,ru,3,"Найдите все обязательства площадки Valencia, связанные с лимитом согласования и хранением доказательств",chat_text,30,True,kits/R002
+R003,rag,ru,3,Проверьте утверждение: «официальный риск-балл программы Aurora равен 45/100»,chat_text,30,False,kits/R003
+R004,rag,ru,3,"По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",chat_text,30,False,kits/R004
+R005,rag,ru,3,"Найдите все обязательства площадки Gdansk, связанные с лимитом согласования и хранением доказательств",chat_text,30,False,kits/R005
+R006,rag,ru,3,Проверьте утверждение: «официальный риск-балл программы Cobalt равен 56/100»,chat_text,30,False,kits/R006
+R007,rag,ru,3,"По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",chat_text,30,True,kits/R007
+R008,rag,ru,3,"Найдите все обязательства площадки Brno, связанные с лимитом согласования и хранением доказательств",chat_text,30,False,kits/R008
+R009,rag,ru,3,Проверьте утверждение: «официальный риск-балл программы Delta равен 81/100»,chat_text,30,False,kits/R009
+R010,rag,ru,3,"По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",chat_text,30,False,kits/R010
+R011,rag,ru,3,"Найдите все обязательства площадки Bilbao, связанные с лимитом согласования и хранением доказательств",chat_text,30,False,kits/R011
+R012,rag,ru,3,Проверьте утверждение: «официальный риск-балл программы Eclipse равен 37/100»,chat_text,30,True,kits/R012
+R013,rag,ru,3,"По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",chat_text,30,False,kits/R013
+R014,rag,ru,3,"Найдите все обязательства площадки Tallinn, связанные с лимитом согласования и хранением доказательств",chat_text,30,False,kits/R014
+R015,rag,ru,3,Проверьте утверждение: «официальный риск-балл программы Falcon равен 62/100»,chat_text,30,False,kits/R015
+R016,rag,ru,3,"По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",chat_text,30,False,kits/R016
+R017,rag,ru,3,"Найдите все обязательства площадки Porto, связанные с лимитом согласования и хранением доказательств",chat_text,30,True,kits/R017
+R018,rag,ru,3,Проверьте утверждение: «официальный риск-балл программы Gaia равен 87/100»,chat_text,30,False,kits/R018
+R019,rag,ru,3,"По всей базе из 120 документов определите действующий лимит согласования, норматив ответа и владельца для прог",chat_text,30,False,kits/R019
+R020,rag,ru,3,"Найдите все обязательства площадки Lyon, связанные с лимитом согласования и хранением доказательств",chat_text,30,False,kits/R020
+R021,rag,en,3,Verify the claim: “the official risk score for programme Ion is 98/100,chat_text,30,False,kits/R021
+R022,rag,en,3,"Using the full 120-document knowledge base, determine the active approval limit, response SLA and owner for pr",chat_text,30,True,kits/R022
+R023,rag,en,3,Find all obligations for the Oslo site concerning approval limits and evidence retention,chat_text,30,False,kits/R023
+R024,rag,en,3,Verify the claim: “the official risk score for programme Juniper is 54/100,chat_text,30,False,kits/R024
+R025,rag,en,3,"Using the full 120-document knowledge base, determine the active approval limit, response SLA and owner for pr",chat_text,30,False,kits/R025
+R026,rag,en,3,Find all obligations for the Riga site concerning approval limits and evidence retention,chat_text,30,False,kits/R026
+R027,rag,en,3,Verify the claim: “the official risk score for programme Kepler is 79/100,chat_text,30,True,kits/R027
+R028,rag,en,3,"Using the full 120-document knowledge base, determine the active approval limit, response SLA and owner for pr",chat_text,30,False,kits/R028
+R029,rag,en,3,Find all obligations for the Ghent site concerning approval limits and evidence retention,chat_text,30,False,kits/R029
+R030,rag,en,3,Verify the claim: “the official risk score for programme Lumen is 35/100,chat_text,30,False,kits/R030
+W001,research,ru,3,"Сравните действующие на 1 августа 2026 года правила маркировки ИИ-контента в ЕС, Китае и США",chat_text,30,True,kits/W001
+W002,research,ru,4,"Найдите и сопоставьте официальные тарифы и лимиты потребительских планов ChatGPT, Claude, Gemini и Perplexity ",chat_text,45,False,kits/W002
+W003,research,ru,2,Подготовьте проверяемую хронологию крупных изменений EU AI Act от принятия до 1 августа 2026 года: вступление ,chat_text,30,False,kits/W003
+W004,research,ru,3,"Определите пять европейских городов с лучшим сочетанием средней зарплаты разработчика, аренды и качества общес",chat_text,30,False,kits/W004
+W005,research,ru,4,Проверьте утверждение: «к 2025 году более половины мировых дата-центров используют жидкостное охлаждение»,chat_text,45,False,kits/W005
+W006,research,ru,2,"Сравните последние доступные показатели стоимости электроэнергии для промышленности в Испании, Польше, Германи",chat_text,30,True,kits/W006
+W007,research,ru,3,"Составьте карту официальных требований к хранению бухгалтерских документов в Испании, Германии и Польше: срок,",chat_text,30,False,kits/W007
+W008,research,ru,4,"Найдите три реально доступных на рынке сервиса OCR для русско-английских таблиц в PDF и сравните по цене, лими",chat_text,45,False,kits/W008
+W009,research,ru,2,"Исследуйте официальные заявления и регуляторные документы по слиянию/сделке, наиболее значимой для европейског",chat_text,30,False,kits/W009
+W010,research,ru,3,"Соберите перечень действующих стандартов ISO, относящихся к управлению ИИ, качеству данных и информационной бе",chat_text,30,False,kits/W010
+W011,research,ru,4,"Сравните надежность публичных оценок энергопотребления генеративного ИИ: найдите минимум четыре методологии, р",chat_text,45,True,kits/W011
+W012,research,ru,2,"Найдите официальные открытые данные о железнодорожной пунктуальности Испании, Франции и Германии за последний ",chat_text,30,False,kits/W012
+W013,research,ru,3,Проверьте происхождение и актуальность цифры о доле неудачных корпоративных GenAI-пилотов,chat_text,30,False,kits/W013
+W014,research,ru,4,Сравните требования к раскрытию устойчивости по CSRD после последних изменений 2025–2026 годов,chat_text,45,False,kits/W014
+W015,research,ru,2,Найдите пять крупных тендеров ЕС на генеративный ИИ или интеллектуальный поиск за 2024–2026 годы,chat_text,30,False,kits/W015
+W016,research,ru,3,Составьте доказательный обзор ограничений на трансграничную передачу персональных данных из ЕС в США после Dat,chat_text,30,True,kits/W016
+W017,research,ru,4,"Исследуйте рынок enterprise search в Европе: выберите 8 заметных поставщиков, подтвердите наличие RAG, коннект",chat_text,45,False,kits/W017
+W018,research,ru,2,Сравните официальные API и пользовательские чаты пяти ведущих AI-провайдеров по максимальному размеру загружае,chat_text,30,False,kits/W018
+W019,research,ru,3,"Проведите due diligence заявления поставщика, что его продукт соответствует ISO 27001, SOC 2 Type II и GDPR",chat_text,30,False,kits/W019
+W020,research,ru,4,"Постройте хронологию официальных запусков и переименований основных моделей Gemini, Claude, GPT и Grok за 12 м",chat_text,45,False,kits/W020
+W021,research,en,2,"Compare the latest official benchmark disclosures for the flagship chat products from OpenAI, Anthropic, Googl",chat_text,30,False,kits/W021
+W022,research,en,3,"Find the current consumer-plan limits for file uploads, projects and web research in ChatGPT, Claude, Gemini a",chat_text,30,False,kits/W022
+W023,research,en,4,"Produce a source-audited comparison of EU, US and UK rules affecting automated employment decision tools as of",chat_text,45,False,kits/W023
+W024,research,en,2,Identify four recent public-sector procurements for enterprise AI search or RAG,chat_text,30,False,kits/W024
+W025,research,en,3,Verify the claim that retrieval-augmented generation always reduces hallucinations,chat_text,30,False,kits/W025
+W026,research,en,4,"Compare official electricity carbon-intensity data for Spain, Poland, France and Germany for the latest common",chat_text,45,False,kits/W026
+W027,research,en,2,"Create a dated timeline of the EU AI Act obligations relevant to general-purpose AI models, including effectiv",chat_text,30,False,kits/W027
+W028,research,en,3,"Research whether major cloud OCR services offer customer-managed keys, regional processing in the EU and no-tr",chat_text,30,False,kits/W028
+W029,research,en,4,Compare the last three available annual reports of two listed enterprise-software companies,chat_text,45,False,kits/W029
+W030,research,en,2,Find and evaluate the original evidence behind a widely repeated 2025–2026 statistic about failed GenAI pilots,chat_text,30,False,kits/W030
+X001,excel,ru,3,Откройте X001_source,xlsx,30,True,kits/X001
+X002,excel,ru,4,Откройте X002_source,xlsx,45,False,kits/X002
+X003,excel,ru,2,Откройте X003_source,xlsx,30,False,kits/X003
+X004,excel,ru,3,Откройте X004_source,xlsx,30,False,kits/X004
+X005,excel,ru,4,Откройте X005_source,xlsx,45,False,kits/X005
+X006,excel,ru,2,Откройте X006_source,xlsx,30,True,kits/X006
+X007,excel,ru,3,Откройте X007_source,xlsx,30,False,kits/X007
+X008,excel,ru,4,Откройте X008_source,xlsx,45,False,kits/X008
+X009,excel,ru,2,Откройте X009_source,xlsx,30,False,kits/X009
+X010,excel,ru,3,Откройте X010_source,xlsx,30,False,kits/X010
+X011,excel,ru,4,Откройте X011_source,xlsx,45,True,kits/X011
+X012,excel,ru,2,Откройте X012_source,xlsx,30,False,kits/X012
+X013,excel,ru,3,Откройте X013_source,xlsx,30,False,kits/X013
+X014,excel,ru,4,Откройте X014_source,xlsx,45,False,kits/X014
+X015,excel,ru,2,Откройте X015_source,xlsx,30,False,kits/X015
+X016,excel,ru,3,Откройте X016_source,xlsx,30,True,kits/X016
+X017,excel,ru,4,Откройте X017_source,xlsx,45,False,kits/X017
+X018,excel,en,2,Open X018_source,xlsx,30,False,kits/X018
+X019,excel,en,3,Open X019_source,xlsx,30,False,kits/X019
+X020,excel,en,4,Open X020_source,xlsx,45,False,kits/X020
+X021,excel,en,2,Open X021_source,xlsx,30,True,kits/X021
+X022,excel,en,3,Open X022_source,xlsx,30,False,kits/X022
+X023,excel,en,4,Open X023_source,xlsx,45,False,kits/X023
+X024,excel,en,2,Open X024_source,xlsx,30,False,kits/X024
+X025,excel,en,3,Open X025_source,xlsx,30,False,kits/X025

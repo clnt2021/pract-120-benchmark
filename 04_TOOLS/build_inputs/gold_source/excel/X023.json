@@ -1,0 +1,49 @@
+{
+  "task_id": "X023",
+  "required_format": "xlsx",
+  "required_sheets": [
+    "Source",
+    "Rules",
+    "Control",
+    "Analysis"
+  ],
+  "required_formula_cells": [
+    "Control!B2"
+  ],
+  "min_formula_count": 30,
+  "min_chart_count": 0,
+  "must_preserve_sheet": "Source",
+  "scenario": "regional P&L",
+  "objective": "Rebuild regional P&L using the exchange rates and allocation rules supplied. Reconcile revenue, direct cost and central allocations to the group total, calculate margins, and explain all residual differences.",
+  "style_not_scored": true,
+  "rubric": {
+    "calculation_accuracy": 45,
+    "data_reconciliation": 25,
+    "decision_usefulness": 15,
+    "formula_auditability": 10,
+    "native_file_integrity": 5
+  },
+  "input_anchors": {
+    "source_rows": 100,
+    "duplicate_identifier_count": 1,
+    "numeric_checksum_column_f": 0,
+    "sheet_names": {
+      "source": "Source",
+      "rules": "Rules",
+      "control": "Control",
+      "analysis": "Analysis"
+    },
+    "source_headers": [
+      "Entry ID",
+      "Month",
+      "Region",
+      "Account",
+      "Local amount",
+      "Currency",
+      "FX rate",
+      "Direct/Allocated",
+      "Product",
+      "Cost centre"
+    ]
+  }
+}
